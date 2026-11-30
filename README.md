@@ -93,13 +93,9 @@
 
 > **测算基准**：重度 Coding Agent 负载（`95% 输入 / 5% 输出`，`90% 缓存命中`）。每 **1B = `95M` 未命中输入 + `855M` 缓存读取 + `50M` 输出**。
 
-```mermaid
-xychart-beta horizontal
-    title "1B Tokens 重度 Agent 预计花费对比 (USD, 越低越省)"
-    x-axis ["OG Eco*", "Nous*", "Naga Min", "LLMTR", "OR Sail", "OpenScale", "MOAT 错峰", "OS 封顶", "OR 千帆", "官方高峰"]
-    y-axis "费用 (USD / 1B Tokens)" 0 --> 100
-    bar [9.36, 9.36, 9.50, 13.98, 14.79, 20.27, 28.73, 39.00, 47.21, 93.63]
-```
+<p align="center">
+  <img src="./assets/cost-chart.svg" alt="1B Tokens 重度 Agent 预计花费对比 (USD)" width="100%" />
+</p>
 
 | 平台 / 条件 | 1B 成本 | 2B 成本 | 4B 成本 | 相对官方高峰节省 | 备注 |
 | :--- | ---: | ---: | ---: | :---: | :--- |
