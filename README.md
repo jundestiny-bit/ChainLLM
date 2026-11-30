@@ -94,11 +94,11 @@
 > **测算基准**：重度 Coding Agent 负载（`95% 输入 / 5% 输出`，`90% 缓存命中`）。每 **1B = `95M` 未命中输入 + `855M` 缓存读取 + `50M` 输出**。
 
 ```mermaid
-xychart-beta
+xychart-beta horizontal
     title "1B Tokens 重度 Agent 预计花费对比 (USD, 越低越省)"
-    x-axis ["OG Eco ≤256K*", "Nous*", "NagaAI Min", "LLMTR→Engy", "OR Sail*", "OpenScale PAYG", "Engy 直连", "MOAT 错峰(含月费)", "OR 百度千帆", "OpenScale 封顶", "官方高峰 USD"]
+    x-axis ["OG Eco*", "Nous*", "Naga Min", "LLMTR", "OR Sail", "OpenScale", "MOAT 错峰", "OS 封顶", "OR 千帆", "官方高峰"]
     y-axis "费用 (USD / 1B Tokens)" 0 --> 100
-    bar [9.36, 9.36, 9.50, 13.98, 14.79, 20.27, 22.83, 28.73, 47.21, 39.00, 93.63]
+    bar [9.36, 9.36, 9.50, 13.98, 14.79, 20.27, 28.73, 39.00, 47.21, 93.63]
 ```
 
 | 平台 / 条件 | 1B 成本 | 2B 成本 | 4B 成本 | 相对官方高峰节省 | 备注 |
@@ -189,17 +189,3 @@ xychart-beta
 - **超低价新锐节点**：[Nous 促销页](https://portal.nousresearch.com/models?onSale=1) · [Nous 活动报道](https://news.sulat.com/2026/11/24/nous-portal-deepseek-flash/) · [ModelDirectory 缓存目录](https://www.modeldirectory.dev/models/deepseek-v4-1-flash-1017) · [NagaAI 1017](https://naga.ac/models/deepseek/deepseek-v4.1-flash-1017) · [LLMTR Engy 文档](https://llmtr.com/docs/en/gateway/engy/) · [Engy 定价](https://engy.ai/docs/get-started/models-and-pricing) · [Engy 隐私](https://engy.ai/docs/using-the-api/data-retention) · [relay.fast 1017](https://relay.fast/pricing/deepseek-v4.1-flash-1017) · [BoostRail](https://www.boostrail.com/zh/models/deepseek-v4-1-flash-1017/) · [Token Harbor](https://tokenharbor.ai/models/deepseek-v4.1-flash-1017) · [Straitly](https://straitly.ai/use-cases) · [Chutes 1017](https://chutes.ai/app/chute/chutes-deepseek-ai-deepseek-v4-1-flash-1017) · [NanoGPT](https://nano-gpt.com/pricing)
 - **2026-12-01 补充云厂商与基准**：[SiliconFlow](https://siliconflow.cn/) · [Together AI](https://www.together.ai/) · [Fireworks AI](https://fireworks.ai/) · [Nebius Token Factory](https://nebius.com/) · [Novita AI](https://novita.ai/) · [FlexAI](https://flex.ai/) · [Morph](https://morphllm.com/) · [Baseten](https://www.baseten.co/)
 - **免费额度与国内云**：[UnoRouter 免费版](https://unorouter.com/en/blog/free-deepseek-api-key) · [魔搭 1017](https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1017) · [阿里云百炼 Token Plan](https://help.aliyun.com/en/model-studio/token-plan-personal-overview) · [华为云 MaaS Token Plan](https://support.huaweicloud.com/Token-plan-maas/MaaS%E6%A8%A1%E5%9E%8B%E5%8D%B3%E6%9C%8D%E5%8A%A1%20Token%20Plan-pdf.pdf) · [腾讯云 TokenHub](https://cloud.tencent.com/product/tokenhub)
-
----
-
-## 🚀 GitHub Pages 本地预览与发布
-
-仓库内置零构建依赖的单文件交互式展示页 [`index.html`](./index.html)（支持实时成本计算器、筛选排序、深浅色切换及一键复制锁路由配置）：
-
-```bash
-# 本地预览交互式展示页
-python3 -m http.server 8080
-# 浏览器访问 http://localhost:8080
-```
-
-推送至 GitHub 后，前往 **Repository → Settings → Pages → Deploy from a branch (`main` / `/ (root)`)**，即可在 `https://jundestiny-bit.github.io/ChainLLM/` 访问在线交互面板。
