@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChainLLM · DeepSeek V4.1 Flash 1017 性价比雷达</title>
+  <meta name="description" content="DeepSeek V4.1 Flash 1017 全网高性价比 API 节点、分时费率、ZDR 隐私与 1B/2B/4B 交互式成本计算器。" />
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --surface-muted: #f0f4f8;
+      --text: #1f2328;
+      --text-muted: #59636e;
+      --border: #d0d7de;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.10);
+      --green: #16a34a;
+      --green-soft: rgba(22, 163, 74, 0.12);
+      --amber: #d97706;
+      --amber-soft: rgba(217, 119, 6, 0.12);
+      --red: #dc2626;
+      --red-soft: rgba(220, 38, 38, 0.12);
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 8px 24px rgba(15, 23, 42, 0.04);
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    html[data-theme="dark"] {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --surface-muted: #1f2630;
+      --text: #e6edf3;
+      --text-muted: #8b949e;
+      --border: #30363d;
+      --accent: #58a6ff;
+      --accent-soft: rgba(88, 166, 255, 0.14);
+      --green: #3fb950;
+      --green-soft: rgba(63, 185, 80, 0.15);
+      --amber: #e3b341;
+      --amber-soft: rgba(227, 179, 65, 0.15);
+      --red: #f85149;
+      --red-soft: rgba(248, 81, 73, 0.15);
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.35), 0 10px 28px rgba(0, 0, 0, 0.25);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: 1.55rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand-sub {
+      margin: 6px 0 0;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .badge-blue { background: var(--accent-soft); color: var(--accent); border-color: rgba(37, 99, 235, 0.25); }
+    .badge-green { background: var(--green-soft); color: var(--green); }
+    .badge-amber { background: var(--amber-soft); color: var(--amber); }
+    .badge-red { background: var(--red-soft); color: var(--red); }
+    .badge-muted { background: var(--surface-muted); color: var(--text-muted); border-color: var(--border); }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+    .btn-primary { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+    .btn-primary:hover { opacity: 0.92; color: #ffffff; }
+    .btn-active { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+
+    .notice {
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--amber);
+      background: var(--surface);
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .kpi-label { font-size: 0.8rem; color: var(--text-muted); font-weight: 600; }
+    .kpi-value { font-size: 1.55rem; font-weight: 700; margin: 6px 0 4px; font-family: var(--mono); }
+    .kpi-desc { font-size: 0.8rem; color: var(--text-muted); }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+
+    .panel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .panel-title {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .sim-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      background: var(--surface-muted);
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    .control-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .control-val { font-family: var(--mono); color: var(--accent); }
+    input[type="range"] { width: 100%; accent-color: var(--accent); cursor: pointer; }
+    input[type="number"], input[type="text"], select {
+      padding: 7px 10px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.85rem;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .filters-right { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.87rem; }
+    th, td {
+      padding: 11px 10px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    th {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--text-muted);
+      background: var(--surface-muted);
+      white-space: nowrap;
+    }
+
+    th.sortable { cursor: pointer; user-select: none; }
+    th.sortable:hover { color: var(--accent); }
+    tr:hover td { background: var(--surface-muted); }
+
+    .mono { font-family: var(--mono); }
+    .num { text-align: right; font-family: var(--mono); white-space: nowrap; }
+
+    .provider-name { font-weight: 700; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .provider-meta { font-size: 0.78rem; color: var(--text-muted); margin-top: 2px; }
+
+    .cost-cell { min-width: 170px; }
+    .cost-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+    .cost-main { font-weight: 700; font-family: var(--mono); font-size: 0.94rem; }
+    .bar-track {
+      height: 6px;
+      border-radius: 999px;
+      background: var(--surface-muted);
+      overflow: hidden;
+      margin-top: 5px;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--green), var(--accent));
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    pre {
+      margin: 0;
+      padding: 14px;
+      border-radius: 10px;
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      overflow-x: auto;
+      font-family: var(--mono);
+      font-size: 0.82rem;
+    }
+
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    summary { cursor: pointer; font-weight: 700; font-size: 0.95rem; }
+
+    @media (max-width: 960px) {
+      .kpi-grid, .sim-grid, .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 600px) {
+      .kpi-grid, .sim-grid, .grid-2 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div>
+        <h1 class="brand-title">
+          ⚡ ChainLLM · DeepSeek V4.1 Flash 1017 性价比雷达
+          <span class="badge badge-blue">1M Context</span>
+          <span class="badge badge-green">核查更新 2026-12-01</span>
+        </h1>
+        <p class="brand-sub">
+          基于固定快照 <code>DeepSeek V4.1 Flash 1017</code>（官方别名 <code>deepseek-flash</code>），合并核验全网超低价节点、国内云渠道与官方标准对照组。
+        </p>
+      </div>
+      <div class="topbar-actions">
+        <a class="btn" href="https://github.com/jundestiny-bit/ChainLLM" target="_blank" rel="noopener noreferrer">📦 GitHub 仓库</a>
+        <button id="themeToggleBtn" class="btn" type="button">🌙 深色模式</button>
+      </div>
+    </header>
+
+    <div class="notice">
+      <strong>⚠️ 口径提示：</strong>核心报价以 <code>2026-11-30</code> 核查及 <code>2026-12-01</code> 补充为准；标 <code>*</code> 表示源自历史附件或第三方目录、需小额实账复核。缓存命中是输入的一部分，按 <code>未命中输入 + 缓存读取 + 输出</code> 计费，不重复计入未命中输入。
+    </div>
+
+    <section id="summaryCards" class="kpi-grid"></section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2 class="panel-title">🧮 交互式月度成本计算器</h2>
+        <div class="filters-right">
+          <label class="badge badge-muted" style="cursor:pointer;">
+            <input id="includeOrFee" type="checkbox" style="margin-right:4px;" /> 计入 OpenRouter 5.5% 充值费
+          </label>
+          <select id="currencySelect" aria-label="显示币种">
+            <option value="USD">显示 USD ($)</option>
+            <option value="CNY">显示 CNY (¥)</option>
+          </select>
+          <label class="badge badge-muted">
+            汇率 <input id="fxRateInput" type="number" step="0.05" min="5" max="10" value="7.25" style="width:68px;margin-left:6px;padding:3px 6px;" />
+          </label>
+        </div>
+      </div>
+
+      <div class="presets">
+        <button class="btn btn-active preset-btn" data-preset="agent" type="button">🤖 重度 Agent (95/5 · 90%缓存)</button>
+        <button class="btn preset-btn" data-preset="multi" type="button">💬 常规多轮 (90/10 · 80%缓存)</button>
+        <button class="btn preset-btn" data-preset="batch" type="button">📦 零缓存批处理 (95/5 · 0%缓存)</button>
+        <button class="btn preset-btn" data-preset="reasoning" type="button">🧠 高频推理输出 (70/30 · 50%缓存)</button>
+      </div>
+
+      <div class="sim-grid">
+        <div class="control-group">
+          <div class="control-label">
+            <span>月总消耗量 (Input + Output)</span>
+            <span id="volumeLabel" class="control-val">1.0 B</span>
+          </div>
+          <input id="volumeSlider" type="range" min="0.2" max="10" step="0.1" value="1.0" />
+          <span class="provider-meta">1B = 10 亿 tokens</span>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label">
+            <span>总输入占比</span>
+            <span id="inputRatioLabel" class="control-val">95%</span>
+          </div>
+          <input id="inputRatioSlider" type="range" min="50" max="98" step="1" value="95" />
+          <span class="provider-meta">输出占比自动为 <strong id="outputRatioLabel">5%</strong></span>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label">
+            <span>输入缓存命中率</span>
+            <span id="cacheRateLabel" class="control-val">90%</span>
+          </div>
+          <input id="cacheRateSlider" type="range" min="0" max="98" step="1" value="90" />
+          <span class="provider-meta">高缓存下缓存单价决定实际账单</span>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label">
+            <span>MOAT 年付摊销 / 分时提示</span>
+            <span class="control-val">BJT 昼/夜</span>
+          </div>
+          <label style="font-size:0.82rem;display:flex;align-items:center;gap:6px;cursor:pointer;">
+            <input id="moatAnnualToggle" type="checkbox" /> MOAT 按年付 $5/月 摊销（默认 $10/月）
+          </label>
+          <span class="provider-meta">高峰：工作日 09:00–12:00 &amp; 14:00–18:00</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="toolbar">
+        <div class="tabs" id="categoryTabs">
+          <button class="btn btn-active tab-btn" data-cat="all" type="button">全部节点</button>
+          <button class="btn tab-btn" data-cat="tier1" type="button">🔥 海外超低价</button>
+          <button class="btn tab-btn" data-cat="tier2" type="button">⚖️ 中档/分时</button>
+          <button class="btn tab-btn" data-cat="tier3" type="button">🏛️ 官方与一线基准</button>
+          <button class="btn tab-btn" data-cat="domestic" type="button">🇨🇳 国内 CNY &amp; 套餐</button>
+          <button class="btn tab-btn" data-cat="free" type="button">🎁 免费额度</button>
+        </div>
+        <div class="filters-right">
+          <select id="zdrFilter" aria-label="ZDR 隐私筛选">
+            <option value="all">隐私：全部状态</option>
+            <option value="yes">仅支持 / 宣称 ZDR</option>
+            <option value="caution">待确认 / 非 ZDR</option>
+          </select>
+          <input id="searchInput" type="text" placeholder="搜索平台、模型 ID 或备注…" />
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>平台 / 路由节点</th>
+              <th class="sortable" data-sort="input">未命中输入 ⇅</th>
+              <th class="sortable" data-sort="cache">缓存读取 ⇅</th>
+              <th class="sortable" data-sort="output">输出 ⇅</th>
+              <th class="sortable" data-sort="cost">当前配置月费 ⇅</th>
+              <th>ZDR / 隐私状态</th>
+              <th>版本、时段与限制说明</th>
+            </tr>
+          </thead>
+          <tbody id="comparisonBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <div class="panel" style="margin-bottom:0;">
+        <div class="panel-header">
+          <h2 class="panel-title">🛡️ 5 大实战避坑清单</h2>
+        </div>
+        <ul style="margin:0;padding-left:18px;font-size:0.88rem;display:flex;flex-direction:column;gap:8px;">
+          <li><strong>亚太白天峰谷陷阱：</strong>DeepSeek 官方与 Command MOAT 在工作日北京时间 <code>09:00–12:00</code>、<code>14:00–18:00</code> 翻倍；白天主力Coding建议选 <strong>OpenScale（24h 恒定 $0.06/$0.24）</strong>。</li>
+          <li><strong>&gt;256K 长上下文翻倍：</strong>OpenGateway UltraFast 总输入超 256K 时未命中输入翻倍（Eco 是否适用未实证）；超长仓库连续重构优先 OpenScale。</li>
+          <li><strong>低输入+高缓存/输出陷阱：</strong>如 Wafer（输入 $0.036 但缓存 $0.010、输出 $0.500），多轮 Agent 下成本反超 OpenScale。</li>
+          <li><strong>$39 包月盈亏线：</strong>OpenScale Unlimited Lite 对比自家按量约 <strong>1.92B/月</strong>，对比 Eco ≤256K 约 <strong>4.17B/月</strong>（限单人单 Agent，不含 Batch）。</li>
+          <li><strong>ZDR 必核项：</strong>OpenScale 需在账户设置主动启用 ZDR（Responses API 默认可保留 30 天）；Chutes 1017 明确<strong>非 TEE</strong>；百度千帆非 ZDR。</li>
+        </ul>
+      </div>
+
+      <div class="panel" style="margin-bottom:0;">
+        <div class="panel-header">
+          <h2 class="panel-title">🔒 OpenRouter 锁死低价节点模板</h2>
+          <button id="copySnippetBtn" class="btn btn-primary" type="button">📋 复制 JSON</button>
+        </div>
+        <p class="provider-meta" style="margin:0 0 10px;">防止限时折扣结束或节点繁忙时静默回退到 <code>$0.30/$1.20</code> 高价上游：</p>
+        <pre id="routingSnippet">{
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": {
+    "only": ["Sail Research", "Ambient", "Pareto Inference"],
+    "allow_fallbacks": false,
+    "zdr": true
+  }
+}</pre>
+      </div>
+    </section>
+
+    <details>
+      <summary>📌 附表：DeepSeek V4.1 Flash 1017 vs GLM-5.3 Flash（Command MOAT 3 折）多模型路由边界</summary>
+      <div style="margin-top:12px;font-size:0.88rem;">
+        <p>本地多模型路由器（Router）中若同时接入 <strong>OpenScale DeepSeek V4.1 Flash 1017（$0.06 / $0.003 / $0.24）</strong> 与 <strong>Command MOAT 3 折 GLM-5.3 Flash（24h 恒定 $0.045 / $0.009 / $0.15，不含会费）</strong>：</p>
+        <ul>
+          <li><strong>94% 缓存盈亏平衡点：</strong>在 95/5 负载下，缓存命中低于 94% 时 GLM-5.3 Flash 更省；高于 94% 时 DS V4.1 Flash 凭 1/3 的缓存价反超。</li>
+          <li><strong>DeepSeek V4.1 Flash 1017 主战场：</strong>200K–1M 跨文件重构（Code Migration 58.9%）、多技能编排（SkillsBench 69.8%）、复杂推理（Vibe Code Bench 67.4%）及 1–100 可控 <code>reasoning_effort</code>。</li>
+          <li><strong>GLM-5.3 Flash 主战场：</strong>前端 UI 截图转代码、短链路单轮代码生成、纯终端 Bash 执行（Terminal-Bench 4.0 37.4%）与无缓存并行批处理。</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <script>
+    const PROVIDERS = [
+      {
+        id: "og-eco-le256",
+        name: "OpenGateway · Flash Eco (≤256K)",
+        category: "tier1",
+        currency: "USD",
+        input: 0.030,
+        cache: 0.0006,
+        output: 0.120,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: true,
+        zdr: "yes",
+        zdrLabel: "🇰🇷 自托管不存正文(称)",
+        url: "https://opengateway.ai/promo",
+        notes: "零月费；历史附件价（*），1017版本与到期日待页复核；>256K或升至$0.060输入"
+      },
+      {
+        id: "nous-portal",
+        name: "Nous Portal",
+        category: "tier1",
+        currency: "USD",
+        input: 0.030,
+        cache: 0.0006,
+        output: 0.120,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: true,
+        zdr: "caution",
+        zdrLabel: "⚠️ 端到端 ZDR 未核实",
+        url: "https://portal.nousresearch.com/models?onSale=1",
+        notes: "11-24公告10天促销（约12-04前后止）；缓存价*来自第三方目录，需实账确认"
+      },
+      {
+        id: "relay-fast",
+        name: "relay.fast (理论下限起价)",
+        category: "tier1",
+        currency: "USD",
+        input: 0.030,
+        cache: 0.0006,
+        output: 0.120,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: true,
+        zdr: "caution",
+        zdrLabel: "⚠️ 端到端 ZDR 未核实",
+        url: "https://relay.fast/pricing/deepseek-v4.1-flash-1017",
+        notes: "三项均为起价（理论下限），不保证同一可用路由可同时获得"
+      },
+      {
+        id: "naga-min",
+        name: "NagaAI (路由最低起价)",
+        category: "tier1",
+        currency: "USD",
+        input: 0.0225,
+        cache: 0.0013,
+        output: 0.125,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: true,
+        zdr: "caution",
+        zdrLabel: "⚠️ 端到端 ZDR 未核实",
+        url: "https://naga.ac/models/deepseek/deepseek-v4.1-flash-1017",
+        notes: "路由区间上限 $0.075/$0.0025/$0.33；最低三项不保证同属同一路由"
+      },
+      {
+        id: "og-eco-gt256",
+        name: "OpenGateway · Flash Eco (>256K 条件测算)",
+        category: "tier1",
+        currency: "USD",
+        input: 0.060,
+        cache: 0.0006,
+        output: 0.120,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: true,
+        zdr: "yes",
+        zdrLabel: "🇰🇷 自托管不存正文(称)",
+        url: "https://opengateway.ai/docs/gateway/ultrafast",
+        notes: "按附件假设>256K输入翻倍测算；Eco是否适用该规则待官网明确证实"
+      },
+      {
+        id: "llmtr-engy",
+        name: "LLMTR → Engy",
+        category: "tier1",
+        currency: "USD",
+        input: 0.030,
+        cache: 0.006,
+        output: 0.120,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 需确认是否透传 Engy ZDR",
+        url: "https://llmtr.com/docs/en/gateway/engy/",
+        notes: "固定 ID engy/deepseek-v4.1-flash-1017-engy，文档明确列价"
+      },
+      {
+        id: "or-sail",
+        name: "OpenRouter · Sail Research",
+        category: "tier1",
+        currency: "USD",
+        input: 0.040,
+        cache: 0.007,
+        output: 0.100,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 节点 ZDR 待确认",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "已核实全网最低输出价 $0.100/M；建议开启 allow_fallbacks: false 锁路由"
+      },
+      {
+        id: "or-ambient",
+        name: "OpenRouter · Ambient",
+        category: "tier1",
+        currency: "USD",
+        input: 0.045,
+        cache: 0.0025,
+        output: 0.250,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 节点 ZDR 待确认",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "低输入低缓存，适合重输入短结论场景"
+      },
+      {
+        id: "openscale-payg",
+        name: "OpenScale · Flash 1017 按量",
+        category: "tier1",
+        currency: "USD",
+        input: 0.060,
+        cache: 0.003,
+        output: 0.240,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ 账户可启用 ZDR",
+        url: "https://openscale.so/pricing",
+        notes: "24h 恒定低价、固定 ID；开启 ZDR 后 Chat 不落盘，Batch 不可用"
+      },
+      {
+        id: "openscale-unlimited",
+        name: "OpenScale · Unlimited Lite (包月封顶)",
+        category: "tier1",
+        currency: "USD",
+        input: 0,
+        cache: 0,
+        output: 0,
+        monthlyFee: 39.00,
+        isFlatMonthly: true,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ 账户可启用 ZDR",
+        url: "https://openscale.so/unlimited",
+        notes: "首周$8后$39/月；限个人1个并发Agent、不可用于应用/共享Key/Batch"
+      },
+      {
+        id: "or-deepinfra-flex",
+        name: "OpenRouter · DeepInfra Flex",
+        category: "tier2",
+        currency: "USD",
+        input: 0.0784,
+        cache: 0.002352,
+        output: 0.2352,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 节点 ZDR 待确认",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "页面显示 51% off Flex 弹性档；标准参考约 $0.098/$0.294"
+      },
+      {
+        id: "or-tenstorrent",
+        name: "OpenRouter · Tenstorrent",
+        category: "tier2",
+        currency: "USD",
+        input: 0.054,
+        cache: 0.0024,
+        output: 0.300,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 节点 ZDR 待确认",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "1017 专精硬件加速节点"
+      },
+      {
+        id: "or-pearl",
+        name: "OpenRouter · Pearl Research",
+        category: "tier2",
+        currency: "USD",
+        input: 0.050,
+        cache: 0.003,
+        output: 0.300,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 节点 ZDR 待确认",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "1017 节点"
+      },
+      {
+        id: "engy-direct",
+        name: "Engy 直连",
+        category: "tier2",
+        currency: "USD",
+        input: 0.060,
+        cache: 0.006,
+        output: 0.240,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ 支持 provider.zdr: true",
+        url: "https://engy.ai/docs/get-started/models-and-pricing",
+        notes: "网关称不存正文，端到端 ZDR 需传 provider.zdr: true"
+      },
+      {
+        id: "or-pareto",
+        name: "OpenRouter · Pareto Inference (1017)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.075,
+        cache: 0.0015,
+        output: 0.300,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 节点 ZDR 待确认",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "1017 低缓存价节点（$0.0015/M）"
+      },
+      {
+        id: "tokenharbor-offpeak",
+        name: "Token Harbor · 错峰 (22:00–08:00)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.075,
+        cache: 0.0015,
+        output: 0.300,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 待确认",
+        url: "https://tokenharbor.ai/models/deepseek-v4.1-flash-1017",
+        notes: "北京时间 22:00–08:00 错峰价；其他时段 $0.15/$0.003/$0.60；最大输出128K"
+      },
+      {
+        id: "straitly",
+        name: "Straitly",
+        category: "tier2",
+        currency: "USD",
+        input: 0.090,
+        cache: 0.0018,
+        output: 0.360,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 待确认",
+        url: "https://straitly.ai/use-cases",
+        notes: "官网列 1017，24h 恒定低价，活动期未说明"
+      },
+      {
+        id: "or-streamlake",
+        name: "OpenRouter · StreamLake (70% off)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.090,
+        cache: 0.0018,
+        output: 0.360,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 待确认",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "页面显示 70% off，结束时间未公布"
+      },
+      {
+        id: "og-ultrafast-promo",
+        name: "OpenGateway · UltraFast 优惠时段",
+        category: "tier2",
+        currency: "USD",
+        input: 0.090,
+        cache: 0.0018,
+        output: 0.360,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: true,
+        zdr: "yes",
+        zdrLabel: "🇰🇷 自托管不存正文(称)",
+        url: "https://opengateway.ai/docs/gateway/ultrafast",
+        notes: "附件报价（*）；高价时段 $0.21/$0.0042/$0.84；>256K输入翻倍"
+      },
+      {
+        id: "moat-offpeak",
+        name: "Command MOAT · 错峰",
+        category: "tier2",
+        currency: "USD",
+        input: 0.060,
+        cache: 0.0012,
+        output: 0.240,
+        monthlyFee: 10.00,
+        isMoat: true,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ 支持 CMD_ZDR=1 强制",
+        url: "https://commandcode.ai/moat",
+        notes: "Flash latest；含月费$10（年付$60摊销$5）；工作日白天高峰翻倍"
+      },
+      {
+        id: "moat-peak",
+        name: "Command MOAT · 高峰 (工作日昼)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.120,
+        cache: 0.0024,
+        output: 0.480,
+        monthlyFee: 10.00,
+        isMoat: true,
+        isOpenRouter: false,
+        unverified: true,
+        zdr: "yes",
+        zdrLabel: "✅ 支持 CMD_ZDR=1 强制",
+        url: "https://commandcode.ai/docs/resources/zdr",
+        notes: "工作日 BJT 09–12 & 14–18；高峰缓存价*待核实；强制 ZDR 可能改路由"
+      },
+      {
+        id: "boostrail",
+        name: "BoostRail",
+        category: "tier2",
+        currency: "USD",
+        input: 0.1089,
+        cache: 0.0031,
+        output: 0.3266,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 待确认",
+        url: "https://www.boostrail.com/zh/models/deepseek-v4-1-flash-1017/",
+        notes: "1017 官网详情页按量价"
+      },
+      {
+        id: "or-wafer",
+        name: "OpenRouter · Wafer",
+        category: "tier2",
+        currency: "USD",
+        input: 0.036,
+        cache: 0.010,
+        output: 0.500,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 待确认",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "陷阱注意：输入低但缓存与输出极高，仅限低缓存纯阅读/分类"
+      },
+      {
+        id: "flexai",
+        name: "🆕 FlexAI (Token Factory)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.080,
+        cache: 0.0053,
+        output: 0.605,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 需查阅隐私条款",
+        url: "https://flex.ai/",
+        notes: "2026-12-01 补充：Serverless 共享节点，低输入中等输出"
+      },
+      {
+        id: "or-qianfan",
+        name: "OpenRouter · 百度千帆 (47% off)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.1498,
+        cache: 0.00321,
+        output: 0.6046,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "❌ 非 ZDR（留存日志）",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "核查价为47% off（原83% off已过时）；涉密源码慎用"
+      },
+      {
+        id: "morph",
+        name: "🆕 Morph (morph-dsv41flash-1017)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.120,
+        cache: 0.008,
+        output: 0.800,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 需查阅隐私条款",
+        url: "https://morphllm.com/",
+        notes: "2026-12-01 补充：固定 1017 变体端点"
+      },
+      {
+        id: "chutes",
+        name: "Chutes (1017)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.195,
+        cache: 0.020,
+        output: 0.780,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "❌ 明确标注非 TEE",
+        url: "https://chutes.ai/app/chute/chutes-deepseek-ai-deepseek-v4-1-flash-1017",
+        notes: "该 1017 具体模型详情页明确非 TEE"
+      },
+      {
+        id: "ds-official-usd-offpeak",
+        name: "🆕 DeepSeek 官方国际站 (USD 错峰)",
+        category: "tier3",
+        currency: "USD",
+        input: 0.150,
+        cache: 0.003,
+        output: 0.600,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 官方条款未核实",
+        url: "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+        notes: "2026-12-01 补充：deepseek-flash 美元错峰价（含周末及中国法定假日）"
+      },
+      {
+        id: "siliconflow-intl",
+        name: "🆕 SiliconFlow 国际站 (标准低缓存)",
+        category: "tier3",
+        currency: "USD",
+        input: 0.300,
+        cache: 0.003,
+        output: 1.200,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 需查阅平台条款",
+        url: "https://siliconflow.cn/",
+        notes: "2026-12-01 补充：标准 $0.30/$1.20 阵营中缓存最低（$0.003/M）"
+      },
+      {
+        id: "ds-official-usd-peak",
+        name: "🆕 DeepSeek 官方国际站 (USD 高峰基准)",
+        category: "tier3",
+        currency: "USD",
+        input: 0.300,
+        cache: 0.006,
+        output: 1.200,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 官方条款未核实",
+        url: "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+        notes: "官方美元高峰牌价，作为全网节省百分比基准线（$93.63/1B）"
+      },
+      {
+        id: "overseas-std",
+        name: "🆕 Together / Fireworks / Nebius / Novita",
+        category: "tier3",
+        currency: "USD",
+        input: 0.300,
+        cache: 0.006,
+        output: 1.200,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 按各平台条款",
+        url: "https://www.together.ai/",
+        notes: "2026-12-01 补充对照组：统一对齐 $0.30/$1.20；Together/Baseten 另有 $0.60/$2.40 Fast 档"
+      },
+      {
+        id: "ds-official-cny-offpeak",
+        name: "DeepSeek 官方 · 国内人民币 (闲时)",
+        category: "domestic",
+        currency: "CNY",
+        input: 1.00,
+        cache: 0.02,
+        output: 4.00,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 官方条款未核实",
+        url: "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+        notes: "闲时含夜间、周末及中国法定节假日全天；高峰 ¥2/¥0.04/¥8"
+      },
+      {
+        id: "volcengine-ark",
+        name: "🆕 火山引擎方舟 (标准闲时 / 约8折经济通道)",
+        category: "domestic",
+        currency: "CNY",
+        input: 0.80,
+        cache: 0.02,
+        output: 3.20,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: true,
+        zdr: "caution",
+        zdrLabel: "🏢 企业 SLA 合规",
+        url: "https://www.volcengine.com/",
+        notes: "2026-12-01 补充：标准版对齐官方；部分经济/低优先级通道约8折"
+      },
+      {
+        id: "tencent-tokenhub",
+        name: "腾讯云 TokenHub (闲时原厂直供)",
+        category: "domestic",
+        currency: "CNY",
+        input: 1.00,
+        cache: 0.02,
+        output: 4.00,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "🏢 腾讯云规则",
+        url: "https://cloud.tencent.com/product/tokenhub",
+        notes: "新用户 100 万 tokens 体验额度；国内直连稳定"
+      },
+      {
+        id: "bailian-tokenplan",
+        name: "阿里云百炼 Token Plan 个人版 Lite",
+        category: "domestic",
+        currency: "CNY",
+        input: 0,
+        cache: 0,
+        output: 0,
+        monthlyFee: 39.00,
+        isFlatMonthly: true,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 需核实个人版条款",
+        url: "https://help.aliyun.com/en/model-studio/token-plan-personal-overview",
+        notes: "¥39/月 20,000 Credits（22:00–08:00 1017 5折）；新客¥19.5已于11-30截止"
+      },
+      {
+        id: "unorouter-free",
+        name: "UnoRouter 免费版 (:free)",
+        category: "free",
+        currency: "USD",
+        input: 0,
+        cache: 0,
+        output: 0,
+        monthlyFee: 0,
+        isFlatMonthly: true,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ ZDR 待核实",
+        url: "https://unorouter.com/en/blog/free-deepseek-api-key",
+        notes: "约 1 请求/分钟/模型；适合低频与备用兜底，不可用于大吞吐"
+      },
+      {
+        id: "modelscope-free",
+        name: "ModelScope 魔搭 (2 魔粒/次)",
+        category: "free",
+        currency: "CNY",
+        input: 0,
+        cache: 0,
+        output: 0,
+        monthlyFee: 0,
+        isFlatMonthly: true,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 非无限商用 API",
+        url: "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        notes: "每日登录可获 200 魔粒；适合轻量测试体验"
+      }
+    ];
+
+    const PRESETS = {
+      agent: { volumeB: 1.0, inputRatio: 95, cacheRate: 90 },
+      multi: { volumeB: 1.0, inputRatio: 90, cacheRate: 80 },
+      batch: { volumeB: 1.0, inputRatio: 95, cacheRate: 0 },
+      reasoning: { volumeB: 1.0, inputRatio: 70, cacheRate: 50 }
+    };
+
+    const APP_STATE = {
+      category: "all",
+      zdr: "all",
+      search: "",
+      sortBy: "cost",
+      sortDir: "asc",
+      volumeB: 1.0,
+      inputRatio: 95,
+      cacheRate: 90,
+      currency: "USD",
+      fxRate: 7.25,
+      includeOrFee: false,
+      moatAnnual: false
+    };
+
+    /**
+     * 函数说明：计算单个推理节点在当前负载参数下的月度预计总成本（统一折算为 USD 与目标显示币种）。
+     * @param {Object} provider - 厂商节点对象，包含输入/缓存/输出单价、币种、月费及标记位。
+     * @param {Object} config - 当前模拟器参数（volumeB、inputRatio、cacheRate、currency、fxRate、includeOrFee、moatAnnual）。
+     * @returns {{usdCost: number, displayCost: number, isFlat: boolean}} 返回美元基准总价、目标显示币种总价及是否为固定包月档。
+     */
+    function calculateProviderCost(provider, config) {
+      const fx = Number(config.fxRate) > 0 ? Number(config.fxRate) : 7.25;
+      let fixedFee = provider.monthlyFee || 0;
+      if (provider.isMoat && config.moatAnnual) {
+        fixedFee = 5.0;
+      }
+
+      if (provider.isFlatMonthly) {
+        const usdFlat = provider.currency === "CNY" ? fixedFee / fx : fixedFee;
+        const dispFlat = config.currency === "CNY" ? usdFlat * fx : usdFlat;
+        return { usdCost: usdFlat, displayCost: dispFlat, isFlat: true };
+      }
+
+      const totalMillion = config.volumeB * 1000;
+      const inputPct = config.inputRatio / 100;
+      const outputPct = 1 - inputPct;
+      const cachePct = config.cacheRate / 100;
+
+      const uncachedInputM = totalMillion * inputPct * (1 - cachePct);
+      const cachedInputM = totalMillion * inputPct * cachePct;
+      const outputM = totalMillion * outputPct;
+
+      let variableCost = uncachedInputM * provider.input + cachedInputM * provider.cache + outputM * provider.output;
+      if (provider.isOpenRouter && config.includeOrFee) {
+        variableCost *= 1.055;
+      }
+
+      const nativeTotal = variableCost + fixedFee;
+      const usdCost = provider.currency === "CNY" ? nativeTotal / fx : nativeTotal;
+      const displayCost = config.currency === "CNY" ? usdCost * fx : usdCost;
+      return { usdCost: usdCost, displayCost: displayCost, isFlat: false };
+    }
+
+    /**
+     * 函数说明：按分类标签、ZDR 隐私过滤、搜索关键词及排序字段对全部节点进行筛选和排序。
+     * @param {Array<Object>} providers - 原始厂商节点数组。
+     * @param {Object} state - 当前筛选、排序与成本计算配置状态对象。
+     * @returns {Array<Object>} 附加了计算成本（_calc）后的已排序节点数组。
+     */
+    function filterAndSortProviders(providers, state) {
+      const q = (state.search || "").trim().toLowerCase();
+      const fx = Number(state.fxRate) > 0 ? Number(state.fxRate) : 7.25;
+
+      const filtered = providers
+        .map((item) => ({ ...item, _calc: calculateProviderCost(item, state) }))
+        .filter((item) => {
+          if (state.category !== "all" && item.category !== state.category) return false;
+          if (state.zdr !== "all" && item.zdr !== state.zdr) return false;
+          if (q) {
+            const hay = (item.name + " " + item.notes + " " + item.zdrLabel).toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+      const dir = state.sortDir === "desc" ? -1 : 1;
+      filtered.sort((a, b) => {
+        if (state.sortBy === "cost") {
+          return (a._calc.usdCost - b._calc.usdCost) * dir;
+        }
+        const aVal = a.currency === "CNY" ? a[state.sortBy] / fx : a[state.sortBy];
+        const bVal = b.currency === "CNY" ? b[state.sortBy] / fx : b[state.sortBy];
+        return (aVal - bVal) * dir;
+      });
+      return filtered;
+    }
+
+    /**
+     * 函数说明：根据当前计算结果渲染顶部 4 个核心 KPI 摘要卡片（最低按量、$39 封顶对比、相对官方节省幅度与节点总数）。
+     * @param {Array<Object>} rankedList - 经过筛选和排序（含 _calc）的节点列表。
+     * @param {Object} config - 当前全局配置对象。
+     * @returns {void} 直接更新 #summaryCards 容器 DOM。
+     */
+    function renderSummaryCards(rankedList, config) {
+      const container = document.getElementById("summaryCards");
+      const symbol = config.currency === "CNY" ? "¥" : "$";
+      const fx = Number(config.fxRate) > 0 ? Number(config.fxRate) : 7.25;
+
+      const paidPayg = rankedList.filter((p) => !p.isFlatMonthly && p.category !== "free");
+      const cheapest = paidPayg.length ? paidPayg.slice().sort((a, b) => a._calc.usdCost - b._calc.usdCost)[0] : null;
+      const officialPeak = PROVIDERS.find((p) => p.id === "ds-official-usd-peak");
+      const officialCalc = officialPeak ? calculateProviderCost(officialPeak, config) : { usdCost: 93.63, displayCost: 93.63 };
+
+      const unlimitedUsd = 39.0;
+      const unlimitedDisp = config.currency === "CNY" ? unlimitedUsd * fx : unlimitedUsd;
+      const savingPct = cheapest && officialCalc.usdCost > 0
+        ? Math.max(0, (1 - cheapest._calc.usdCost / officialCalc.usdCost) * 100)
+        : 0;
+
+      const breakevenHint = cheapest && cheapest._calc.usdCost > 0
+        ? (unlimitedUsd / (cheapest._calc.usdCost / config.volumeB)).toFixed(2) + "B/月"
+        : "—";
+
+      container.innerHTML = `
+        <div class="kpi-card">
+          <div class="kpi-label">当前负载最低付费按量</div>
+          <div class="kpi-value" style="color:var(--green);">${cheapest ? symbol + cheapest._calc.displayCost.toFixed(2) : "—"}</div>
+          <div class="kpi-desc">${cheapest ? cheapest.name : "无匹配节点"}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">OpenScale $39 个人封顶</div>
+          <div class="kpi-value" style="color:var(--accent);">${symbol + unlimitedDisp.toFixed(2)}</div>
+          <div class="kpi-desc">对比当前最低按量盈亏拐点：<strong>${breakevenHint}</strong></div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">相对官方国际站高峰节省</div>
+          <div class="kpi-value" style="color:var(--amber);">-${savingPct.toFixed(1)}%</div>
+          <div class="kpi-desc">官方高峰同负载参考：${symbol + officialCalc.displayCost.toFixed(2)}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">当前展示节点 / 总收录</div>
+          <div class="kpi-value">${rankedList.length} / ${PROVIDERS.length}</div>
+          <div class="kpi-desc">${config.volumeB.toFixed(1)}B · ${config.inputRatio}%输入 · ${config.cacheRate}%缓存</div>
+        </div>
+      `;
+    }
+
+    /**
+     * 函数说明：渲染主对比表格行，包含单价明细、动态成本进度条、ZDR 状态标签及说明备注。
+     * @param {Array<Object>} rankedList - 已排序的节点数组（含 _calc）。
+     * @param {Object} config - 当前全局配置对象。
+     * @returns {void} 直接更新 #comparisonBody 表格内容。
+     */
+    function renderComparisonTable(rankedList, config) {
+      const tbody = document.getElementById("comparisonBody");
+      const symbol = config.currency === "CNY" ? "¥" : "$";
+      const officialPeak = PROVIDERS.find((p) => p.id === "ds-official-usd-peak");
+      const maxBaseline = officialPeak ? calculateProviderCost(officialPeak, config).usdCost : 93.63;
+
+      if (!rankedList.length) {
+        tbody.innerHTML = `<tr><td colspan="7" style="text-align:center;color:var(--text-muted);padding:28px;">没有匹配当前筛选条件的节点，请尝试放宽过滤条件。</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = rankedList.map((p) => {
+        const curPrefix = p.currency === "CNY" ? "¥" : "$";
+        const star = p.unverified ? "*" : "";
+        const priceIn = p.isFlatMonthly ? "包月/额度" : `${curPrefix}${p.input.toFixed(p.input < 0.05 ? 4 : 3)}${star}`;
+        const priceCache = p.isFlatMonthly ? "—" : `${curPrefix}${p.cache.toFixed(p.cache < 0.01 ? 4 : 3)}${star}`;
+        const priceOut = p.isFlatMonthly ? "—" : `${curPrefix}${p.output.toFixed(3)}${star}`;
+
+        const ratioPct = maxBaseline > 0 ? Math.min(100, Math.max(3, (p._calc.usdCost / maxBaseline) * 100)) : 0;
+        const zdrBadgeClass = p.zdr === "yes" ? "badge-green" : "badge-amber";
+        const orTag = p.isOpenRouter ? `<span class="badge badge-muted">OR${config.includeOrFee ? " 含5.5%" : " +5.5%另计"}</span>` : "";
+        const unverifiedTag = p.unverified ? `<span class="badge badge-amber">待页核</span>` : "";
+
+        return `
+          <tr>
+            <td>
+              <div class="provider-name">
+                <a href="${p.url}" target="_blank" rel="noopener noreferrer">${p.name}</a>
+                ${orTag} ${unverifiedTag}
+              </div>
+              <div class="provider-meta">${p.currency === "CNY" ? "人民币结算" : "美元结算"}${p.monthlyFee ? ` · 固定费 ${curPrefix}${p.isMoat && config.moatAnnual ? "5.00(年摊)" : p.monthlyFee.toFixed(2)}/月` : ""}</div>
+            </td>
+            <td class="num">${priceIn}</td>
+            <td class="num">${priceCache}</td>
+            <td class="num">${priceOut}</td>
+            <td class="cost-cell">
+              <div class="cost-row">
+                <span class="cost-main">${p.category === "free" ? "免费额度" : symbol + p._calc.displayCost.toFixed(2)}</span>
+                <span class="provider-meta">${p.category === "free" ? "0" : ((p._calc.usdCost / maxBaseline) * 100).toFixed(0) + "% 基准"}</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" style="width:${p.category === "free" ? 2 : ratioPct}%;"></div></div>
+            </td>
+            <td><span class="badge ${zdrBadgeClass}">${p.zdrLabel}</span></td>
+            <td style="font-size:0.81rem;color:var(--text-muted);max-width:290px;">${p.notes}</td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    /**
+     * 函数说明：应用指定的预设工作负载场景，并同步滑块数值与高亮按钮状态，触发重新计算与渲染。
+     * @param {string} presetKey - 预设键名（'agent' | 'multi' | 'batch' | 'reasoning'）。
+     * @returns {void} 更新全局状态与 UI 控件。
+     */
+    function applyPreset(presetKey) {
+      const preset = PRESETS[presetKey];
+      if (!preset) return;
+      APP_STATE.volumeB = preset.volumeB;
+      APP_STATE.inputRatio = preset.inputRatio;
+      APP_STATE.cacheRate = preset.cacheRate;
+
+      document.getElementById("volumeSlider").value = String(preset.volumeB);
+      document.getElementById("inputRatioSlider").value = String(preset.inputRatio);
+      document.getElementById("cacheRateSlider").value = String(preset.cacheRate);
+
+      document.querySelectorAll(".preset-btn").forEach((btn) => {
+        btn.classList.toggle("btn-active", btn.dataset.preset === presetKey);
+      });
+
+      document.getElementById("volumeLabel").textContent = `${APP_STATE.volumeB.toFixed(1)} B`;
+      document.getElementById("inputRatioLabel").textContent = `${APP_STATE.inputRatio}%`;
+      document.getElementById("outputRatioLabel").textContent = `${100 - APP_STATE.inputRatio}%`;
+      document.getElementById("cacheRateLabel").textContent = `${APP_STATE.cacheRate}%`;
+
+      const ranked = filterAndSortProviders(PROVIDERS, APP_STATE);
+      renderSummaryCards(ranked, APP_STATE);
+      renderComparisonTable(ranked, APP_STATE);
+    }
+
+    /**
+     * 函数说明：在浅色（light）和深色（dark）主题之间切换，并同步更新切换按钮的图标与文本。
+     * @returns {string} 返回切换后的当前主题名称（'light' 或 'dark'）。
+     */
+    function toggleTheme() {
+      const root = document.documentElement;
+      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      const btn = document.getElementById("themeToggleBtn");
+      if (btn) {
+        btn.textContent = next === "dark" ? "☀️ 浅色模式" : "🌙 深色模式";
+      }
+      return next;
+    }
+
+    /**
+     * 函数说明：将页面上的 OpenRouter 锁路由 JSON 模板复制到系统剪贴板，并给出短暂的状态反馈。
+     * @param {HTMLElement} buttonEl - 触发复制操作的按钮元素。
+     * @returns {Promise<void>} 异步完成复制操作并更新按钮提示文案。
+     */
+    async function copyRoutingSnippet(buttonEl) {
+      const code = document.getElementById("routingSnippet")?.textContent || "";
+      try {
+        await navigator.clipboard.writeText(code);
+        const oldText = buttonEl.textContent;
+        buttonEl.textContent = "✅ 已复制";
+        setTimeout(() => { buttonEl.textContent = oldText; }, 1600);
+      } catch (_err) {
+        buttonEl.textContent = "请手动选择复制";
+      }
+    }
+
+    /**
+     * 函数说明：初始化页面所有交互事件监听器（滑块、预设、分类标签、搜索、排序、主题切换与复制）并执行首次渲染。
+     * @returns {void} 无返回值。
+     */
+    function initApp() {
+      const refresh = () => {
+        document.getElementById("volumeLabel").textContent = `${APP_STATE.volumeB.toFixed(1)} B`;
+        document.getElementById("inputRatioLabel").textContent = `${APP_STATE.inputRatio}%`;
+        document.getElementById("outputRatioLabel").textContent = `${100 - APP_STATE.inputRatio}%`;
+        document.getElementById("cacheRateLabel").textContent = `${APP_STATE.cacheRate}%`;
+        const ranked = filterAndSortProviders(PROVIDERS, APP_STATE);
+        renderSummaryCards(ranked, APP_STATE);
+        renderComparisonTable(ranked, APP_STATE);
+      };
+
+      document.getElementById("volumeSlider").addEventListener("input", (e) => {
+        APP_STATE.volumeB = parseFloat(e.target.value);
+        refresh();
+      });
+      document.getElementById("inputRatioSlider").addEventListener("input", (e) => {
+        APP_STATE.inputRatio = parseInt(e.target.value, 10);
+        refresh();
+      });
+      document.getElementById("cacheRateSlider").addEventListener("input", (e) => {
+        APP_STATE.cacheRate = parseInt(e.target.value, 10);
+        refresh();
+      });
+      document.getElementById("currencySelect").addEventListener("change", (e) => {
+        APP_STATE.currency = e.target.value;
+        refresh();
+      });
+      document.getElementById("fxRateInput").addEventListener("input", (e) => {
+        APP_STATE.fxRate = parseFloat(e.target.value) || 7.25;
+        refresh();
+      });
+      document.getElementById("includeOrFee").addEventListener("change", (e) => {
+        APP_STATE.includeOrFee = e.target.checked;
+        refresh();
+      });
+      document.getElementById("moatAnnualToggle").addEventListener("change", (e) => {
+        APP_STATE.moatAnnual = e.target.checked;
+        refresh();
+      });
+      document.getElementById("zdrFilter").addEventListener("change", (e) => {
+        APP_STATE.zdr = e.target.value;
+        refresh();
+      });
+      document.getElementById("searchInput").addEventListener("input", (e) => {
+        APP_STATE.search = e.target.value;
+        refresh();
+      });
+
+      document.querySelectorAll(".preset-btn").forEach((btn) => {
+        btn.addEventListener("click", () => applyPreset(btn.dataset.preset));
+      });
+
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          APP_STATE.category = btn.dataset.cat;
+          document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("btn-active"));
+          btn.classList.add("btn-active");
+          refresh();
+        });
+      });
+
+      document.querySelectorAll("th.sortable").forEach((th) => {
+        th.addEventListener("click", () => {
+          const key = th.dataset.sort;
+          if (APP_STATE.sortBy === key) {
+            APP_STATE.sortDir = APP_STATE.sortDir === "asc" ? "desc" : "asc";
+          } else {
+            APP_STATE.sortBy = key;
+            APP_STATE.sortDir = "asc";
+          }
+          refresh();
+        });
+      });
+
+      document.getElementById("themeToggleBtn").addEventListener("click", toggleTheme);
+      document.getElementById("copySnippetBtn").addEventListener("click", (e) => copyRoutingSnippet(e.currentTarget));
+
+      refresh();
+    }
+
+    if (typeof window !== "undefined" && typeof document !== "undefined") {
+      document.addEventListener("DOMContentLoaded", initApp);
+    }
+  </script>
+</body>
+</html>
