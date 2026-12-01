@@ -333,7 +333,7 @@
         <h1 class="brand-title">
           ⚡ ChainLLM · DeepSeek V4.1 Flash 1017 性价比雷达
           <span class="badge badge-blue">1M Context</span>
-          <span class="badge badge-green">核查更新 2026-12-01</span>
+          <span class="badge badge-green">核查更新 2026-12-02</span>
         </h1>
         <p class="brand-sub">
           基于固定快照 <code>DeepSeek V4.1 Flash 1017</code>（官方别名 <code>deepseek-flash</code>），合并核验全网超低价节点、国内云渠道与官方标准对照组。
@@ -502,6 +502,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-02 02:01 (UTC+8) · 复核与避坑补充：</strong>MartLLM、OpenGateway Eco、OpenScale Standard、NagaAI、Engy 及 DeepSeek 官方均维持稳定；补充 LLMTR 必须显式指定 engy 路由（默认路由贵近 4 倍）、OpenScale 勿误选 Fast 档（$0.28/$1.10）、Nous Portal 10 天促销剩余约 2 天。</li>
           <li><strong>2026-12-01 10:50 (UTC+8) · 价格核查刷新：</strong>OpenGateway Flash Eco 升级为官网已核实（90% off 常驻，&gt;256K 确认 2×）；OpenGateway UltraFast 调整为 50% off（$0.150 / $0.003 / $0.600）；OpenRouter · Sail Research 监测到上浮波动（$0.05–$0.101 / $0.15–$0.30）；阿里云百炼 ¥19.5 新客首购到期恢复 ¥39/月；Nous Portal 确认 $0.030/$0.120 促销仍有效。</li>
           <li><strong>2026-12-01 10:45 (UTC+8) · 新增中转：</strong>并入 MartLLM（$4.49/1B 实时竞价，5.5%+$0.50 充值费，非 ZDR）与 CrowLLM（付费对齐标准价 ~$0.30/$1.20，:free 不含 1017）。</li>
           <li><strong>2026-12-01 00:10 (UTC+8) · 扩展对比矩阵：</strong>补齐 DeepSeek 国际站 USD 基准、FlexAI、Morph、火山引擎方舟、硅基流动及海外一线对照组。</li>
@@ -559,7 +560,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 端到端 ZDR 未核实",
         url: "https://portal.nousresearch.com/models?onSale=1",
-        notes: "11-24公告10天促销（约12-04前后止）；缓存价*来自第三方目录，需实账确认"
+        notes: "12-02复核仍有效（80% off）；11-24起10天促销最后约2天（约12-04止）；缓存价*待实账"
       },
       {
         id: "relay-fast",
@@ -623,7 +624,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 需确认是否透传 Engy ZDR",
         url: "https://llmtr.com/docs/en/gateway/engy/",
-        notes: "固定 ID engy/deepseek-v4.1-flash-1017-engy，文档明确列价"
+        notes: "必须指定 engy/deepseek-v4.1-flash-1017-engy；坑：默认路由 $0.20/$0.60 贵近4倍"
       },
       {
         id: "or-sail",
@@ -671,7 +672,7 @@
         zdr: "yes",
         zdrLabel: "✅ 账户可启用 ZDR",
         url: "https://openscale.so/pricing",
-        notes: "24h 恒定低价、固定 ID；开启 ZDR 后 Chat 不落盘，Batch 不可用"
+        notes: "24h恒定低价；开启ZDR后Chat不落盘，Batch不可用；坑：勿误选Fast档($0.28/$1.10)"
       },
       {
         id: "openscale-unlimited",
