@@ -465,6 +465,7 @@
           <li><strong>低输入+高缓存/输出陷阱：</strong>如 Wafer（输入 $0.036 但缓存 $0.010、输出 $0.500），多轮 Agent 下成本反超 OpenScale。</li>
           <li><strong>$39 包月盈亏线：</strong>OpenScale Unlimited Lite 对比自家按量约 <strong>1.92B/月</strong>，对比 Eco ≤256K 约 <strong>4.17B/月</strong>（限单人单 Agent，不含 Batch）。</li>
           <li><strong>ZDR 必核项：</strong>OpenScale 需在账户设置主动启用 ZDR（Responses API 默认可保留 30 天）；Chutes 1017 明确<strong>非 TEE</strong>；百度千帆非 ZDR。</li>
+          <li><strong>竞价撮合与社区中转避坑（MartLLM / CrowLLM）：</strong>MartLLM 均价仅 <strong>$4.49/1B</strong>（无固定截止期），但刷卡充值收 <code>5.5% + $0.50</code>，多卖家路由不保证端到端 ZDR；CrowLLM 付费 1017 无折扣（$0.30/$1.20），<code>:free</code> 不含 1017，均切忌大额预存。</li>
         </ul>
       </div>
 
@@ -500,6 +501,22 @@
 
   <script>
     const PROVIDERS = [
+      {
+        id: "martllm",
+        name: "🆕 MartLLM (多卖家实时竞价)",
+        category: "tier1",
+        currency: "USD",
+        input: 0.0128,
+        cache: 0.000511,
+        output: 0.0568,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 端到端 ZDR 未保证",
+        url: "https://martllm.com/",
+        notes: "无固定活动截止期，实时竞价动态波动；坑：刷卡充值收5.5%+$0.50，下游卖家路由不透明勿存大额"
+      },
       {
         id: "og-eco-le256",
         name: "OpenGateway · Flash Eco (≤256K)",
@@ -1000,6 +1017,22 @@
         notes: "2026-12-01 补充对照组：统一对齐 $0.30/$1.20；Together/Baseten 另有 $0.60/$2.40 Fast 档"
       },
       {
+        id: "crowllm-paid",
+        name: "🆕 CrowLLM (付费 1017 节点)",
+        category: "tier3",
+        currency: "USD",
+        input: 0.300,
+        cache: 0.006,
+        output: 1.200,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: true,
+        zdr: "caution",
+        zdrLabel: "⚠️ 称Zero-Log，ZDR未核实",
+        url: "https://crowllm.com/",
+        notes: "无促销折扣，与官方高峰同价；坑：付费1017无性价比，社区型中转勿存大额"
+      },
+      {
         id: "ds-official-cny-offpeak",
         name: "DeepSeek 官方 · 国内人民币 (闲时)",
         category: "domestic",
@@ -1080,6 +1113,23 @@
         zdrLabel: "⚠️ ZDR 待核实",
         url: "https://unorouter.com/en/blog/free-deepseek-api-key",
         notes: "约 1 请求/分钟/模型；适合低频与备用兜底，不可用于大吞吐"
+      },
+      {
+        id: "crowllm-free",
+        name: "🆕 CrowLLM 免费与签到额度 (:free)",
+        category: "free",
+        currency: "USD",
+        input: 0,
+        cache: 0,
+        output: 0,
+        monthlyFee: 0,
+        isFlatMonthly: true,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 称Zero-Log，ZDR未核实",
+        url: "https://crowllm.com/",
+        notes: "坑：:free 仅含 V4 Flash 等旧版而非 1017；注册赠金+Discord签到，高峰易限流/503"
       },
       {
         id: "modelscope-free",
