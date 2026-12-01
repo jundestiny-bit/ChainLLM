@@ -497,6 +497,18 @@
         </ul>
       </div>
     </details>
+
+    <details style="margin-top:16px;">
+      <summary>📝 数据变更日志 (Changelog)</summary>
+      <div style="margin-top:12px;font-size:0.86rem;">
+        <ul>
+          <li><strong>2026-12-01 10:50 (UTC+8) · 价格核查刷新：</strong>OpenGateway Flash Eco 升级为官网已核实（90% off 常驻，&gt;256K 确认 2×）；OpenGateway UltraFast 调整为 50% off（$0.150 / $0.003 / $0.600）；OpenRouter · Sail Research 监测到上浮波动（$0.05–$0.101 / $0.15–$0.30）；阿里云百炼 ¥19.5 新客首购到期恢复 ¥39/月；Nous Portal 确认 $0.030/$0.120 促销仍有效。</li>
+          <li><strong>2026-12-01 10:45 (UTC+8) · 新增中转：</strong>并入 MartLLM（$4.49/1B 实时竞价，5.5%+$0.50 充值费，非 ZDR）与 CrowLLM（付费对齐标准价 ~$0.30/$1.20，:free 不含 1017）。</li>
+          <li><strong>2026-12-01 00:10 (UTC+8) · 扩展对比矩阵：</strong>补齐 DeepSeek 国际站 USD 基准、FlexAI、Morph、火山引擎方舟、硅基流动及海外一线对照组。</li>
+          <li><strong>2026-11-30 · 基准建档：</strong>确立 DeepSeek V4.1 Flash 1017 统一 1B/2B/4B 算账口径与 ZDR 核查基线。</li>
+        </ul>
+      </div>
+    </details>
   </div>
 
   <script>
@@ -527,11 +539,11 @@
         output: 0.120,
         monthlyFee: 0,
         isOpenRouter: false,
-        unverified: true,
+        unverified: false,
         zdr: "yes",
         zdrLabel: "🇰🇷 自托管不存正文(称)",
         url: "https://opengateway.ai/promo",
-        notes: "零月费；历史附件价（*），1017版本与到期日待页复核；>256K或升至$0.060输入"
+        notes: "2026-12-01 官网已核实：90% off 常驻折扣，零月费；>256K 确认按 2× 计费"
       },
       {
         id: "nous-portal",
@@ -583,7 +595,7 @@
       },
       {
         id: "og-eco-gt256",
-        name: "OpenGateway · Flash Eco (>256K 条件测算)",
+        name: "OpenGateway · Flash Eco (>256K 2× 计费)",
         category: "tier1",
         currency: "USD",
         input: 0.060,
@@ -591,11 +603,11 @@
         output: 0.120,
         monthlyFee: 0,
         isOpenRouter: false,
-        unverified: true,
+        unverified: false,
         zdr: "yes",
         zdrLabel: "🇰🇷 自托管不存正文(称)",
-        url: "https://opengateway.ai/docs/gateway/ultrafast",
-        notes: "按附件假设>256K输入翻倍测算；Eco是否适用该规则待官网明确证实"
+        url: "https://opengateway.ai/promo",
+        notes: "2026-12-01 官网已确认 >256K 上下文按 2× 计费"
       },
       {
         id: "llmtr-engy",
@@ -627,7 +639,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 节点 ZDR 待确认",
         url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        notes: "已核实全网最低输出价 $0.100/M；建议开启 allow_fallbacks: false 锁路由"
+        notes: "11-30低价快照；⚠️12-01监测存在上浮波动（$0.05–$0.101/$0.15–$0.30），以实时页为准"
       },
       {
         id: "or-ambient",
@@ -808,19 +820,19 @@
       },
       {
         id: "og-ultrafast-promo",
-        name: "OpenGateway · UltraFast 优惠时段",
+        name: "OpenGateway · UltraFast (50% off 促销)",
         category: "tier2",
         currency: "USD",
-        input: 0.090,
-        cache: 0.0018,
-        output: 0.360,
+        input: 0.150,
+        cache: 0.003,
+        output: 0.600,
         monthlyFee: 0,
         isOpenRouter: false,
-        unverified: true,
+        unverified: false,
         zdr: "yes",
         zdrLabel: "🇰🇷 自托管不存正文(称)",
-        url: "https://opengateway.ai/docs/gateway/ultrafast",
-        notes: "附件报价（*）；高价时段 $0.21/$0.0042/$0.84；>256K输入翻倍"
+        url: "https://opengateway.ai/promo",
+        notes: "2026-12-01更新：官网当前50% off（旧-70%/-30%分时作废）；>256K按2×计费"
       },
       {
         id: "moat-offpeak",
@@ -1095,7 +1107,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 需核实个人版条款",
         url: "https://help.aliyun.com/en/model-studio/token-plan-personal-overview",
-        notes: "¥39/月 20,000 Credits（22:00–08:00 1017 5折）；新客¥19.5已于11-30截止"
+        notes: "¥39/月 20,000 Credits（22:00–08:00 1017 5折）；¥19.5新客活动已于11-30过期"
       },
       {
         id: "unorouter-free",
