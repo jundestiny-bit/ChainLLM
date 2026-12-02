@@ -468,6 +468,7 @@
           <li><strong>竞价撮合与社区中转避坑（MartLLM / CrowLLM）：</strong>MartLLM 1017 均价 <strong>$4.49/1B</strong>（12-02 通用路由均价上浮至 ~$0.049/$0.184），刷卡收 <code>5.5% + $0.50</code>，不保证 ZDR；CrowLLM 付费 1017 无折扣（$0.30/$1.20），<code>:free</code> 不含 1017。</li>
           <li><strong>DeepRelay.ai 优缺点：</strong>优势是 <code>$0.99–$4.99/月</code> 极低包月门槛且聚合多模态模型；<strong>核心缺点是缓存命中按全额输入计费/扣额度</strong>（90% 缓存 Agent 按量达 <strong>$51.75/1B</strong>）、GLM/Kimi 按 12×–24× 扣减、周日硬重置、ZDR 未核实。</li>
           <li><strong>Infron.ai（原 OneRouter）优缺点：</strong>优势是原生支持 <code>provider.zdr: true</code>、TEE 机密计算与欧美节点锁定及免费 BYOK；缺点是 1017 折扣下限仅 <strong>$28.45/1B</strong>、充值收 <code>5% + $0.35</code>、<code>:free</code> 需保留 $5 最低余额、SOC 2 尚在推进中。</li>
+          <li><strong>Fortytwo Network 优缺点：</strong>优势是去中心化 Swarm 共识推理不额外计费、默认 ZDR、零月费；缺点是 1017 成本达 <strong>$100.47/1B</strong>（缓存读 $0.014 偏贵）、P2P 首字延迟偏高、模型生态较少。</li>
         </ul>
       </div>
 
@@ -504,6 +505,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-02 14:00 (UTC+8) · 新增 Fortytwo Network：</strong>并入去中心化 Swarm 推理服务商 Fortytwo Network（$0.300 / $0.014 / $1.200，1B=$100.47），标明默认 ZDR/Swarm 免计费优势及高缓存单价/高延迟缺点。</li>
           <li><strong>2026-12-02 13:35 (UTC+8) · 新增 Infron.ai：</strong>并入 Infron.ai（原 OneRouter），1017 折扣池下限 $0.120/$0.0024/$0.300（1B=$28.45），支持 provider.zdr: true、TEE 机密计算与欧美节点锁定及免费 BYOK；注意充值收 5%+$0.35 及 :free 需保留 $5 最低余额。</li>
           <li><strong>2026-12-02 13:15 (UTC+8) · 新增 DeepRelay.ai + 刷新：</strong>新增 DeepRelay.ai（订阅 $0.99–$4.99/月、错峰按量 $0.045/$0.18，标明优势与缓存全额计费/高倍率/ZDR未核实缺点，90%缓存下 1B=$51.75）；刷新 MartLLM 通用路由均价上浮至 ~$0.0494/$0.1839（1017快照维持 $0.0128/$0.0568）；OpenGateway Eco/Nous/官方维持稳定。</li>
           <li><strong>2026-12-02 02:01 (UTC+8) · 复核与避坑补充：</strong>MartLLM、OpenGateway Eco、OpenScale Standard、NagaAI、Engy 及 DeepSeek 官方均维持稳定；补充 LLMTR 必须显式指定 engy 路由（默认路由贵近 4 倍）、OpenScale 勿误选 Fast 档（$0.28/$1.10）、Nous Portal 10 天促销剩余约 2 天。</li>
@@ -1097,6 +1099,22 @@
         zdrLabel: "⚠️ 称Zero-Log，ZDR未核实",
         url: "https://crowllm.com/",
         notes: "无促销折扣，与官方高峰同价；坑：付费1017无性价比，社区型中转勿存大额"
+      },
+      {
+        id: "fortytwo",
+        name: "🆕 Fortytwo Network (Swarm 共识)",
+        category: "tier3",
+        currency: "USD",
+        input: 0.300,
+        cache: 0.014,
+        output: 1.200,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ 默认 ZDR (Swarm)",
+        url: "https://fortytwo.network/",
+        notes: "优势：默认ZDR、Swarm共识开销免计费、$5起预付；缺点：缓存$0.014偏贵(1B=$100.47)、P2P延迟较高"
       },
       {
         id: "ds-official-cny-offpeak",

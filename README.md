@@ -90,6 +90,7 @@
 | 🆕 **Together AI / Fireworks / Nebius / Novita** | `$0.300` | `$0.006` | `$1.200` | `$93.63` | 统一对齐官方标准牌价；Together 另有 `$0.60 / $0.012 / $2.40` Fast 极速档；Nebius 支持独占副本按分钟计费 |
 | 🆕 **CrowLLM** *(付费 `1017` 节点)* | `~$0.300` | `$0.006*` | `~$1.200` | `~$93.63` | **无促销折扣**，与官方高峰同价；**坑：付费 `1017` 无性价比**，平台宣称 Zero-Log 但上游端到端 ZDR 未核实，不建议大额预存 |
 | 🆕 **Baseten** *(Standard / Fast)* | `$0.300` / `$0.600` | `$0.007` / `$0.014` | `$1.200` / `$2.400` | `$94.49` / `$188.97` | 偏向企业级定制部署与极速低延迟路由 |
+| 🆕 **Fortytwo Network** *(Swarm 群智共识)* | `$0.300` | `$0.014` | `$1.200` | **`$100.47`** | `2026-12-02` 新增：默认 ZDR、零月费（`$5` 起预付）、自动免费写缓存、Swarm 中间共识不额外计费；**坑：缓存读价 `$0.014` 偏高（1B 反超官方高峰），延迟较中心化集群高** |
 
 ---
 
@@ -175,6 +176,9 @@
 8. **Infron.ai（原 OneRouter）优势与缺点拆解（`2026-12-02` 新增评估）**：
    * **✅ 优势**：① **原生支持 `provider.zdr: true` + TEE 机密计算**，并可将 DeepSeek 流量锁定到法兰克福 / 弗吉尼亚等欧美数据中心；② **全生态 400+ 模型聚合且 BYOK 免费**，闭源旗舰 0% 加价透传；③ 借助阿里云/百度/腾讯云/BytePlus 合作伙伴节点提供最高 40%–60% 折扣。
    * **❌ 缺点与坑**：① `1017` 折扣池下限（`$28.45/1B`）仅处中游，不如 OpenGateway / OpenScale 便宜；② **充值收取约 `5% + $0.35` 平台费**；③ `:free` 免费模型要求账户保留 **`$5` 最低余额**；④ 由 OneRouter 改名过渡期，部分旧文档 URL 混用，SOC 2 Type II 审计尚在推进中。
+9. **Fortytwo Network（`fortytwo.network`）优势与缺点拆解（`2026-12-02` 新增评估）**：
+   * **✅ 优势**：① **去中心化 Swarm 群智共识推理**，多节点交叉评审验证的中间通信开销**不向用户额外计费**；② **默认全链路 ZDR**，抗单点故障与抗审查；③ 零月费（Stripe `$5` 起预付）、自动免费写缓存，另提供免费型号 `nvidia/nemotron-3.5-super-vl:free`。
+   * **❌ 缺点与坑**：① **1017 性价比偏低（1B 达 `$100.47`）**——输入/输出对齐官方高峰（`$0.30/$1.20`），且缓存读价高达 **`$0.014/M`**（官方高峰的 2.3 倍），重度 Agent 成本反超官方；② **网络延迟偏高**——去中心化 P2P 消费级节点 + 多节点共识投票导致 TTFT 明显高于中心化 GPU 集群；③ **模型生态小**（仅数款精选模型），不适合高并发低延迟 Coding Agent。
 
 ---
 
@@ -197,6 +201,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-02 14:00** | ➕ 新增中转 | **新增 Fortytwo Network**（`fortytwo.network`）：`1017` 报价 `$0.300 / $0.014 / $1.200`（`1B=$100.47`）；标明**优势**（默认 ZDR、Swarm 共识中间开销免计费、零月费）与**缺点**（缓存读 `$0.014` 贵于官方高峰、去中心化首字延迟偏高、模型较少）。 |
 | **2026-12-02 13:35** | ➕ 新增中转 | **新增 Infron.ai**（原 OneRouter）：`1017` 折扣池下限 `$0.120/$0.0024/$0.300`（`1B=$28.45`），标准均价 `~$0.16/$0.01/$0.67`；支持 `provider.zdr: true`、**TEE 机密计算**及欧美节点锁定与免费 BYOK；需注意 `5%+$0.35` 充值费及 `:free` 需 `$5` 最低余额。 |
 | **2026-12-02 13:15** | ➕ 新增厂商 + 刷新 | **新增 DeepRelay.ai**（订阅 `$0.99–$4.99/月`、错峰按量 `$0.045/$0.18`，已明确标出**优势**与**缓存全额计费/高倍率/ZDR 未核实等缺点**，在 90% 缓存 Agent 下 1B 实算达 `$51.75`）；**刷新 MartLLM**：通用 `v4.1-flash` 市场均价上浮至 `~$0.0494/$0.1839`（最低单仍探底 `$0.00785/$0.0354`），`1017` 固定快照维持 `$0.0128/$0.0568`；**OpenGateway Eco / Nous Portal / DeepSeek 官方**确认维持不变。 |
 | **2026-12-02 02:01** | 🔍 复核与避坑补充 | 全量复核 Tier 1 主力报价：**MartLLM**（`$0.0128/$0.0568`）、**OpenGateway Eco**（`$0.03/$0.12`）、**OpenScale Standard**（`$0.06/$0.24`）、**NagaAI**（`$0.0225/$0.125` 起）、**Engy**（`$0.06/$0.24`）及 **DeepSeek 官方**均维持稳定；**新增避坑**：① **LLMTR** 默认 `deepseek/deepseek-v4.1-flash-1017` 路由实为 `$0.20/$0.60`，必须指定 `engy/deepseek-v4.1-flash-1017-engy`；② **OpenScale** 另有 Fast 档（`$0.28/$1.10`），勿误选；③ **Nous Portal** 10 天促销进入最后约 2 天（预计 `12-04` 截止）。 |
@@ -215,5 +220,5 @@
 - **Command Code MOAT**：[MOAT 文档](https://commandcode.ai/docs/moat) · [会员价格](https://commandcode.ai/moat) · [ZDR 说明](https://commandcode.ai/docs/resources/zdr)
 - **OpenRouter**：[1017 节点实时价格](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) · [平台费率](https://openrouter.ai/pricing) · [Provider 路由控制](https://learn.openrouter.ai/courses/control-routing/provider-selection)
 - **超低价新锐节点**：[Nous 促销页](https://portal.nousresearch.com/models?onSale=1) · [Nous 活动报道](https://news.sulat.com/2026/11/24/nous-portal-deepseek-flash/) · [ModelDirectory 缓存目录](https://www.modeldirectory.dev/models/deepseek-v4-1-flash-1017) · [NagaAI 1017](https://naga.ac/models/deepseek/deepseek-v4.1-flash-1017) · [LLMTR Engy 文档](https://llmtr.com/docs/en/gateway/engy/) · [Engy 定价](https://engy.ai/docs/get-started/models-and-pricing) · [Engy 隐私](https://engy.ai/docs/using-the-api/data-retention) · [relay.fast 1017](https://relay.fast/pricing/deepseek-v4.1-flash-1017) · [BoostRail](https://www.boostrail.com/zh/models/deepseek-v4-1-flash-1017/) · [Token Harbor](https://tokenharbor.ai/models/deepseek-v4.1-flash-1017) · [Straitly](https://straitly.ai/use-cases) · [Chutes 1017](https://chutes.ai/app/chute/chutes-deepseek-ai-deepseek-v4-1-flash-1017) · [NanoGPT](https://nano-gpt.com/pricing)
-- **2026-12-01 / 12-02 补充云厂商与中转**：[Infron.ai](https://infron.ai/) · [DeepRelay.ai](https://deeprelay.ai/) · [MartLLM](https://martllm.com/) · [CrowLLM](https://crowllm.com/) · [SiliconFlow](https://siliconflow.cn/) · [Together AI](https://www.together.ai/) · [Fireworks AI](https://fireworks.ai/) · [Nebius Token Factory](https://nebius.com/) · [Novita AI](https://novita.ai/) · [FlexAI](https://flex.ai/) · [Morph](https://morphllm.com/) · [Baseten](https://www.baseten.co/)
+- **2026-12-01 / 12-02 补充云厂商与中转**：[Fortytwo Network](https://fortytwo.network/) · [Infron.ai](https://infron.ai/) · [DeepRelay.ai](https://deeprelay.ai/) · [MartLLM](https://martllm.com/) · [CrowLLM](https://crowllm.com/) · [SiliconFlow](https://siliconflow.cn/) · [Together AI](https://www.together.ai/) · [Fireworks AI](https://fireworks.ai/) · [Nebius Token Factory](https://nebius.com/) · [Novita AI](https://novita.ai/) · [FlexAI](https://flex.ai/) · [Morph](https://morphllm.com/) · [Baseten](https://www.baseten.co/)
 - **免费额度与国内云**：[UnoRouter 免费版](https://unorouter.com/en/blog/free-deepseek-api-key) · [魔搭 1017](https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1017) · [阿里云百炼 Token Plan](https://help.aliyun.com/en/model-studio/token-plan-personal-overview) · [华为云 MaaS Token Plan](https://support.huaweicloud.com/Token-plan-maas/MaaS%E6%A8%A1%E5%9E%8B%E5%8D%B3%E6%9C%8D%E5%8A%A1%20Token%20Plan-pdf.pdf) · [腾讯云 TokenHub](https://cloud.tencent.com/product/tokenhub)
