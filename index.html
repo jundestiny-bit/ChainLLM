@@ -465,7 +465,8 @@
           <li><strong>低输入+高缓存/输出陷阱：</strong>如 Wafer（输入 $0.036 但缓存 $0.010、输出 $0.500），多轮 Agent 下成本反超 OpenScale。</li>
           <li><strong>$39 包月盈亏线：</strong>OpenScale Unlimited Lite 对比自家按量约 <strong>1.92B/月</strong>，对比 Eco ≤256K 约 <strong>4.17B/月</strong>（限单人单 Agent，不含 Batch）。</li>
           <li><strong>ZDR 必核项：</strong>OpenScale 需在账户设置主动启用 ZDR（Responses API 默认可保留 30 天）；Chutes 1017 明确<strong>非 TEE</strong>；百度千帆非 ZDR。</li>
-          <li><strong>竞价撮合与社区中转避坑（MartLLM / CrowLLM）：</strong>MartLLM 均价仅 <strong>$4.49/1B</strong>（无固定截止期），但刷卡充值收 <code>5.5% + $0.50</code>，多卖家路由不保证端到端 ZDR；CrowLLM 付费 1017 无折扣（$0.30/$1.20），<code>:free</code> 不含 1017，均切忌大额预存。</li>
+          <li><strong>竞价撮合与社区中转避坑（MartLLM / CrowLLM）：</strong>MartLLM 1017 均价 <strong>$4.49/1B</strong>（12-02 通用路由均价上浮至 ~$0.049/$0.184），刷卡收 <code>5.5% + $0.50</code>，不保证 ZDR；CrowLLM 付费 1017 无折扣（$0.30/$1.20），<code>:free</code> 不含 1017。</li>
+          <li><strong>DeepRelay.ai 优缺点：</strong>优势是 <code>$0.99–$4.99/月</code> 极低包月门槛且聚合多模态模型；<strong>核心缺点是缓存命中按全额输入计费/扣额度</strong>（90% 缓存 Agent 按量达 <strong>$51.75/1B</strong>）、GLM/Kimi 按 12×–24× 扣减、周日硬重置、ZDR 未核实。</li>
         </ul>
       </div>
 
@@ -502,6 +503,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-02 13:15 (UTC+8) · 新增 DeepRelay.ai + 刷新：</strong>新增 DeepRelay.ai（订阅 $0.99–$4.99/月、错峰按量 $0.045/$0.18，标明优势与缓存全额计费/高倍率/ZDR未核实缺点，90%缓存下 1B=$51.75）；刷新 MartLLM 通用路由均价上浮至 ~$0.0494/$0.1839（1017快照维持 $0.0128/$0.0568）；OpenGateway Eco/Nous/官方维持稳定。</li>
           <li><strong>2026-12-02 02:01 (UTC+8) · 复核与避坑补充：</strong>MartLLM、OpenGateway Eco、OpenScale Standard、NagaAI、Engy 及 DeepSeek 官方均维持稳定；补充 LLMTR 必须显式指定 engy 路由（默认路由贵近 4 倍）、OpenScale 勿误选 Fast 档（$0.28/$1.10）、Nous Portal 10 天促销剩余约 2 天。</li>
           <li><strong>2026-12-01 10:50 (UTC+8) · 价格核查刷新：</strong>OpenGateway Flash Eco 升级为官网已核实（90% off 常驻，&gt;256K 确认 2×）；OpenGateway UltraFast 调整为 50% off（$0.150 / $0.003 / $0.600）；OpenRouter · Sail Research 监测到上浮波动（$0.05–$0.101 / $0.15–$0.30）；阿里云百炼 ¥19.5 新客首购到期恢复 ¥39/月；Nous Portal 确认 $0.030/$0.120 促销仍有效。</li>
           <li><strong>2026-12-01 10:45 (UTC+8) · 新增中转：</strong>并入 MartLLM（$4.49/1B 实时竞价，5.5%+$0.50 充值费，非 ZDR）与 CrowLLM（付费对齐标准价 ~$0.30/$1.20，:free 不含 1017）。</li>
@@ -528,7 +530,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 端到端 ZDR 未保证",
         url: "https://martllm.com/",
-        notes: "无固定活动截止期，实时竞价动态波动；坑：刷卡充值收5.5%+$0.50，下游卖家路由不透明勿存大额"
+        notes: "无固定截止期；1017维持$0.0128/$0.0568，通用路由均价12-02上浮至~$0.049/$0.184；坑：充值5.5%+$0.50、非ZDR"
       },
       {
         id: "og-eco-le256",
@@ -690,6 +692,23 @@
         zdrLabel: "✅ 账户可启用 ZDR",
         url: "https://openscale.so/unlimited",
         notes: "首周$8后$39/月；限个人1个并发Agent、不可用于应用/共享Key/Batch"
+      },
+      {
+        id: "deeprelay-sub",
+        name: "🆕 DeepRelay.ai (订阅包 $0.99–$4.99/月)",
+        category: "tier1",
+        currency: "USD",
+        input: 0,
+        cache: 0,
+        output: 0,
+        monthlyFee: 4.99,
+        isFlatMonthly: true,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 端到端 ZDR 未核实",
+        url: "https://deeprelay.ai/",
+        notes: "优势：$0.99(500M入)/$4.99(2.5B入)极低门槛多模型聚合；缺点：缓存全额扣额度、GLM/Kimi按12×–24×、周日重置"
       },
       {
         id: "or-deepinfra-flex",
@@ -932,6 +951,22 @@
         zdrLabel: "❌ 非 ZDR（留存日志）",
         url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
         notes: "核查价为47% off（原83% off已过时）；涉密源码慎用"
+      },
+      {
+        id: "deeprelay-payg",
+        name: "🆕 DeepRelay.ai (错峰按量 · 缓存全额)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.045,
+        cache: 0.045,
+        output: 0.180,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 端到端 ZDR 未核实",
+        url: "https://deeprelay.ai/",
+        notes: "优势：错峰$0.045/$0.18零缓存极省(高峰翻倍)；缺点：缓存命中按全额输入计费，90%缓存Agent达$51.75/1B"
       },
       {
         id: "morph",
