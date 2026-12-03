@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="DeepSeek V4.1 Flash 1017 30秒快速选型决策导航">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="topLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#a78bfa" />
+    </linearGradient>
+    <pattern id="gridPattern" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#1f2937" stroke-width="0.6" opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <!-- Main Card Container -->
+  <rect x="1" y="1" width="918" height="518" rx="16" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.5" />
+  <rect x="2" y="2" width="916" height="516" rx="15" fill="url(#gridPattern)" opacity="0.45" />
+  <rect x="28" y="18" width="864" height="2" rx="1" fill="url(#topLine)" opacity="0.7" />
+
+  <!-- Header Compass Icon -->
+  <g transform="translate(28, 32)">
+    <rect x="0" y="0" width="42" height="42" rx="11" fill="#0c4a6e" opacity="0.6" stroke="#38bdf8" stroke-width="1.2" />
+    <circle cx="21" cy="21" r="11" fill="none" stroke="#38bdf8" stroke-width="1.5" />
+    <polygon points="21,12 25,21 21,30 17,21" fill="#38bdf8" opacity="0.9" />
+    <circle cx="21" cy="21" r="2.2" fill="#0d1117" />
+  </g>
+
+  <text x="84" y="50" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="18.5" font-weight="700">
+    30 秒快速选型决策导航
+  </text>
+  <text x="84" y="70" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="12.5">
+    DeepSeek V4.1 Flash 1017 · 按月均用量、ZDR 隐私刚需与国内直连诉求快速分流
+  </text>
+
+  <!-- Card 1 (Row 1 Col 1): 极客个人 <1B-4B -->
+  <g transform="translate(28, 94)">
+    <rect x="0" y="0" width="422" height="122" rx="12" fill="#161b22" stroke="#10b981" stroke-width="1.2" />
+    <rect x="0" y="0" width="422" height="4" rx="2" fill="#10b981" opacity="0.85" />
+    <!-- Icon -->
+    <rect x="16" y="16" width="28" height="28" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="1" />
+    <path d="M31 20 L25 30 H30 L29 39 L36 28 H31 Z" fill="#34d399" />
+    <text x="54" y="34" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">极客个人 · 月耗 &lt; 1B–4B</text>
+    <!-- Price Pill -->
+    <rect x="304" y="18" width="104" height="22" rx="11" fill="#064e3b" stroke="#10b981" stroke-width="0.9" />
+    <text x="356" y="33" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$2.92–$9.36/1B</text>
+    <!-- Recommendation -->
+    <text x="16" y="68" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：OpenGateway Eco / MartLLM / Nous</text>
+    <!-- Detail -->
+    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• 比官方高峰省 90%–97%；Eco 常驻 1 折且官网已核实</text>
+    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Nous 促销约 12-04 止；MartLLM 为竞价波动且非 ZDR</text>
+  </g>
+
+  <!-- Card 2 (Row 1 Col 2): 重度单 Agent >= 4B -->
+  <g transform="translate(470, 94)">
+    <rect x="0" y="0" width="422" height="122" rx="12" fill="#161b22" stroke="#fbbf24" stroke-width="1.2" />
+    <rect x="0" y="0" width="422" height="4" rx="2" fill="#fbbf24" opacity="0.85" />
+    <rect x="16" y="16" width="28" height="28" rx="8" fill="#451a03" stroke="#fbbf24" stroke-width="1" />
+    <path d="M23 30 C23 26.5 27.5 26.5 30 30 C32.5 33.5 37 33.5 37 30 C37 26.5 32.5 26.5 30 30 C27.5 33.5 23 33.5 23 30 Z" fill="none" stroke="#fbbf24" stroke-width="1.8" />
+    <text x="54" y="34" fill="#fef3c7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">重度单 Agent · 月耗 ≥ 4B</text>
+    <rect x="308" y="18" width="100" height="22" rx="11" fill="#451a03" stroke="#fbbf24" stroke-width="0.9" />
+    <text x="358" y="33" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$39/月 封顶</text>
+    <text x="16" y="68" fill="#fbbf24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：OpenScale Unlimited Lite</text>
+    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• 首周 $8 后 $39/月，无 token / 5h / 7d 窗口限流</text>
+    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• 拐点：超自家按量 1.92B / Eco 4.17B（限单人单 Agent）</text>
+  </g>
+
+  <!-- Card 3 (Row 2 Col 1): 强隐私 ZDR 刚需 -->
+  <g transform="translate(28, 232)">
+    <rect x="0" y="0" width="422" height="122" rx="12" fill="#161b22" stroke="#38bdf8" stroke-width="1.2" />
+    <rect x="0" y="0" width="422" height="4" rx="2" fill="#38bdf8" opacity="0.85" />
+    <rect x="16" y="16" width="28" height="28" rx="8" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1" />
+    <path d="M30 21 L37 24.5 V30 C37 34 34 37 30 38.5 C26 37 23 34 23 30 V24.5 Z" fill="none" stroke="#38bdf8" stroke-width="1.8" />
+    <text x="54" y="34" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">强隐私源码 · ZDR / TEE 刚需</text>
+    <rect x="296" y="18" width="112" height="22" rx="11" fill="#0c4a6e" stroke="#38bdf8" stroke-width="0.9" />
+    <text x="352" y="33" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$20.27–$28.45</text>
+    <text x="16" y="68" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：OpenScale / Engy / Infron.ai</text>
+    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• OpenScale 账户开启 ZDR；Engy 支持 provider.zdr: true</text>
+    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Infron 支持 TEE + 欧美锁定；避开 Chutes(非TEE)/千帆</text>
+  </g>
+
+  <!-- Card 4 (Row 2 Col 2): 稳定按量 固定 1017 -->
+  <g transform="translate(470, 232)">
+    <rect x="0" y="0" width="422" height="122" rx="12" fill="#161b22" stroke="#a78bfa" stroke-width="1.2" />
+    <rect x="0" y="0" width="422" height="4" rx="2" fill="#a78bfa" opacity="0.85" />
+    <rect x="16" y="16" width="28" height="28" rx="8" fill="#2e1065" stroke="#a78bfa" stroke-width="1" />
+    <rect x="23" y="23" width="14" height="14" rx="3" fill="none" stroke="#c4b5fd" stroke-width="1.8" />
+    <circle cx="30" cy="30" r="2.2" fill="#c4b5fd" />
+    <text x="54" y="34" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">稳定按量 · 固定 1017 快照</text>
+    <rect x="296" y="18" width="112" height="22" rx="11" fill="#2e1065" stroke="#a78bfa" stroke-width="0.9" />
+    <text x="352" y="33" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$14.79–$20.27</text>
+    <text x="16" y="68" fill="#c4b5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：OpenScale 按量 / OR Sail</text>
+    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• OpenScale 24h 恒定不涨价，勿误选 Fast 档 ($0.28/$1.10)</text>
+    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• OR Sail 12-01 存在上浮波动，务必配 allow_fallbacks: false</text>
+  </g>
+
+  <!-- Card 5 (Row 3 Col 1): 国内直连 & 企业 SLA -->
+  <g transform="translate(28, 370)">
+    <rect x="0" y="0" width="422" height="122" rx="12" fill="#161b22" stroke="#2dd4bf" stroke-width="1.2" />
+    <rect x="0" y="0" width="422" height="4" rx="2" fill="#2dd4bf" opacity="0.85" />
+    <rect x="16" y="16" width="28" height="28" rx="8" fill="#134e4a" stroke="#2dd4bf" stroke-width="1" />
+    <path d="M23 36 V26 H29 V36 M29 30 H36 V36" fill="none" stroke="#5eead4" stroke-width="1.8" stroke-linejoin="round" />
+    <text x="54" y="34" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">国内直连 · 人民币发票与 SLA</text>
+    <rect x="308" y="18" width="100" height="22" rx="11" fill="#134e4a" stroke="#2dd4bf" stroke-width="0.9" />
+    <text x="358" y="33" fill="#99f6e4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">¥312.10/1B</text>
+    <text x="16" y="68" fill="#2dd4bf" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：DeepSeek 官方闲时 / 火山 / 硅基</text>
+    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• 夜间、周末及法定节假日全天闲时半价（¥1 / ¥0.02 / ¥4）</text>
+    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• 百炼 22:00–08:00 5折 Credits（¥19.5 新客优惠已到期）</text>
+  </g>
+
+  <!-- Card 6 (Row 3 Col 2): 零成本尝鲜 & 备用兜底 -->
+  <g transform="translate(470, 370)">
+    <rect x="0" y="0" width="422" height="122" rx="12" fill="#161b22" stroke="#f472b6" stroke-width="1.2" />
+    <rect x="0" y="0" width="422" height="4" rx="2" fill="#f472b6" opacity="0.85" />
+    <rect x="16" y="16" width="28" height="28" rx="8" fill="#500724" stroke="#f472b6" stroke-width="1" />
+    <path d="M22 27 H38 V36 H22 Z M26 27 C26 23 30 23 30 27 C30 23 34 23 34 27 M30 27 V36" fill="none" stroke="#f9a8d4" stroke-width="1.6" stroke-linejoin="round" />
+    <text x="54" y="34" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">零成本尝鲜 · 低频备用兜底</text>
+    <rect x="316" y="18" width="92" height="22" rx="11" fill="#500724" stroke="#f472b6" stroke-width="0.9" />
+    <text x="362" y="33" fill="#fbcfe8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$0 免费额度</text>
+    <text x="16" y="68" fill="#f472b6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：Perplexity / Numes / UnoRouter</text>
+    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Perplexity 12-15 前限时 $0；Numes :free 绝不回退付费</text>
+    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• UnoRouter ~1 RPM；Infron :free 需押 $5 余额不可商用高并发</text>
+  </g>
+</svg>
