@@ -333,7 +333,7 @@
         <h1 class="brand-title">
           ⚡ ChainLLM · DeepSeek V4.1 Flash 1017 性价比雷达
           <span class="badge badge-blue">1M Context</span>
-          <span class="badge badge-green">核查更新 2026-12-02</span>
+          <span class="badge badge-green">核查更新 2026-12-03</span>
         </h1>
         <p class="brand-sub">
           基于固定快照 <code>DeepSeek V4.1 Flash 1017</code>（官方别名 <code>deepseek-flash</code>），合并核验全网超低价节点、国内云渠道与官方标准对照组。
@@ -505,6 +505,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-03 09:42 (UTC+8) · 价格核查刷新：</strong>MartLLM 1017 实时地板价下探至 $0.00745–$0.00785 / $0.0348–$0.0354（中位约 $2.92/1B）；OpenGateway UltraFast 恢复 -70% off（$0.090 / $0.360，1B=$28.09）；Nous Portal 80% off 促销剩余约 1 天（预计 12-04 止）；OpenGateway Eco / OpenScale / DeepSeek 官方维持稳定。</li>
           <li><strong>2026-12-02 14:00 (UTC+8) · 新增 Fortytwo Network：</strong>并入去中心化 Swarm 推理服务商 Fortytwo Network（$0.300 / $0.014 / $1.200，1B=$100.47），标明默认 ZDR/Swarm 免计费优势及高缓存单价/高延迟缺点。</li>
           <li><strong>2026-12-02 13:35 (UTC+8) · 新增 Infron.ai：</strong>并入 Infron.ai（原 OneRouter），1017 折扣池下限 $0.120/$0.0024/$0.300（1B=$28.45），支持 provider.zdr: true、TEE 机密计算与欧美节点锁定及免费 BYOK；注意充值收 5%+$0.35 及 :free 需保留 $5 最低余额。</li>
           <li><strong>2026-12-02 13:15 (UTC+8) · 新增 DeepRelay.ai + 刷新：</strong>新增 DeepRelay.ai（订阅 $0.99–$4.99/月、错峰按量 $0.045/$0.18，标明优势与缓存全额计费/高倍率/ZDR未核实缺点，90%缓存下 1B=$51.75）；刷新 MartLLM 通用路由均价上浮至 ~$0.0494/$0.1839（1017快照维持 $0.0128/$0.0568）；OpenGateway Eco/Nous/官方维持稳定。</li>
@@ -525,16 +526,16 @@
         name: "🆕 MartLLM (多卖家实时竞价)",
         category: "tier1",
         currency: "USD",
-        input: 0.0128,
+        input: 0.00765,
         cache: 0.000511,
-        output: 0.0568,
+        output: 0.0351,
         monthlyFee: 0,
         isOpenRouter: false,
         unverified: false,
         zdr: "caution",
         zdrLabel: "⚠️ 端到端 ZDR 未保证",
         url: "https://martllm.com/",
-        notes: "无固定截止期；1017维持$0.0128/$0.0568，通用路由均价12-02上浮至~$0.049/$0.184；坑：充值5.5%+$0.50、非ZDR"
+        notes: "12-03实时地板$0.00745–$0.0128/$0.0348–$0.0568动态波动；坑：充值5.5%+$0.50、非ZDR"
       },
       {
         id: "og-eco-le256",
@@ -566,7 +567,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 端到端 ZDR 未核实",
         url: "https://portal.nousresearch.com/models?onSale=1",
-        notes: "12-02复核仍有效（80% off）；11-24起10天促销最后约2天（约12-04止）；缓存价*待实账"
+        notes: "12-03复核仍有效（80% off）；11-24起10天促销最后约1天（预计12-04止）；缓存价*待实账"
       },
       {
         id: "relay-fast",
@@ -844,19 +845,19 @@
       },
       {
         id: "og-ultrafast-promo",
-        name: "OpenGateway · UltraFast (50% off 促销)",
+        name: "OpenGateway · UltraFast (-70% off 分时)",
         category: "tier2",
         currency: "USD",
-        input: 0.150,
-        cache: 0.003,
-        output: 0.600,
+        input: 0.090,
+        cache: 0.0018,
+        output: 0.360,
         monthlyFee: 0,
         isOpenRouter: false,
         unverified: false,
         zdr: "yes",
         zdrLabel: "🇰🇷 自托管不存正文(称)",
         url: "https://opengateway.ai/promo",
-        notes: "2026-12-01更新：官网当前50% off（旧-70%/-30%分时作废）；>256K按2×计费"
+        notes: "2026-12-03更新：官网当前恢复-70% off（含分时调度）；>256K按2×计费"
       },
       {
         id: "moat-offpeak",
