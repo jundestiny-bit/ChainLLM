@@ -136,7 +136,12 @@
 | 🆕 **PPIO 派欧云 / 模力方舟** | 对标官方刊例价，另提供 **Token Plan 资源包**（可折算约 **5–7 折**） | 适合有固定月度大批量业务、可预购资源包压低单价的企业用户 |
 | 🔴 **阿里云百炼 Token Plan 个人版** | Lite **`¥39/月`**（20,000 Credits）；`1017` 每晚 **22:00–次日 08:00 限时 5 折 Credits**<br>*（注：合资格新客首购 `¥19.5` 已于 `2026-11-30` 到期，当前恢复 `¥39/月`）* | Credits 随思考与工具调用动态扣减，无法直接折算固定 1B；需确认专属 Key 与 Base URL |
 | **华为云 MaaS Token Plan 个人版** | Lite `¥59/50M` · Standard `¥149/130M` · Pro `¥399/380M` · Max `¥799/880M` | 仅限个人开发且套餐额度仅在支持的 AI 工具中生效，不可用于普通应用 API；`1B–4B` 超单月上限 |
-| **NanoGPT Pro** | **`$12/月`**，官网列每周 `60M` 包含输入 tokens | 需确认 `1017` 具体纳入范围、输出及超额计费；社区按请求条数推算约 750 次/周不构成官方保证 |
+| **NanoGPT Pro** | **`$12/月`**，官网列每周 `60M` 开源模型输入池（不含 Claude/GPT/Gemini 闭源旗舰） | 需确认 `1017` 具体纳入范围、输出及超额计费；比 `$8` 旧档已调价 |
+| 🆕 **OpenDesign** *(`open-design.ai`)* | **`Go $10/月`**（首月 `$8`）含 `$220` 池（DS V4.1 Flash `$120` / Eco `$220`）；`Plus $20` / `Pro $100` / `Max $200` | 不限成员席位；**坑**：Go 受 `5h`（`$10`/`$18`）与 `7d`（`$30`/`$55`）双窗口限制，黑五常量 `12-05` 止 |
+| 🆕 **OpenCode Go** *(`opencode.ai`)* | **`Go $10/月`**（`DS V4.1 Flash` 43,300 次/5h、月 `$100`）；`Plus $40`（月 `$200`）；`Teams $20/人` | 额度最透明；**坑**：免费模型仅限 OpenCode 客户端（其他返回 `403`），且实测**缓存命中被人为干预** |
+| 🆕 **Atlas Cloud** *(`atlascloud.ai`)* | **`Starter $10/月`**（16.5M points/周）~ `Enterprise $500`；`deepseek-v4.1-flash` 倍率 `0.5 / 1.98` | 17 款纯开源、全站唯一公开全量倍率表，支持 20+ 客户端（无闭源旗舰） |
+| 🆕 **Synthetic** *(`synthetic.new`)* | **`Go $9/月`** · **`Standard $30/月`**（周再生额度 + Web Search + 5× 并发） | 主打 ZDR 不训练，仅限开源模型 |
+| ⚠️ **OpenKodo** *(`openkodo.dev` · 避坑)* | 标价 `Go $9.9` / `Pro $19.9` / `Max $99`（宣称取消单模型上限） | **高风险暗倍率**：源码实锤 `DS 1017` 乘 **`1.4×`**（有效 `$0.42/$1.68`），`Flash Eco` 更乘 **`3.2×`**（`$0.768/$3.072` 反贵 1.8 倍）+ 未披露实体 |
 | 🆕 **DeepRelay.ai 订阅包** *(`deeprelay.ai`)* | **`$0.99/月`** *(500M 输入 / 50M 输出)* · **`$4.99/月`** *(2.5B 输入 / 250M 输出)*；DS Flash 为 `1×` 系数，周日硬重置 | **优点**：门槛极低、单 Key 聚合全生态；**缺点**：缓存按全额扣额度（>85% 缓存 Agent 很快耗尽），GLM/Kimi 按 `12×–24×` 扣减 |
 | 🔴 **UnoRouter 免费版** | `deepseek-v4.1-flash-1017:free`；约 `1 请求/分钟/模型` | 适合体验、低频和兜底备用，免费列表随容量动态变化 |
 | 🆕 **Perplexity Orchestrator API** *(限时免费)* | `perplexity/deepseek-v4.1-flash` 在 **2026-12-15 前 `$0.00 / 1M`**；标准后付费另含 Flex `0.5×` / Priority `2×`（若叠加 Search API `$5/1K次`） | **档位**：限时免费 / 按量；**ZDR**：⚠️ 条款待核实；**特殊说明**：思考 token 按输出计费，仅限 12-15 前免费 |
@@ -163,27 +168,31 @@
 | **华为云 MaaS** | 国内云大厂 | 华为云计算技术有限公司 | 华为昇腾云算力底座；Token Plan 仅限个人 AI 开发工具调用 |
 | **硅基流动 SiliconFlow** | 国内独立算力云 | 北京硅基流动科技有限公司 *(国际站 SG)* | 自研推理引擎 + 多云异构算力；国内个人免签约，国际站标准缓存最低 |
 | **PPIO 派欧云 / 模力方舟** | 国内算力云/广场 | 上海派欧云计算有限公司 / 模力方舟*(Gitee/七牛生态)* | 分布式边缘/中心算力池；主打 Token Plan 资源包折算（5–7 折） |
-| **OpenScale** | 海外商业推理云 | **AFG Ventura Teknologi Pte Ltd** *(新加坡，YC S22)* | 自营/GCP 托管精选开源节点；支持 `$39` 单 Agent 包月与账户级 ZDR |
-| **OpenGateway** | 韩国企业自托管 | **Sionic AI, Inc.** *(韩国)* | Sionic 自托管韩国 GPU 节点；主打数据不出海至原厂与 Eco 1 折 |
+| **OpenScale** | 纯海外（印尼/新加坡） | **AFG Ventura Teknologi Pte Ltd** *(新加坡，创始人 Gery Nugraha, YC S22)* | 自营/GCP 托管精选开源节点；支持 `$39` 单 Agent 包月与账户级 ZDR |
+| **OpenGateway** | 纯海外（韩国首尔） | **Sionic AI, Inc.** *(韩国，CEO Koh Seok-hyun)* | Sionic 自托管韩国推理内核加速；主打数据不出海至原厂与 Eco 1 折 |
 | **Nous Portal** | 海外开源科研 | **Nous Research, Inc.** *(美国特拉华州 / NYC)* | 自建推理集群；知名开源微调科研团队，限时 8 折促销中 |
-| **Command Code MOAT** | 海外 Agent 工具商 | **Command Code** *(Ahmad Awais 创立)* | CLI Agent `command-code` 配套批发池；Costco 会员制 + `CMD_ZDR=1` |
+| **Command Code MOAT** | 海外创业公司（VC 支持） | **`Langbase, Inc.`** *(美国，Ahmad Awais 创立)* | CLI Agent `command-code` 配套批发池；⚠️ 多人反馈下午延迟 10–40s 及 GOAT 账单异常 |
 | **OpenRouter *(含旗下路由)*** | 海外主流聚合商 | **OpenRouter, Inc.** *(美国)* | 聚合 **Sail Research / Ambient / DeepInfra / Tenstorrent / Pearl / Pareto / StreamLake / Wafer / 百度千帆** 等底层算力，支持 `provider` 锁路由 |
-| **Infron.ai** *(原 OneRouter)* | 海外隐私聚合网关 | **Infron.ai** *(美国，由 OneRouter 改名)* | 聚合阿里/百度/腾讯/BytePlus/Groq/Cerebras；主打 **TEE + 欧美节点锁定** |
+| **Infron.ai** *(原 OneRouter)* | 华人联创（美国实体） | **Infron.ai** *(美国，联创 Lawrence Xu & Andrew Zheng)* | 阿里云国际站公开客户案例，独立第三方 ZDR 审计清晰；支持 **TEE + 欧美锁定** |
 | **Straitly** | 海外商业网关 | **Straitly** *(美国旧金山，Syed 兄弟 2026 创立)* | 托管多模型高可用网关；主打 24h 恒定低价与默认 ZDR |
-| **BoostRail / Token Harbor** | 海外商业网关 | 各自独立运营团队 *(官网未披露具体公司主体)* | 多模型预付路由；Token Harbor 主打 BJT 22–08 错峰，BoostRail 支持 BYOK |
-| **MartLLM** *(原 UberLLM)* | 海外多卖家撮合市场 | **MartLLM** *(由 UberLLM 改名，独立团队)* | 开放式多卖家实时竞价池；价格全网最低但下游透明度和缓存稳定性弱 |
-| **Numes** | 海外多卖家撮合市场 | **Floating Point Systems, Inc.** *(美国)* | 算力经纪撮合市场；支持 `zdr:true` 与 `:free` 遇忙直返 `503` 不回退扣费 |
-| **DeepRelay.ai** | 海外平价订阅中转 | **SilentLake Technology Group** | 聚合多生态算力；`$0.99–$4.99` 超低月费吸引轻量用户，缓存全额计费 |
+| **Token Harbor** | 新加坡新设壳（疑似出海） | **`TH TECHNOLOGY PTE. LTD.`** *(新加坡 UEN `202630148W`, 2026 年注册)* | 同时运营 `rudder.chat`，走新加坡 PayPal 结算，未披露自然人创始人 |
+| **BoostRail** | 海外商业网关 | **BoostRail** *(官网未披露具体公司主体)* | 预付多模型网关，支持故障切换与 BYOK |
+| **MartLLM** *(原 UberLLM)* | 纯海外（美国） | **`MartLLM, Inc.`** *(美国特拉华州)* | 北美 C2C/B2C 开放式多卖家实时竞价池；价格极低但缓存与下游透明度弱 |
+| **Numes** | 纯海外（美国） | **Floating Point Systems, Inc.** *(美国)* | 支持比特币闪电网络（Lightning）结算；支持 `zdr:true` 与 `:free` 遇忙直返 `503` |
+| **DeepRelay.ai** | 空壳主体（偏中文圈推广） | **`Deeprelay, Inc.`** *(美国特拉华州，无自然人披露，关联 SilentLake)* | Linux.do 等中文社区推广活跃；`$0.99–$4.99` 超低月费，缓存全额计费 |
 | **Morph / FlexAI** | 海外专精 Serverless | **Morph** / **FlexAI** *(各自独立团队)* | Morph 专注代码快速编辑/固定端点；FlexAI 主打 Token Factory Serverless |
 | **Together / Fireworks / Nebius / Novita / Baseten** | 海外一线推理云 | **Together Computer / Fireworks AI / Nebius Group / Novita AI / Baseten** | 美国/欧洲一线合规 GPU 云集群；统一对齐 `$0.30/$1.20` 标准牌价与企业 SLA |
 | **Perplexity API** | 海外搜索/Agent 巨头 | **Perplexity AI, Inc.** *(美国特拉华州/旧金山)* | 自建编排与搜索底座；Orchestrator API 至 `12-15` 前限时免费跑 Flash |
 | **Engy** | 去中心化可验证推理 | **Hanlin AI** *(Bittensor Subnet 53)* | Bittensor SN53 矿工算力网；主打密码学可验证推理（Verified Inference）与 ZDR |
-| **Chutes** | 去中心化推理集体 | **Chutes Global Corp** *(Jon Durbin 等，Bittensor 生态)* | 去中心化 GPU 容器网；部分节点支持 TEE，但 `1017` 节点明确标注**非 TEE** |
-| **Fortytwo Network** | 去中心化群智推理 | **Fortytwo Network** *(美国硅谷初创)* | P2P 消费级 GPU Swarm 群智共识网；默认 ZDR、延迟较高、缓存读价高 |
+| **Chutes** | 去中心化推理集体 | **Chutes Global Corp.** *(Jon Durbin 等，Bittensor 生态)* | 去中心化 GPU 容器网；Plus/Pro 档支持硬件 TEE，但 `1017` 单体节点标注**非 TEE** |
+| **Fortytwo Network** | 纯海外（东欧/北美） | **Fortytwo Network** *(Co-founder & CEO Ivan Nikitin)* | P2P 消费级 GPU Swarm 群智共识网；默认 ZDR、延迟较高、缓存读价高 |
 | **LLMTR / relay.fast / NagaAI** | 区域/动态聚合网关 | **LLMTR** *(面向土耳其/全球)* / **relay.fast** / **NagaAI** *(各自独立团队)* | 多路由动态分发；LLMTR 需防默认高价路由，NagaAI 价格随路由区间浮动 |
-| **NanoGPT** | 隐私/加密社区网关 | **NanoGPT** *(美国特拉华州 Dover)* | 支持 Nano/Monero 加密货币支付；主打免订阅按量与 RP/隐私社区 |
+| **NanoGPT** | 海外商业实体（隐私/加密） | **`NanoGPT LLC`** *(美国特拉华州 Dover)* | 支持法币与 Nano/Monero 加密货币支付；`Pro $12/月` 含 60M 开源池（不含闭源旗舰） |
 | **CrowLLM / UnoRouter** | 社区/个人开源中转 | 独立个人开发者维护 *(UnoRouter 作者 Don Cryptus / CrowLLM Solo)* | 活跃于 SillyTavern/Discord/GitHub 极客圈；主打 `:free` 免费额度与 Zero-Log 宣称 |
-| **Cindy.app / DeepAI / Railway** | 客户端与云宿主工具 | **Cindy** *(Apache-2.0 开源)* / **Deep AI, Inc.** *(旧金山)* / **Railway Corp.** *(旧金山)* | Cindy 为本地 Agent 客户端（8 折托管）；DeepAI 为网页/包条应用；Railway 为代理宿主云 |
+| **Cindy.app** | 100% 上海团队（开源） | **上海心动公司** *(XD Inc. 港股 `02400`，CEO 黄一孟；海外 `XD Entertainment Pte. Ltd.`)* | `makecindy/cindy` 开源，原生集成微信/飞书/钉钉/企微；支持纯本地 BYOK 与 8 折托管 |
+| **DeepAI / Railway** | 海外老牌实体 / 云宿主 | **`Deep AI, Inc.`** *(2016 创立)* / **`Railway Corp.`** *(旧金山)* | DeepAI 为按 Theos 计费多媒体/问答（严格不退款）；Railway 为自建代理宿主云 |
+| **OpenDesign / OpenCode Go** | 国人出海(VC) / 海外开源(SST) | **`Powerformer, Inc.`** *(黄巍，金沙江/高瓴)* / **`Anomaly Innovations, Inc.`** *(美)* | 均主推 `$10/月` Coding Plan；OpenDesign 不限席位，OpenCode 实测有缓存干预 |
+| **Atlas Cloud / Synthetic / OpenKodo** | 华人出海 / 独立 / 疑似华人 | **`Atlas Cloud AI Inc.`** *(纽约)* / **Synthetic** *(未披露)* / **OpenKodo** *(V2EX `@yunna11`, 未披露)* | Atlas 公开全量倍率表；Synthetic 主打 ZDR；⚠️ **OpenKodo 含 `1.4×–3.2×` 暗倍率高风险** |
 
 ---
 
@@ -247,6 +256,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-04 12:29** | 🔄 交叉核实与扩展 | 结合 [ai-subscription/docs/coding-plans.md](https://github.com/jundestiny-bit/ai-subscription/blob/main/docs/coding-plans.md) 修正并精确了 **Cindy**（上海心动公司港股 `02400`）、**OpenScale**（印尼/新加坡 Gery Nugraha）、**OpenGateway**（Sionic AI, Koh Seok-hyun）、**Infron**（Lawrence Xu & Andrew Zheng）、**Token Harbor**（新加坡 `TH TECHNOLOGY PTE. LTD.`）、**DeepRelay**（特拉华 `Deeprelay, Inc.`）、**MartLLM**（`MartLLM, Inc.`）、**CommandCode**（`Langbase, Inc.`，含下午延迟反馈）、**NanoGPT**（`NanoGPT LLC`）与 **Fortytwo**（Ivan Nikitin）主体档案；补充 **OpenDesign / OpenCode Go / Atlas Cloud / Synthetic** 订阅参考及 **OpenKodo `1.4×–3.2×` 暗倍率**高风险警示。 |
 | **2026-12-04 12:23** | 📚 档案补全 | 为全部 **35+ 家**服务商补齐 **归属阵营 · 注册主体（官网/考证） · 核心供应链/社区特征** 背景档案（覆盖 OpenScale/AFG Ventura、OpenGateway/Sionic AI、Nous Research、Engy/Hanlin AI SN53、Chutes Global Corp、Numes/Floating Point Systems、DeepRelay/SilentLake、Straitly、NanoGPT 及国内大厂主体），同步更新 `index.html` 表格副标题与全字段搜索。 |
 | **2026-12-03 14:20** | ➕ 新增平台与工具 | 新增 **Perplexity**（Orchestrator API `perplexity/deepseek-v4.1-flash` 至 `2026-12-15` 前限时免费）、**Numes**（支持 `zdr: true` 与不回退扣费的 `:free` 档）、**Cindy.app**（开源客户端 BYOK + 8 折月付托管额度）、**DeepAI**（Free 仅网页无 API / Pro `$9.99/月` 按条包量非 Token 计费）、**Railway**（云宿主平台，用于自建 LiteLLM 代理而非直接售卖 Token）；`Token Harbor` 仓库已有收录本次未重复新增。 |
 | **2026-12-03 09:42** | 🔄 价格核查刷新 | **MartLLM** `1017` 实时地板价进一步下探至 **`$0.00745–$0.00785` 输入 / `$0.0348–$0.0354` 输出**（中位约 `$2.92/1B`，较 `12-02` 的 `$4.49/1B` 更低，波动区间 `$2.92–$4.49`）；**OpenGateway UltraFast** 恢复 **`-70% off`**（`$0.090/$0.360`，`1B=$28.09`，伴随分时调度）；**Nous Portal** `$0.030/$0.120` 促销确认仍有效（距预计 `12-04` 截止剩余约 1 天）；**OpenGateway Eco / OpenScale / DeepSeek 官方**维持稳定。 |
@@ -269,5 +279,5 @@
 - **Command Code MOAT**：[MOAT 文档](https://commandcode.ai/docs/moat) · [会员价格](https://commandcode.ai/moat) · [ZDR 说明](https://commandcode.ai/docs/resources/zdr)
 - **OpenRouter**：[1017 节点实时价格](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) · [平台费率](https://openrouter.ai/pricing) · [Provider 路由控制](https://learn.openrouter.ai/courses/control-routing/provider-selection)
 - **超低价新锐节点**：[Nous 促销页](https://portal.nousresearch.com/models?onSale=1) · [Nous 活动报道](https://news.sulat.com/2026/11/24/nous-portal-deepseek-flash/) · [ModelDirectory 缓存目录](https://www.modeldirectory.dev/models/deepseek-v4-1-flash-1017) · [NagaAI 1017](https://naga.ac/models/deepseek/deepseek-v4.1-flash-1017) · [LLMTR Engy 文档](https://llmtr.com/docs/en/gateway/engy/) · [Engy 定价](https://engy.ai/docs/get-started/models-and-pricing) · [Engy 隐私](https://engy.ai/docs/using-the-api/data-retention) · [relay.fast 1017](https://relay.fast/pricing/deepseek-v4.1-flash-1017) · [BoostRail](https://www.boostrail.com/zh/models/deepseek-v4-1-flash-1017/) · [Token Harbor](https://tokenharbor.ai/models/deepseek-v4.1-flash-1017) · [Straitly](https://straitly.ai/use-cases) · [Chutes 1017](https://chutes.ai/app/chute/chutes-deepseek-ai-deepseek-v4-1-flash-1017) · [NanoGPT](https://nano-gpt.com/pricing)
-- **2026-12-01 / 12-03 补充云厂商与中转**：[Perplexity API](https://www.perplexity.ai/) · [Numes](https://numes.ai/) · [Cindy.app](https://cindy.app/) · [DeepAI](https://deepai.org/) · [Railway](https://railway.com/) · [Fortytwo Network](https://fortytwo.network/) · [Infron.ai](https://infron.ai/) · [DeepRelay.ai](https://deeprelay.ai/) · [MartLLM](https://martllm.com/) · [CrowLLM](https://crowllm.com/) · [SiliconFlow](https://siliconflow.cn/) · [Together AI](https://www.together.ai/) · [Fireworks AI](https://fireworks.ai/) · [Nebius Token Factory](https://nebius.com/) · [Novita AI](https://novita.ai/) · [FlexAI](https://flex.ai/) · [Morph](https://morphllm.com/) · [Baseten](https://www.baseten.co/)
+- **2026-12-01 / 12-04 补充云厂商、中转与订阅对照**：[Coding Plans 交叉核验](https://github.com/jundestiny-bit/ai-subscription/blob/main/docs/coding-plans.md) · [OpenDesign](https://open-design.ai/) · [OpenCode Go](https://opencode.ai/) · [Atlas Cloud](https://atlascloud.ai/) · [Synthetic](https://synthetic.new/pricing) · [Perplexity API](https://www.perplexity.ai/) · [Numes](https://numes.ai/) · [Cindy.app](https://cindy.app/) · [DeepAI](https://deepai.org/) · [Railway](https://railway.com/) · [Fortytwo Network](https://fortytwo.network/) · [Infron.ai](https://infron.ai/) · [DeepRelay.ai](https://deeprelay.ai/) · [MartLLM](https://martllm.com/) · [CrowLLM](https://crowllm.com/) · [SiliconFlow](https://siliconflow.cn/) · [Together AI](https://www.together.ai/) · [Fireworks AI](https://fireworks.ai/) · [Nebius Token Factory](https://nebius.com/) · [Novita AI](https://novita.ai/) · [FlexAI](https://flex.ai/) · [Morph](https://morphllm.com/) · [Baseten](https://www.baseten.co/)
 - **免费额度与国内云**：[UnoRouter 免费版](https://unorouter.com/en/blog/free-deepseek-api-key) · [魔搭 1017](https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1017) · [阿里云百炼 Token Plan](https://help.aliyun.com/en/model-studio/token-plan-personal-overview) · [华为云 MaaS Token Plan](https://support.huaweicloud.com/Token-plan-maas/MaaS%E6%A8%A1%E5%9E%8B%E5%8D%B3%E6%9C%8D%E5%8A%A1%20Token%20Plan-pdf.pdf) · [腾讯云 TokenHub](https://cloud.tencent.com/product/tokenhub)
