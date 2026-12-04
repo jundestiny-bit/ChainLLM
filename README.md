@@ -10,7 +10,7 @@
 [![Live Demo](https://img.shields.io/badge/GitHub%20Pages-交互式成本计算器-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 [![License](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](https://github.com/jundestiny-bit/ChainLLM)
 
-[🎯 30 秒选型](#-30-秒快速选型决策矩阵) · [💰 USD 节点分级榜](#-核心价格总表usd-节点分级榜) · [📊 1B/2B/4B 成本对比](#-统一口径1b--2b--4b-tokens-预计费用) · [🇨🇳 国内云与免费额度](#-国内人民币渠道订阅套餐与免费额度) · [🛡️ 避坑与锁路由](#️-实战避坑与-openrouter-锁路由模板) · [📝 变更日志](#-数据变更日志-changelog) · [🌐 在线交互页](https://jundestiny-bit.github.io/ChainLLM/)
+[🎯 30 秒选型](#-30-秒快速选型决策矩阵) · [💰 USD 节点分级榜](#-核心价格总表usd-节点分级榜) · [📊 1B/2B/4B 成本对比](#-统一口径1b--2b--4b-tokens-预计费用) · [🇨🇳 国内云与免费额度](#-国内人民币渠道订阅套餐与免费额度) · [🏢 厂商档案](#-全部服务商背景档案归属阵营--注册主体--供应链与社区特征) · [🛡️ 避坑与锁路由](#️-实战避坑与-openrouter-锁路由模板) · [📝 变更日志](#-数据变更日志-changelog) · [🌐 在线交互页](https://jundestiny-bit.github.io/ChainLLM/)
 
 </div>
 
@@ -150,6 +150,43 @@
 
 ---
 
+## 🏢 全部服务商背景档案（归属阵营 · 注册主体 · 供应链与社区特征）
+
+> 注：注册主体依据各平台官网条款、工商公开信息或社区披露考证；未公开实体主体者统一标注 `未披露（独立/匿名团队）`，不作猜测。
+
+| 服务商 / 平台 | 归属阵营 | 注册主体（官网/考证） | 核心供应链 / 社区特征 |
+| :--- | :--- | :--- | :--- |
+| **DeepSeek 官方** | 中国原厂直营 | 杭州深度求索人工智能基础技术研究有限公司 | 原厂自建集群；OpenAI 兼容，错峰半价与 4× 缓存压缩标杆 |
+| **火山引擎方舟** | 国内云大厂 | 北京火山引擎科技有限公司 *(字节跳动)* | 字节云算力底座；企业级 SLA 合规，含低优先级经济通道 |
+| **阿里云百炼 / 魔搭** | 国内云大厂 | 阿里云计算有限公司 / 阿里巴巴达摩院 | 阿里云灵骏/百炼集群；百炼推夜间 5 折 Credits，魔搭为开源社区 |
+| **腾讯云 TokenHub** | 国内云大厂 | 腾讯云计算（北京）有限责任公司 | 腾讯云原厂直供通道；国内直连稳定，带新客 100 万 tokens 体验 |
+| **华为云 MaaS** | 国内云大厂 | 华为云计算技术有限公司 | 华为昇腾云算力底座；Token Plan 仅限个人 AI 开发工具调用 |
+| **硅基流动 SiliconFlow** | 国内独立算力云 | 北京硅基流动科技有限公司 *(国际站 SG)* | 自研推理引擎 + 多云异构算力；国内个人免签约，国际站标准缓存最低 |
+| **PPIO 派欧云 / 模力方舟** | 国内算力云/广场 | 上海派欧云计算有限公司 / 模力方舟*(Gitee/七牛生态)* | 分布式边缘/中心算力池；主打 Token Plan 资源包折算（5–7 折） |
+| **OpenScale** | 海外商业推理云 | **AFG Ventura Teknologi Pte Ltd** *(新加坡，YC S22)* | 自营/GCP 托管精选开源节点；支持 `$39` 单 Agent 包月与账户级 ZDR |
+| **OpenGateway** | 韩国企业自托管 | **Sionic AI, Inc.** *(韩国)* | Sionic 自托管韩国 GPU 节点；主打数据不出海至原厂与 Eco 1 折 |
+| **Nous Portal** | 海外开源科研 | **Nous Research, Inc.** *(美国特拉华州 / NYC)* | 自建推理集群；知名开源微调科研团队，限时 8 折促销中 |
+| **Command Code MOAT** | 海外 Agent 工具商 | **Command Code** *(Ahmad Awais 创立)* | CLI Agent `command-code` 配套批发池；Costco 会员制 + `CMD_ZDR=1` |
+| **OpenRouter *(含旗下路由)*** | 海外主流聚合商 | **OpenRouter, Inc.** *(美国)* | 聚合 **Sail Research / Ambient / DeepInfra / Tenstorrent / Pearl / Pareto / StreamLake / Wafer / 百度千帆** 等底层算力，支持 `provider` 锁路由 |
+| **Infron.ai** *(原 OneRouter)* | 海外隐私聚合网关 | **Infron.ai** *(美国，由 OneRouter 改名)* | 聚合阿里/百度/腾讯/BytePlus/Groq/Cerebras；主打 **TEE + 欧美节点锁定** |
+| **Straitly** | 海外商业网关 | **Straitly** *(美国旧金山，Syed 兄弟 2026 创立)* | 托管多模型高可用网关；主打 24h 恒定低价与默认 ZDR |
+| **BoostRail / Token Harbor** | 海外商业网关 | 各自独立运营团队 *(官网未披露具体公司主体)* | 多模型预付路由；Token Harbor 主打 BJT 22–08 错峰，BoostRail 支持 BYOK |
+| **MartLLM** *(原 UberLLM)* | 海外多卖家撮合市场 | **MartLLM** *(由 UberLLM 改名，独立团队)* | 开放式多卖家实时竞价池；价格全网最低但下游透明度和缓存稳定性弱 |
+| **Numes** | 海外多卖家撮合市场 | **Floating Point Systems, Inc.** *(美国)* | 算力经纪撮合市场；支持 `zdr:true` 与 `:free` 遇忙直返 `503` 不回退扣费 |
+| **DeepRelay.ai** | 海外平价订阅中转 | **SilentLake Technology Group** | 聚合多生态算力；`$0.99–$4.99` 超低月费吸引轻量用户，缓存全额计费 |
+| **Morph / FlexAI** | 海外专精 Serverless | **Morph** / **FlexAI** *(各自独立团队)* | Morph 专注代码快速编辑/固定端点；FlexAI 主打 Token Factory Serverless |
+| **Together / Fireworks / Nebius / Novita / Baseten** | 海外一线推理云 | **Together Computer / Fireworks AI / Nebius Group / Novita AI / Baseten** | 美国/欧洲一线合规 GPU 云集群；统一对齐 `$0.30/$1.20` 标准牌价与企业 SLA |
+| **Perplexity API** | 海外搜索/Agent 巨头 | **Perplexity AI, Inc.** *(美国特拉华州/旧金山)* | 自建编排与搜索底座；Orchestrator API 至 `12-15` 前限时免费跑 Flash |
+| **Engy** | 去中心化可验证推理 | **Hanlin AI** *(Bittensor Subnet 53)* | Bittensor SN53 矿工算力网；主打密码学可验证推理（Verified Inference）与 ZDR |
+| **Chutes** | 去中心化推理集体 | **Chutes Global Corp** *(Jon Durbin 等，Bittensor 生态)* | 去中心化 GPU 容器网；部分节点支持 TEE，但 `1017` 节点明确标注**非 TEE** |
+| **Fortytwo Network** | 去中心化群智推理 | **Fortytwo Network** *(美国硅谷初创)* | P2P 消费级 GPU Swarm 群智共识网；默认 ZDR、延迟较高、缓存读价高 |
+| **LLMTR / relay.fast / NagaAI** | 区域/动态聚合网关 | **LLMTR** *(面向土耳其/全球)* / **relay.fast** / **NagaAI** *(各自独立团队)* | 多路由动态分发；LLMTR 需防默认高价路由，NagaAI 价格随路由区间浮动 |
+| **NanoGPT** | 隐私/加密社区网关 | **NanoGPT** *(美国特拉华州 Dover)* | 支持 Nano/Monero 加密货币支付；主打免订阅按量与 RP/隐私社区 |
+| **CrowLLM / UnoRouter** | 社区/个人开源中转 | 独立个人开发者维护 *(UnoRouter 作者 Don Cryptus / CrowLLM Solo)* | 活跃于 SillyTavern/Discord/GitHub 极客圈；主打 `:free` 免费额度与 Zero-Log 宣称 |
+| **Cindy.app / DeepAI / Railway** | 客户端与云宿主工具 | **Cindy** *(Apache-2.0 开源)* / **Deep AI, Inc.** *(旧金山)* / **Railway Corp.** *(旧金山)* | Cindy 为本地 Agent 客户端（8 折托管）；DeepAI 为网页/包条应用；Railway 为代理宿主云 |
+
+---
+
 ## 🛡️ 实战避坑与 OpenRouter 锁路由模板
 
 1. **亚太白天“峰谷翻倍”陷阱**：
@@ -210,6 +247,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-04 12:23** | 📚 档案补全 | 为全部 **35+ 家**服务商补齐 **归属阵营 · 注册主体（官网/考证） · 核心供应链/社区特征** 背景档案（覆盖 OpenScale/AFG Ventura、OpenGateway/Sionic AI、Nous Research、Engy/Hanlin AI SN53、Chutes Global Corp、Numes/Floating Point Systems、DeepRelay/SilentLake、Straitly、NanoGPT 及国内大厂主体），同步更新 `index.html` 表格副标题与全字段搜索。 |
 | **2026-12-03 14:20** | ➕ 新增平台与工具 | 新增 **Perplexity**（Orchestrator API `perplexity/deepseek-v4.1-flash` 至 `2026-12-15` 前限时免费）、**Numes**（支持 `zdr: true` 与不回退扣费的 `:free` 档）、**Cindy.app**（开源客户端 BYOK + 8 折月付托管额度）、**DeepAI**（Free 仅网页无 API / Pro `$9.99/月` 按条包量非 Token 计费）、**Railway**（云宿主平台，用于自建 LiteLLM 代理而非直接售卖 Token）；`Token Harbor` 仓库已有收录本次未重复新增。 |
 | **2026-12-03 09:42** | 🔄 价格核查刷新 | **MartLLM** `1017` 实时地板价进一步下探至 **`$0.00745–$0.00785` 输入 / `$0.0348–$0.0354` 输出**（中位约 `$2.92/1B`，较 `12-02` 的 `$4.49/1B` 更低，波动区间 `$2.92–$4.49`）；**OpenGateway UltraFast** 恢复 **`-70% off`**（`$0.090/$0.360`，`1B=$28.09`，伴随分时调度）；**Nous Portal** `$0.030/$0.120` 促销确认仍有效（距预计 `12-04` 截止剩余约 1 天）；**OpenGateway Eco / OpenScale / DeepSeek 官方**维持稳定。 |
 | **2026-12-02 14:00** | ➕ 新增中转 | **新增 Fortytwo Network**（`fortytwo.network`）：`1017` 报价 `$0.300 / $0.014 / $1.200`（`1B=$100.47`）；标明**优势**（默认 ZDR、Swarm 共识中间开销免计费、零月费）与**缺点**（缓存读 `$0.014` 贵于官方高峰、去中心化首字延迟偏高、模型较少）。 |

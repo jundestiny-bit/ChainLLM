@@ -333,7 +333,7 @@
         <h1 class="brand-title">
           ⚡ ChainLLM · DeepSeek V4.1 Flash 1017 性价比雷达
           <span class="badge badge-blue">1M Context</span>
-          <span class="badge badge-green">核查更新 2026-12-03</span>
+          <span class="badge badge-green">核查更新 2026-12-04</span>
         </h1>
         <p class="brand-sub">
           基于固定快照 <code>DeepSeek V4.1 Flash 1017</code>（官方别名 <code>deepseek-flash</code>），合并核验全网超低价节点、国内云渠道与官方标准对照组。
@@ -432,7 +432,7 @@
             <option value="yes">仅支持 / 宣称 ZDR</option>
             <option value="caution">待确认 / 非 ZDR</option>
           </select>
-          <input id="searchInput" type="text" placeholder="搜索平台、模型 ID 或备注…" />
+          <input id="searchInput" type="text" placeholder="搜索平台、阵营、主体、供应链或备注…" />
         </div>
       </div>
 
@@ -505,6 +505,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-04 12:23 (UTC+8) · 档案补全：</strong>为全部 35+ 家服务商补齐「归属阵营 · 注册主体（官网/考证） · 核心供应链/社区特征」，并在页面主表与搜索框同步支持按阵营、主体与供应链检索。</li>
           <li><strong>2026-12-03 14:20 (UTC+8) · 新增 5 家平台：</strong>补充 Perplexity（perplexity/deepseek-v4.1-flash 至 12-15 限时 $0）、Numes（支持 zdr:true 与不回退扣费的 :free）、Cindy.app（开源客户端 BYOK + 8 折月付托管额度）、DeepAI（Free 无 API / Pro $9.99 按条包量）及 Railway（云宿主平台非直接 Token 供应商）；Token Harbor 已有收录不重复。</li>
           <li><strong>2026-12-03 09:42 (UTC+8) · 价格核查刷新：</strong>MartLLM 1017 实时地板价下探至 $0.00745–$0.00785 / $0.0348–$0.0354（中位约 $2.92/1B）；OpenGateway UltraFast 恢复 -70% off（$0.090 / $0.360，1B=$28.09）；Nous Portal 80% off 促销剩余约 1 天（预计 12-04 止）；OpenGateway Eco / OpenScale / DeepSeek 官方维持稳定。</li>
           <li><strong>2026-12-02 14:00 (UTC+8) · 新增 Fortytwo Network：</strong>并入去中心化 Swarm 推理服务商 Fortytwo Network（$0.300 / $0.014 / $1.200，1B=$100.47），标明默认 ZDR/Swarm 免计费优势及高缓存单价/高延迟缺点。</li>
@@ -524,6 +525,9 @@
     const PROVIDERS = [
       {
         id: "martllm",
+        faction: "海外撮合市场",
+        entity: "MartLLM (原 UberLLM)",
+        supply: "开放式多卖家实时竞价池，价格低但缓存与下游透明度弱",
         name: "🆕 MartLLM (多卖家实时竞价)",
         category: "tier1",
         currency: "USD",
@@ -540,6 +544,9 @@
       },
       {
         id: "og-eco-le256",
+        faction: "韩国企业自托管",
+        entity: "Sionic AI, Inc. (韩国)",
+        supply: "Sionic 自托管韩国节点，数据不出海至原厂",
         name: "OpenGateway · Flash Eco (≤256K)",
         category: "tier1",
         currency: "USD",
@@ -556,6 +563,9 @@
       },
       {
         id: "nous-portal",
+        faction: "海外开源科研",
+        entity: "Nous Research, Inc. (美·DE/NYC)",
+        supply: "自建推理集群，知名开源微调科研团队",
         name: "Nous Portal",
         category: "tier1",
         currency: "USD",
@@ -572,6 +582,9 @@
       },
       {
         id: "relay-fast",
+        faction: "区域/动态网关",
+        entity: "relay.fast (未披露主体)",
+        supply: "多路由动态起价聚合",
         name: "relay.fast (理论下限起价)",
         category: "tier1",
         currency: "USD",
@@ -588,6 +601,9 @@
       },
       {
         id: "naga-min",
+        faction: "区域/动态网关",
+        entity: "NagaAI (未披露主体)",
+        supply: "多模型统一网关，Discord 社区活跃",
         name: "NagaAI (路由最低起价)",
         category: "tier1",
         currency: "USD",
@@ -604,6 +620,9 @@
       },
       {
         id: "og-eco-gt256",
+        faction: "韩国企业自托管",
+        entity: "Sionic AI, Inc. (韩国)",
+        supply: "Sionic 自托管韩国节点，>256K 确认 2× 计费",
         name: "OpenGateway · Flash Eco (>256K 2× 计费)",
         category: "tier1",
         currency: "USD",
@@ -620,6 +639,9 @@
       },
       {
         id: "llmtr-engy",
+        faction: "区域/动态网关",
+        entity: "LLMTR AI Gateway",
+        supply: "面向土耳其/全球的多路由网关，需显式指定 engy 路由",
         name: "LLMTR → Engy",
         category: "tier1",
         currency: "USD",
@@ -636,6 +658,9 @@
       },
       {
         id: "or-sail",
+        faction: "海外主流聚合",
+        entity: "OpenRouter, Inc. (底: Sail Research)",
+        supply: "OR 聚合底层专精算力节点，支持 provider 锁路由",
         name: "OpenRouter · Sail Research",
         category: "tier1",
         currency: "USD",
@@ -652,6 +677,9 @@
       },
       {
         id: "or-ambient",
+        faction: "海外主流聚合",
+        entity: "OpenRouter, Inc. (底: Ambient)",
+        supply: "OR 聚合低输入低缓存推理节点",
         name: "OpenRouter · Ambient",
         category: "tier1",
         currency: "USD",
@@ -668,6 +696,9 @@
       },
       {
         id: "openscale-payg",
+        faction: "海外商业推理云",
+        entity: "AFG Ventura Teknologi Pte Ltd (新加坡·YC S22)",
+        supply: "自营/GCP 托管精选开源节点，24h 恒定低价与 ZDR",
         name: "OpenScale · Flash 1017 按量",
         category: "tier1",
         currency: "USD",
@@ -684,6 +715,9 @@
       },
       {
         id: "openscale-unlimited",
+        faction: "海外商业推理云",
+        entity: "AFG Ventura Teknologi Pte Ltd (新加坡·YC S22)",
+        supply: "自营/GCP 托管包月池，限单人单 Agent",
         name: "OpenScale · Unlimited Lite (包月封顶)",
         category: "tier1",
         currency: "USD",
@@ -701,6 +735,9 @@
       },
       {
         id: "deeprelay-sub",
+        faction: "海外平价订阅中转",
+        entity: "SilentLake Technology Group",
+        supply: "多生态算力聚合订阅，缓存全额扣额度",
         name: "🆕 DeepRelay.ai (订阅包 $0.99–$4.99/月)",
         category: "tier1",
         currency: "USD",
@@ -718,6 +755,9 @@
       },
       {
         id: "or-deepinfra-flex",
+        faction: "海外主流聚合",
+        entity: "OpenRouter, Inc. (底: DeepInfra)",
+        supply: "OR 聚合老牌一线弹性排队档",
         name: "OpenRouter · DeepInfra Flex",
         category: "tier2",
         currency: "USD",
@@ -734,6 +774,9 @@
       },
       {
         id: "or-tenstorrent",
+        faction: "海外主流聚合",
+        entity: "OpenRouter, Inc. (底: Tenstorrent)",
+        supply: "OR 聚合 Tenstorrent 专精硬件加速节点",
         name: "OpenRouter · Tenstorrent",
         category: "tier2",
         currency: "USD",
@@ -750,6 +793,9 @@
       },
       {
         id: "or-pearl",
+        faction: "海外主流聚合",
+        entity: "OpenRouter, Inc. (底: Pearl Research)",
+        supply: "OR 聚合算力节点",
         name: "OpenRouter · Pearl Research",
         category: "tier2",
         currency: "USD",
@@ -766,6 +812,9 @@
       },
       {
         id: "engy-direct",
+        faction: "去中心化可验证推理",
+        entity: "Hanlin AI (Bittensor SN53)",
+        supply: "SN53 矿工网，密码学可验证推理 + ZDR",
         name: "Engy 直连",
         category: "tier2",
         currency: "USD",
@@ -782,6 +831,9 @@
       },
       {
         id: "or-pareto",
+        faction: "海外主流聚合",
+        entity: "OpenRouter, Inc. (底: Pareto Inference)",
+        supply: "OR 聚合低缓存单价节点",
         name: "OpenRouter · Pareto Inference (1017)",
         category: "tier2",
         currency: "USD",
@@ -798,6 +850,9 @@
       },
       {
         id: "tokenharbor-offpeak",
+        faction: "海外商业网关",
+        entity: "Token Harbor (未披露主体)",
+        supply: "统一网关，主打 BJT 22:00–08:00 错峰低价",
         name: "Token Harbor · 错峰 (22:00–08:00)",
         category: "tier2",
         currency: "USD",
@@ -814,6 +869,9 @@
       },
       {
         id: "straitly",
+        faction: "海外商业网关",
+        entity: "Straitly (美·旧金山, Syed 兄弟)",
+        supply: "托管多模型高可用网关，默认 ZDR",
         name: "Straitly",
         category: "tier2",
         currency: "USD",
@@ -830,6 +888,9 @@
       },
       {
         id: "or-streamlake",
+        faction: "海外主流聚合",
+        entity: "OpenRouter, Inc. (底: StreamLake)",
+        supply: "OR 聚合限时折扣节点",
         name: "OpenRouter · StreamLake (70% off)",
         category: "tier2",
         currency: "USD",
@@ -846,6 +907,9 @@
       },
       {
         id: "og-ultrafast-promo",
+        faction: "韩国企业自托管",
+        entity: "Sionic AI, Inc. (韩国)",
+        supply: "Sionic 低延迟高吞吐调度节点",
         name: "OpenGateway · UltraFast (-70% off 分时)",
         category: "tier2",
         currency: "USD",
@@ -862,6 +926,9 @@
       },
       {
         id: "moat-offpeak",
+        faction: "海外 Agent 工具商",
+        entity: "Command Code (Ahmad Awais)",
+        supply: "CLI Agent 配套批发池，会员制 + 错峰",
         name: "Command MOAT · 错峰",
         category: "tier2",
         currency: "USD",
@@ -879,6 +946,9 @@
       },
       {
         id: "moat-peak",
+        faction: "海外 Agent 工具商",
+        entity: "Command Code (Ahmad Awais)",
+        supply: "CLI Agent 配套批发池，工作日白天高峰翻倍",
         name: "Command MOAT · 高峰 (工作日昼)",
         category: "tier2",
         currency: "USD",
@@ -896,6 +966,9 @@
       },
       {
         id: "boostrail",
+        faction: "海外商业网关",
+        entity: "BoostRail (未披露主体)",
+        supply: "预付多模型网关，支持故障切换与 BYOK",
         name: "BoostRail",
         category: "tier2",
         currency: "USD",
@@ -912,6 +985,9 @@
       },
       {
         id: "infron-ai",
+        faction: "海外隐私聚合网关",
+        entity: "Infron.ai (原 OneRouter·美)",
+        supply: "聚合云伙伴与 Groq/Cerebras，支持 TEE + 欧美锁定",
         name: "🆕 Infron.ai (原 OneRouter · 折扣池)",
         category: "tier2",
         currency: "USD",
@@ -928,6 +1004,9 @@
       },
       {
         id: "or-wafer",
+        faction: "海外主流聚合",
+        entity: "OpenRouter, Inc. (底: Wafer)",
+        supply: "OR 聚合极端低输入高输出节点",
         name: "OpenRouter · Wafer",
         category: "tier2",
         currency: "USD",
@@ -944,6 +1023,9 @@
       },
       {
         id: "flexai",
+        faction: "海外专精 Serverless",
+        entity: "FlexAI (独立团队)",
+        supply: "Token Factory Serverless 共享推理集群",
         name: "🆕 FlexAI (Token Factory)",
         category: "tier2",
         currency: "USD",
@@ -960,6 +1042,9 @@
       },
       {
         id: "or-qianfan",
+        faction: "海外主流聚合",
+        entity: "OpenRouter, Inc. (底: 百度智能云千帆)",
+        supply: "OR 聚合百度云节点，非 ZDR",
         name: "OpenRouter · 百度千帆 (47% off)",
         category: "tier2",
         currency: "USD",
@@ -976,6 +1061,9 @@
       },
       {
         id: "deeprelay-payg",
+        faction: "海外平价订阅中转",
+        entity: "SilentLake Technology Group",
+        supply: "多生态算力聚合按量，缓存按全额计费",
         name: "🆕 DeepRelay.ai (错峰按量 · 缓存全额)",
         category: "tier2",
         currency: "USD",
@@ -992,6 +1080,9 @@
       },
       {
         id: "morph",
+        faction: "海外专精 Serverless",
+        entity: "Morph (独立团队)",
+        supply: "专注代码快速编辑与固定 1017 端点",
         name: "🆕 Morph (morph-dsv41flash-1017)",
         category: "tier2",
         currency: "USD",
@@ -1008,6 +1099,9 @@
       },
       {
         id: "chutes",
+        faction: "去中心化推理集体",
+        entity: "Chutes Global Corp (Bittensor 生态)",
+        supply: "去中心化 GPU 容器网，1017 节点明确非 TEE",
         name: "Chutes (1017)",
         category: "tier2",
         currency: "USD",
@@ -1024,6 +1118,9 @@
       },
       {
         id: "ds-official-usd-offpeak",
+        faction: "中国原厂直营",
+        entity: "杭州深度求索人工智能基础技术研究有限公司",
+        supply: "原厂自建集群，美元国际站错峰半价",
         name: "🆕 DeepSeek 官方国际站 (USD 错峰)",
         category: "tier3",
         currency: "USD",
@@ -1040,6 +1137,9 @@
       },
       {
         id: "siliconflow-intl",
+        faction: "国内独立算力云",
+        entity: "北京硅基流动科技有限公司 (SG 国际站)",
+        supply: "自研推理引擎 + 多云算力，标准缓存价最低",
         name: "🆕 SiliconFlow 国际站 (标准低缓存)",
         category: "tier3",
         currency: "USD",
@@ -1056,6 +1156,9 @@
       },
       {
         id: "ds-official-usd-peak",
+        faction: "中国原厂直营",
+        entity: "杭州深度求索人工智能基础技术研究有限公司",
+        supply: "原厂自建集群，全网高价参照基准线",
         name: "🆕 DeepSeek 官方国际站 (USD 高峰基准)",
         category: "tier3",
         currency: "USD",
@@ -1072,6 +1175,9 @@
       },
       {
         id: "overseas-std",
+        faction: "海外一线推理云",
+        entity: "Together / Fireworks / Nebius / Novita",
+        supply: "欧美合规 GPU 云集群，统一标准牌价与企业 SLA",
         name: "🆕 Together / Fireworks / Nebius / Novita",
         category: "tier3",
         currency: "USD",
@@ -1088,6 +1194,9 @@
       },
       {
         id: "crowllm-paid",
+        faction: "社区/个人开源中转",
+        entity: "CrowLLM (独立 Solo 项目)",
+        supply: "活跃于 SillyTavern/RP 社区，付费无折扣",
         name: "🆕 CrowLLM (付费 1017 节点)",
         category: "tier3",
         currency: "USD",
@@ -1104,6 +1213,9 @@
       },
       {
         id: "fortytwo",
+        faction: "去中心化群智推理",
+        entity: "Fortytwo Network (美·硅谷初创)",
+        supply: "P2P 消费级 GPU Swarm 共识网，默认 ZDR",
         name: "🆕 Fortytwo Network (Swarm 共识)",
         category: "tier3",
         currency: "USD",
@@ -1120,6 +1232,9 @@
       },
       {
         id: "ds-official-cny-offpeak",
+        faction: "中国原厂直营",
+        entity: "杭州深度求索人工智能基础技术研究有限公司",
+        supply: "原厂自建集群，人民币夜间/周末/节假日半价",
         name: "DeepSeek 官方 · 国内人民币 (闲时)",
         category: "domestic",
         currency: "CNY",
@@ -1136,6 +1251,9 @@
       },
       {
         id: "volcengine-ark",
+        faction: "国内云大厂",
+        entity: "北京火山引擎科技有限公司 (字节跳动)",
+        supply: "字节云算力底座，企业级 SLA + 约 8 折经济通道",
         name: "🆕 火山引擎方舟 (标准闲时 / 约8折经济通道)",
         category: "domestic",
         currency: "CNY",
@@ -1152,6 +1270,9 @@
       },
       {
         id: "tencent-tokenhub",
+        faction: "国内云大厂",
+        entity: "腾讯云计算（北京）有限责任公司",
+        supply: "腾讯云原厂直供通道，新客 100 万 tokens 体验",
         name: "腾讯云 TokenHub (闲时原厂直供)",
         category: "domestic",
         currency: "CNY",
@@ -1168,6 +1289,9 @@
       },
       {
         id: "bailian-tokenplan",
+        faction: "国内云大厂",
+        entity: "阿里云计算有限公司",
+        supply: "阿里云百炼/灵骏算力，夜间 22–08 限时 5 折 Credits",
         name: "阿里云百炼 Token Plan 个人版 Lite",
         category: "domestic",
         currency: "CNY",
@@ -1185,6 +1309,9 @@
       },
       {
         id: "unorouter-free",
+        faction: "社区/个人开源中转",
+        entity: "UnoRouter (Don Cryptus 开源项目)",
+        supply: "GitHub 开源路由器社区，免费兜底约 1 RPM",
         name: "UnoRouter 免费版 (:free)",
         category: "free",
         currency: "USD",
@@ -1202,6 +1329,9 @@
       },
       {
         id: "perplexity-promo",
+        faction: "海外搜索/Agent巨头",
+        entity: "Perplexity AI, Inc. (美·DE/SF)",
+        supply: "自建编排与搜索底座，12-15 前限时 $0",
         name: "🆕 Perplexity Orchestrator (12-15前免费)",
         category: "free",
         currency: "USD",
@@ -1219,6 +1349,9 @@
       },
       {
         id: "numes-free",
+        faction: "海外撮合市场",
+        entity: "Floating Point Systems, Inc. (美)",
+        supply: "算力经纪撮合市场，:free 遇忙直返 503 不扣费",
         name: "🆕 Numes (:free 免费 + 按量撮合)",
         category: "free",
         currency: "USD",
@@ -1236,6 +1369,9 @@
       },
       {
         id: "cindy-app",
+        faction: "客户端与宿主工具",
+        entity: "Cindy (Apache-2.0 开源)",
+        supply: "本地 Agent 客户端，BYOK 免费 + 8 折托管",
         name: "🆕 Cindy.app (开源客户端 + 8折托管)",
         category: "tier2",
         currency: "USD",
@@ -1253,6 +1389,9 @@
       },
       {
         id: "deepai-pro",
+        faction: "客户端与宿主工具",
+        entity: "Deep AI, Inc. (美·旧金山)",
+        supply: "消费级网页/包条应用，非标准 Token 节点",
         name: "🆕 DeepAI (Free无API / Pro $9.99)",
         category: "tier2",
         currency: "USD",
@@ -1270,6 +1409,9 @@
       },
       {
         id: "railway-infra",
+        faction: "客户端与宿主工具",
+        entity: "Railway Corp. (美·旧金山)",
+        supply: "云容器/微虚机宿主，用于自建 LiteLLM 代理",
         name: "🆕 Railway (云宿主 · 非模型供应商)",
         category: "tier3",
         currency: "USD",
@@ -1287,6 +1429,9 @@
       },
       {
         id: "crowllm-free",
+        faction: "社区/个人开源中转",
+        entity: "CrowLLM (独立 Solo 项目)",
+        supply: "活跃于 Discord/SillyTavern，:free 不含 1017",
         name: "🆕 CrowLLM 免费与签到额度 (:free)",
         category: "free",
         currency: "USD",
@@ -1304,6 +1449,9 @@
       },
       {
         id: "infron-free",
+        faction: "海外隐私聚合网关",
+        entity: "Infron.ai (原 OneRouter·美)",
+        supply: "免费档需押 $5 余额，约 1000 次/天共享上限",
         name: "🆕 Infron.ai 免费档 (:free)",
         category: "free",
         currency: "USD",
@@ -1321,6 +1469,9 @@
       },
       {
         id: "modelscope-free",
+        faction: "国内云大厂",
+        entity: "阿里巴巴达摩院 / 魔搭社区",
+        supply: "国内开源模型社区，每日登录 200 魔粒体验",
         name: "ModelScope 魔搭 (2 魔粒/次)",
         category: "free",
         currency: "CNY",
@@ -1415,7 +1566,7 @@
           if (state.category !== "all" && item.category !== state.category) return false;
           if (state.zdr !== "all" && item.zdr !== state.zdr) return false;
           if (q) {
-            const hay = (item.name + " " + item.notes + " " + item.zdrLabel).toLowerCase();
+            const hay = (item.name + " " + item.notes + " " + item.zdrLabel + " " + (item.faction || "") + " " + (item.entity || "") + " " + (item.supply || "")).toLowerCase();
             if (!hay.includes(q)) return false;
           }
           return true;
@@ -1520,6 +1671,7 @@
                 ${orTag} ${unverifiedTag}
               </div>
               <div class="provider-meta">${p.currency === "CNY" ? "人民币结算" : "美元结算"}${p.monthlyFee ? ` · 固定费 ${curPrefix}${p.isMoat && config.moatAnnual ? "5.00(年摊)" : p.monthlyFee.toFixed(2)}/月` : ""}</div>
+              ${p.faction ? `<div class="provider-meta" style="margin-top:3px;"><span class="badge badge-muted" style="font-size:0.71rem;padding:1px 6px;">${p.faction}</span> <span>${p.entity}</span> · <span>${p.supply}</span></div>` : ""}
             </td>
             <td class="num">${priceIn}</td>
             <td class="num">${priceCache}</td>
