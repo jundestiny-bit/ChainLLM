@@ -44,12 +44,12 @@
     <text x="54" y="34" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">极客个人 · 月耗 &lt; 1B–4B</text>
     <!-- Price Pill -->
     <rect x="304" y="18" width="104" height="22" rx="11" fill="#064e3b" stroke="#10b981" stroke-width="0.9" />
-    <text x="356" y="33" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$2.92–$9.36/1B</text>
+    <text x="356" y="33" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$2.88–$9.36/1B</text>
     <!-- Recommendation -->
     <text x="16" y="68" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：OpenGateway Eco / MartLLM / Nous</text>
     <!-- Detail -->
     <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• 比官方高峰省 90%–97%；Eco 常驻 1 折且官网已核实</text>
-    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Nous 促销约 12-04 止；MartLLM 为竞价波动且非 ZDR</text>
+    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Nous 12-05 仍在线；MartLLM 为竞价波动且非 ZDR</text>
   </g>
 
   <!-- Card 2 (Row 1 Col 2): 重度单 Agent >= 4B -->
