@@ -333,7 +333,7 @@
         <h1 class="brand-title">
           ⚡ ChainLLM · DeepSeek V4.1 Flash 1017 性价比雷达
           <span class="badge badge-blue">1M Context</span>
-          <span class="badge badge-green">核查更新 2026-12-05</span>
+          <span class="badge badge-green">核查更新 2026-12-06</span>
         </h1>
         <p class="brand-sub">
           基于固定快照 <code>DeepSeek V4.1 Flash 1017</code>（官方别名 <code>deepseek-flash</code>），合并核验全网超低价节点、国内云渠道与官方标准对照组。
@@ -346,7 +346,7 @@
     </header>
 
     <div class="notice">
-      <strong>⚠️ 口径提示：</strong>核心报价以 <code>2026-11-30</code> 核查及 <code>2026-12-01</code> 补充为准；标 <code>*</code> 表示源自历史附件或第三方目录、需小额实账复核。缓存命中是输入的一部分，按 <code>未命中输入 + 缓存读取 + 输出</code> 计费，不重复计入未命中输入。
+      <strong>⚠️ 口径提示：</strong>核心报价已覆盖 <code>2026-11-30 ~ 2026-12-06</code> 连续核查；标 <code>*</code> 表示源自历史附件或第三方目录、需小额实账复核。缓存命中是输入的一部分，按 <code>未命中输入 + 缓存读取 + 输出</code> 计费，不重复计入未命中输入。
     </div>
 
     <section id="summaryCards" class="kpi-grid"></section>
@@ -457,15 +457,15 @@
     <section class="grid-2">
       <div class="panel" style="margin-bottom:0;">
         <div class="panel-header">
-          <h2 class="panel-title">🛡️ 5 大实战避坑清单</h2>
+          <h2 class="panel-title">🛡️ 实战避坑清单</h2>
         </div>
         <ul style="margin:0;padding-left:18px;font-size:0.88rem;display:flex;flex-direction:column;gap:8px;">
           <li><strong>亚太白天峰谷陷阱：</strong>DeepSeek 官方与 Command MOAT 在工作日北京时间 <code>09:00–12:00</code>、<code>14:00–18:00</code> 翻倍；白天主力Coding建议选 <strong>OpenScale（24h 恒定 $0.06/$0.24）</strong>。</li>
-          <li><strong>&gt;256K 长上下文翻倍：</strong>OpenGateway UltraFast 总输入超 256K 时未命中输入翻倍（Eco 是否适用未实证）；超长仓库连续重构优先 OpenScale。</li>
+          <li><strong>&gt;256K 长上下文翻倍：</strong>OpenGateway Eco 与 UltraFast 总输入超 256K 时均按 2× 计费（UltraFast 跳过思考 ~848 tok/s，KST 00:00–10:00 及周末 -70% off）；超长仓库连续重构优先 OpenScale。</li>
           <li><strong>低输入+高缓存/输出陷阱：</strong>如 Wafer（输入 $0.036 但缓存 $0.010、输出 $0.500），多轮 Agent 下成本反超 OpenScale。</li>
           <li><strong>$39 包月盈亏线：</strong>OpenScale Unlimited Lite 对比自家按量约 <strong>1.92B/月</strong>，对比 Eco ≤256K 约 <strong>4.17B/月</strong>（限单人单 Agent，不含 Batch）。</li>
           <li><strong>ZDR 必核项：</strong>OpenScale 需在账户设置主动启用 ZDR（Responses API 默认可保留 30 天）；Chutes 1017 明确<strong>非 TEE</strong>；百度千帆非 ZDR。</li>
-          <li><strong>竞价撮合与社区中转避坑（MartLLM / CrowLLM）：</strong>MartLLM 1017 均价 <strong>$4.49/1B</strong>（12-02 通用路由均价上浮至 ~$0.049/$0.184），刷卡收 <code>5.5% + $0.50</code>，不保证 ZDR；CrowLLM 付费 1017 无折扣（$0.30/$1.20），<code>:free</code> 不含 1017。</li>
+          <li><strong>竞价撮合与社区中转避坑（MartLLM / CrowLLM）：</strong>MartLLM 1017 地板 <strong>$2.88/1B</strong>（波动区间 <strong>$2.88–$4.49/1B</strong>），刷卡收 <code>5.5% + $0.50</code>，不保证 ZDR；CrowLLM 付费 1017 无折扣（$0.30/$1.20），<code>:free</code> 不含 1017。</li>
           <li><strong>DeepRelay.ai 优缺点：</strong>优势是 <code>$0.99–$4.99/月</code> 极低包月门槛且聚合多模态模型；<strong>核心缺点是缓存命中按全额输入计费/扣额度</strong>（90% 缓存 Agent 按量达 <strong>$51.75/1B</strong>）、GLM/Kimi 按 12×–24× 扣减、周日硬重置、ZDR 未核实。</li>
           <li><strong>Infron.ai（原 OneRouter）优缺点：</strong>优势是原生支持 <code>provider.zdr: true</code>、TEE 机密计算与欧美节点锁定及免费 BYOK；缺点是 1017 折扣下限仅 <strong>$28.45/1B</strong>、充值收 <code>5% + $0.35</code>、<code>:free</code> 需保留 $5 最低余额、SOC 2 尚在推进中。</li>
           <li><strong>Fortytwo Network 优缺点：</strong>优势是去中心化 Swarm 共识推理不额外计费、默认 ZDR、零月费；缺点是 1017 成本达 <strong>$100.47/1B</strong>（缓存读 $0.014 偏贵）、P2P 首字延迟偏高、模型生态较少。</li>
@@ -505,6 +505,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-06 10:15 (UTC+8) · 数据刷新与格式统一：</strong>Nous Portal 80% off（$0.030/$0.120）12-06 实查仍在继续；MartLLM 地板维持 $0.00745 / $0.0348（1B=$2.88）；OpenGateway Eco 稳固并明确 UltraFast 为 KST 00:00–10:00（BJT 23:00–09:00）及周末 -70% off（跳过思考 ~848 tok/s）；同步清理全表过时 🆕 标记与历史前缀，统一 notes 口径。</li>
           <li><strong>2026-12-05 10:14 (UTC+8) · 价格核查刷新：</strong>MartLLM 1017 地板价更新为 $0.00745 / $0.0348（1B=$2.88，-96.9%）；Nous Portal 80% off 促销于 12-05 实查仍在线（随时可能结束）；OpenRouter 新增 :batch 与 :tee 专用变体；OpenGateway Eco / OpenScale / DeepSeek 官方维持稳定。</li>
           <li><strong>2026-12-04 12:29 (UTC+8) · 交叉核实主体：</strong>结合 ai-subscription/docs/coding-plans.md 修正 Cindy（上海心动公司 02400）、OpenScale（印尼/新加坡 Gery Nugraha）、Token Harbor（新加坡 TH TECHNOLOGY PTE. LTD.）、DeepRelay（Deeprelay, Inc.）、MartLLM（MartLLM, Inc.）、CommandCode（Langbase, Inc.）、Fortytwo（Ivan Nikitin）等实体信息（本库聚焦高性价比 API 中转站，不含纯 Coding Plan）。</li>
           <li><strong>2026-12-04 12:23 (UTC+8) · 档案补全：</strong>为全部 35+ 家服务商补齐「归属阵营 · 注册主体（官网/考证） · 核心供应链/社区特征」，并在页面主表与搜索框同步支持按阵营、主体与供应链检索。</li>
@@ -530,7 +531,7 @@
         faction: "海外撮合市场",
         entity: "MartLLM, Inc. (美国特拉华州)",
         supply: "开放式多卖家实时竞价池，价格低但缓存与下游透明度弱",
-        name: "🆕 MartLLM (多卖家实时竞价)",
+        name: "MartLLM (多卖家实时竞价)",
         category: "tier1",
         currency: "USD",
         input: 0.00745,
@@ -542,7 +543,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 端到端 ZDR 未保证",
         url: "https://martllm.com/",
-        notes: "12-05实时地板$0.00745/$0.0348（波动区间至$0.0128/$0.0568）；坑：充值5.5%+$0.50、非ZDR"
+        notes: "12-06实时地板$0.00745/$0.0348（波动区间至$0.0128/$0.0568）；坑：充值5.5%+$0.50、非ZDR"
       },
       {
         id: "og-eco-le256",
@@ -561,7 +562,7 @@
         zdr: "yes",
         zdrLabel: "🇰🇷 自托管不存正文(称)",
         url: "https://opengateway.ai/promo",
-        notes: "2026-12-01 官网已核实：90% off 常驻折扣，零月费；>256K 确认按 2× 计费"
+        notes: "12-06复核：90% off 常驻折扣，零月费；>256K 确认按 2× 计费"
       },
       {
         id: "nous-portal",
@@ -580,7 +581,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 端到端 ZDR 未核实",
         url: "https://portal.nousresearch.com/models?onSale=1",
-        notes: "12-05复核80% off促销仍在线（随时可能调回$0.15/$0.60）；缓存价*待实账"
+        notes: "12-06复核80% off促销仍在线（随时可能调回$0.15/$0.60）；缓存价*待实账"
       },
       {
         id: "relay-fast",
@@ -637,7 +638,7 @@
         zdr: "yes",
         zdrLabel: "🇰🇷 自托管不存正文(称)",
         url: "https://opengateway.ai/promo",
-        notes: "2026-12-01 官网已确认 >256K 上下文按 2× 计费"
+        notes: "12-06复核确认 >256K 上下文按 2× 计费"
       },
       {
         id: "llmtr-engy",
@@ -740,7 +741,7 @@
         faction: "空壳主体（偏中文圈推广）",
         entity: "Deeprelay, Inc. (特拉华州, 无自然人披露)",
         supply: "多生态算力聚合订阅，缓存全额扣额度",
-        name: "🆕 DeepRelay.ai (订阅包 $0.99–$4.99/月)",
+        name: "DeepRelay.ai (订阅包 $0.99–$4.99/月)",
         category: "tier1",
         currency: "USD",
         input: 0,
@@ -924,7 +925,7 @@
         zdr: "yes",
         zdrLabel: "🇰🇷 自托管不存正文(称)",
         url: "https://opengateway.ai/promo",
-        notes: "2026-12-03更新：官网当前恢复-70% off（含分时调度）；>256K按2×计费"
+        notes: "12-06复核：KST 00:00–10:00（BJT 23:00–09:00）及周末 -70% off，跳过思考(~848 tok/s)；>256K 按 2× 计费"
       },
       {
         id: "moat-offpeak",
@@ -990,7 +991,7 @@
         faction: "华人联创（美国实体）",
         entity: "Infron.ai (Lawrence Xu & Andrew Zheng)",
         supply: "聚合云伙伴与 Groq/Cerebras，支持 TEE + 欧美锁定",
-        name: "🆕 Infron.ai (原 OneRouter · 折扣池)",
+        name: "Infron.ai (原 OneRouter · 折扣池)",
         category: "tier2",
         currency: "USD",
         input: 0.120,
@@ -1028,7 +1029,7 @@
         faction: "海外专精 Serverless",
         entity: "FlexAI (独立团队)",
         supply: "Token Factory Serverless 共享推理集群",
-        name: "🆕 FlexAI (Token Factory)",
+        name: "FlexAI (Token Factory)",
         category: "tier2",
         currency: "USD",
         input: 0.080,
@@ -1040,7 +1041,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 需查阅隐私条款",
         url: "https://flex.ai/",
-        notes: "2026-12-01 补充：Serverless 共享节点，低输入中等输出"
+        notes: "Serverless 共享推理节点，低输入中等输出"
       },
       {
         id: "or-qianfan",
@@ -1066,7 +1067,7 @@
         faction: "空壳主体（偏中文圈推广）",
         entity: "Deeprelay, Inc. (特拉华州, 无自然人披露)",
         supply: "多生态算力聚合按量，缓存按全额计费",
-        name: "🆕 DeepRelay.ai (错峰按量 · 缓存全额)",
+        name: "DeepRelay.ai (错峰按量 · 缓存全额)",
         category: "tier2",
         currency: "USD",
         input: 0.045,
@@ -1085,7 +1086,7 @@
         faction: "海外专精 Serverless",
         entity: "Morph (独立团队)",
         supply: "专注代码快速编辑与固定 1017 端点",
-        name: "🆕 Morph (morph-dsv41flash-1017)",
+        name: "Morph (morph-dsv41flash-1017)",
         category: "tier2",
         currency: "USD",
         input: 0.120,
@@ -1097,7 +1098,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 需查阅隐私条款",
         url: "https://morphllm.com/",
-        notes: "2026-12-01 补充：固定 1017 变体端点"
+        notes: "固定 1017 变体端点，主打快速代码编辑"
       },
       {
         id: "chutes",
@@ -1123,7 +1124,7 @@
         faction: "中国原厂直营",
         entity: "杭州深度求索人工智能基础技术研究有限公司",
         supply: "原厂自建集群，美元国际站错峰半价",
-        name: "🆕 DeepSeek 官方国际站 (USD 错峰)",
+        name: "DeepSeek 官方国际站 (USD 错峰)",
         category: "tier3",
         currency: "USD",
         input: 0.150,
@@ -1135,14 +1136,14 @@
         zdr: "caution",
         zdrLabel: "⚠️ 官方条款未核实",
         url: "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
-        notes: "2026-12-01 补充：deepseek-flash 美元错峰价（含周末及中国法定假日）"
+        notes: "deepseek-flash 美元错峰价（含周末及中国法定假日）"
       },
       {
         id: "siliconflow-intl",
         faction: "国内独立算力云",
         entity: "北京硅基流动科技有限公司 (SG 国际站)",
         supply: "自研推理引擎 + 多云算力，标准缓存价最低",
-        name: "🆕 SiliconFlow 国际站 (标准低缓存)",
+        name: "SiliconFlow 国际站 (标准低缓存)",
         category: "tier3",
         currency: "USD",
         input: 0.300,
@@ -1154,14 +1155,14 @@
         zdr: "caution",
         zdrLabel: "⚠️ 需查阅平台条款",
         url: "https://siliconflow.cn/",
-        notes: "2026-12-01 补充：标准 $0.30/$1.20 阵营中缓存最低（$0.003/M）"
+        notes: "标准 $0.30/$1.20 阵营中缓存最低（$0.003/M）"
       },
       {
         id: "ds-official-usd-peak",
         faction: "中国原厂直营",
         entity: "杭州深度求索人工智能基础技术研究有限公司",
         supply: "原厂自建集群，全网高价参照基准线",
-        name: "🆕 DeepSeek 官方国际站 (USD 高峰基准)",
+        name: "DeepSeek 官方国际站 (USD 高峰基准)",
         category: "tier3",
         currency: "USD",
         input: 0.300,
@@ -1180,7 +1181,7 @@
         faction: "海外一线推理云",
         entity: "Together / Fireworks / Nebius / Novita",
         supply: "欧美合规 GPU 云集群，统一标准牌价与企业 SLA",
-        name: "🆕 Together / Fireworks / Nebius / Novita",
+        name: "Together / Fireworks / Nebius / Novita",
         category: "tier3",
         currency: "USD",
         input: 0.300,
@@ -1192,14 +1193,14 @@
         zdr: "caution",
         zdrLabel: "⚠️ 按各平台条款",
         url: "https://www.together.ai/",
-        notes: "2026-12-01 补充对照组：统一对齐 $0.30/$1.20；Together/Baseten 另有 $0.60/$2.40 Fast 档"
+        notes: "统一对齐 $0.30/$1.20；Together/Baseten 另有 $0.60/$2.40 Fast 档"
       },
       {
         id: "crowllm-paid",
         faction: "社区/个人开源中转",
         entity: "CrowLLM (独立 Solo 项目)",
         supply: "活跃于 SillyTavern/RP 社区，付费无折扣",
-        name: "🆕 CrowLLM (付费 1017 节点)",
+        name: "CrowLLM (付费 1017 节点)",
         category: "tier3",
         currency: "USD",
         input: 0.300,
@@ -1218,7 +1219,7 @@
         faction: "纯海外（东欧/北美）",
         entity: "Fortytwo Network (CEO Ivan Nikitin)",
         supply: "P2P 消费级 GPU Swarm 共识网，默认 ZDR",
-        name: "🆕 Fortytwo Network (Swarm 共识)",
+        name: "Fortytwo Network (Swarm 共识)",
         category: "tier3",
         currency: "USD",
         input: 0.300,
@@ -1256,7 +1257,7 @@
         faction: "国内云大厂",
         entity: "北京火山引擎科技有限公司 (字节跳动)",
         supply: "字节云算力底座，企业级 SLA + 约 8 折经济通道",
-        name: "🆕 火山引擎方舟 (标准闲时 / 约8折经济通道)",
+        name: "火山引擎方舟 (标准闲时 / 约8折经济通道)",
         category: "domestic",
         currency: "CNY",
         input: 0.80,
@@ -1268,7 +1269,7 @@
         zdr: "caution",
         zdrLabel: "🏢 企业 SLA 合规",
         url: "https://www.volcengine.com/",
-        notes: "2026-12-01 补充：标准版对齐官方；部分经济/低优先级通道约8折"
+        notes: "标准版对齐官方；部分低优先级经济通道约8折（闲时¥0.80/¥3.20）"
       },
       {
         id: "tencent-tokenhub",
@@ -1334,7 +1335,7 @@
         faction: "海外搜索/Agent巨头",
         entity: "Perplexity AI, Inc. (美·DE/SF)",
         supply: "自建编排与搜索底座，12-15 前限时 $0",
-        name: "🆕 Perplexity Orchestrator (12-15前免费)",
+        name: "Perplexity Orchestrator (12-15前免费)",
         category: "free",
         currency: "USD",
         input: 0,
@@ -1347,14 +1348,14 @@
         zdr: "caution",
         zdrLabel: "⚠️ 条款待核实",
         url: "https://www.perplexity.ai/",
-        notes: "档位：限时免费/按量(Flex 0.5×/Priority 2×)；12-15前 $0/M；Search API 另计 $5/1K次"
+        notes: "12-15前 $0/M；后付费含 Flex 0.5× / Priority 2×；Search API 另计 $5/1K次"
       },
       {
         id: "numes-free",
         faction: "海外撮合市场",
         entity: "Floating Point Systems, Inc. (美)",
         supply: "算力经纪撮合市场，:free 遇忙直返 503 不扣费",
-        name: "🆕 Numes (:free 免费 + 按量撮合)",
+        name: "Numes (:free 免费 + 按量撮合)",
         category: "free",
         currency: "USD",
         input: 0,
@@ -1367,14 +1368,14 @@
         zdr: "yes",
         zdrLabel: "✅ 支持 zdr:true 过滤",
         url: "https://numes.ai/",
-        notes: "档位：:free + 动态按量(充值收~5%)；特殊说明：:free 无容量直返503绝不回退扣费"
+        notes: ":free 免费档无容量直返503绝不回退扣费；按量撮合充值收约5%"
       },
       {
         id: "cindy-app",
         faction: "100% 上海团队（开源）",
         entity: "上海心动公司 (XD Inc. 02400, 黄一孟)",
         supply: "本地 Agent 客户端，BYOK 免费 + 8 折托管",
-        name: "🆕 Cindy.app (开源客户端 + 8折托管)",
+        name: "Cindy.app (开源客户端 + 8折托管)",
         category: "tier2",
         currency: "USD",
         input: 0,
@@ -1387,14 +1388,14 @@
         zdr: "caution",
         zdrLabel: "⚠️ BYOK可控/托管依上游",
         url: "https://cindy.app/",
-        notes: "档位：BYOK免费 / PLUS $16(送$20) · SUPER $80 · ULTRA $160；相当于托管额度8折"
+        notes: "BYOK 开源免费；托管 PLUS $16(送$20)/SUPER $80/ULTRA $160 等价8折额度"
       },
       {
         id: "deepai-pro",
         faction: "客户端与宿主工具",
         entity: "Deep AI, Inc. (美·旧金山)",
         supply: "消费级网页/包条应用，非标准 Token 节点",
-        name: "🆕 DeepAI (Free无API / Pro $9.99)",
+        name: "DeepAI (Free无API / Pro $9.99)",
         category: "tier2",
         currency: "USD",
         input: 0,
@@ -1407,14 +1408,14 @@
         zdr: "caution",
         zdrLabel: "⚠️ 端到端 ZDR 未核实",
         url: "https://deepai.org/",
-        notes: "档位：Free(仅网页无API)/Pro $9.99/月；非Token计费1017节点，不适合Coding Agent"
+        notes: "Free 仅网页无 API；Pro $9.99/月按条包量，非标准 Token 计费不适合 Coding Agent"
       },
       {
         id: "railway-infra",
         faction: "客户端与宿主工具",
         entity: "Railway Corp. (美·旧金山)",
         supply: "云容器/微虚机宿主，用于自建 LiteLLM 代理",
-        name: "🆕 Railway (云宿主 · 非模型供应商)",
+        name: "Railway (云宿主 · 非模型供应商)",
         category: "tier3",
         currency: "USD",
         input: 0,
@@ -1427,14 +1428,14 @@
         zdr: "yes",
         zdrLabel: "✅ 自建网关可控",
         url: "https://railway.com/",
-        notes: "档位：Free/Hobby $5/Pro $20 + 按秒算力；不直接卖Token，用于托管LiteLLM等代理"
+        notes: "Free/Hobby $5/Pro $20 + 按秒算力；非直接卖 Token，用于自建 LiteLLM 等代理"
       },
       {
         id: "crowllm-free",
         faction: "社区/个人开源中转",
         entity: "CrowLLM (独立 Solo 项目)",
         supply: "活跃于 Discord/SillyTavern，:free 不含 1017",
-        name: "🆕 CrowLLM 免费与签到额度 (:free)",
+        name: "CrowLLM 免费与签到额度 (:free)",
         category: "free",
         currency: "USD",
         input: 0,
@@ -1454,7 +1455,7 @@
         faction: "华人联创（美国实体）",
         entity: "Infron.ai (Lawrence Xu & Andrew Zheng)",
         supply: "免费档需押 $5 余额，约 1000 次/天共享上限",
-        name: "🆕 Infron.ai 免费档 (:free)",
+        name: "Infron.ai 免费档 (:free)",
         category: "free",
         currency: "USD",
         input: 0,
