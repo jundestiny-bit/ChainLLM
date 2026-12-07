@@ -505,6 +505,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-07 17:52 (UTC+8) · 新增 4 家平台：</strong>补充 Entrim（欧盟斯洛文尼亚自建 1017，$0.20/$0.005/$0.80，1B=$63.28，✅ 默认内存 ZDR + GDPR/DPA）、OfoxAI（0% 平台费，$0.30/$0.006/$1.20，1B=$93.63，✅ 零正文留存）、Experiential Labs（Free $0 / Pro $20 打包 DS V4.1 Flash + 0% 加价，✅ ZDR-only 路由 + 去审查变体）及 Runcrate（API + 按秒 GPU 统一余额，公开列 V3.2 $0.273/$0.399）。</li>
           <li><strong>2026-12-07 12:08 (UTC+8) · 新增 9 家网关：</strong>补充 50X AI（$0.030/$0.003*/$0.200，1B=$15.42*，送 $100，✅ ZDR）、packet.ai（12-16 前 $0 免费，后 $0.23/$0.85）、Kado（品牌赞助免费层，❌ 非 ZDR）、TokenRouter（固定订阅 + 0% 加价）、Requesty（上游 +5%，企业 ZDR）、LLM Gateway（0% 加价，SOC 2）、RelayRouter（0% 费、大陆直连、零训练）及 HiAPI / TokenMoo（预付聚合，ZDR 待核实）。</li>
           <li><strong>2026-12-07 11:52 (UTC+8) · 新增 SrotGateway + 价格刷新：</strong>新增印度低价网关 SrotGateway（ChromByte 运营，INR 折算约 $0.0183 / $0.0022 / $0.177，1B=$12.47，端点 deepseek-v4.1-flash-fast）；Nous Portal 80% off 促销已结束，1017 标准回调至 $0.14/$0.54（1B≈$42.61* 移入 Tier 2），另列 Batch/TEE；MartLLM 地板维持 $2.88/1B；OpenGateway Eco 稳固（64 并发上限）、UltraFast 17:00 起高峰 -30%。</li>
           <li><strong>2026-12-06 10:15 (UTC+8) · 数据刷新与格式统一：</strong>Nous Portal 80% off（$0.030/$0.120）12-06 实查仍在继续；MartLLM 地板维持 $0.00745 / $0.0348（1B=$2.88）；OpenGateway Eco 稳固并明确 UltraFast 为 KST 00:00–10:00（BJT 23:00–09:00）及周末 -70% off（跳过思考 ~848 tok/s）；同步清理全表过时 🆕 标记与历史前缀，统一 notes 口径。</li>
@@ -1141,6 +1142,25 @@
         notes: "固定 1017 变体端点，主打快速代码编辑"
       },
       {
+        id: "entrim",
+        faction: "欧洲自有算力推理云",
+        entity: "Entrim (欧盟斯洛文尼亚)",
+        supply: "斯洛文尼亚自建硬件直营（非转售），GDPR / DPA 合规",
+        name: "Entrim (欧盟自建 · 默认 ZDR)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.200,
+        cache: 0.005,
+        output: 0.800,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ 默认内存 ZDR + GDPR",
+        url: "https://entrim.ai/",
+        notes: "12-07新增：欧盟自建硬件直营1017(1M)；Batch/折扣低至$0.138/$0.552；可签DPA"
+      },
+      {
         id: "chutes",
         faction: "去中心化推理集体",
         entity: "Chutes Global Corp (Bittensor 生态)",
@@ -1234,6 +1254,44 @@
         zdrLabel: "⚠️ 按各平台条款",
         url: "https://www.together.ai/",
         notes: "统一对齐 $0.30/$1.20；Together/Baseten 另有 $0.60/$2.40 Fast 档"
+      },
+      {
+        id: "ofoxai",
+        faction: "海外多模型统一路由",
+        entity: "OfoxAI (ofox.ai)",
+        supply: "0% 平台费三协议聚合 100+ 模型，零正文留存",
+        name: "OfoxAI (0% 平台费 · ZCR)",
+        category: "tier3",
+        currency: "USD",
+        input: 0.300,
+        cache: 0.006,
+        output: 1.200,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ 零正文留存 (ZCR)",
+        url: "https://ofox.ai/",
+        notes: "12-07新增：0%平台费无月费，OpenAI/Anthropic/Gemini三协议；不训练仅留计费元数据"
+      },
+      {
+        id: "runcrate",
+        faction: "海外 GPU 算力 + API 云",
+        entity: "Runcrate (runcrate.ai)",
+        supply: "统一余额兼顾按 token API 与按秒 H100/A100/L40S 实例",
+        name: "Runcrate (GPU+API · V3.2参考)",
+        category: "tier3",
+        currency: "USD",
+        input: 0.273,
+        cache: 0.003,
+        output: 0.399,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: true,
+        zdr: "caution",
+        zdrLabel: "⚠️ 隔离环境，ZDR待核",
+        url: "https://runcrate.ai/",
+        notes: "12-07新增：公开列DS V3.2($0.273/$0.399)与R1(暂未见1017)；统一余额开裸机/API"
       },
       {
         id: "crowllm-paid",
@@ -1683,6 +1741,26 @@
         zdrLabel: "❌ 含赞助注入，非 ZDR",
         url: "https://kado.so/",
         notes: "12-07新增：Managed Free $0但含品牌赞助上下文注入（非ZDR）；另支持BYOK透传"
+      },
+      {
+        id: "experiential-labs",
+        faction: "海外开源多协议路由",
+        entity: "Experiential Labs (开源网关)",
+        supply: "三协议统一网关，打包 DS V4.1 Flash + ZDR-only + 去审查变体",
+        name: "Experiential Labs (Free $0 / Pro $20)",
+        category: "free",
+        currency: "USD",
+        input: 0,
+        cache: 0,
+        output: 0,
+        monthlyFee: 0,
+        isFlatMonthly: true,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ 支持 ZDR-only 路由",
+        url: "https://experientiallabs.ai/",
+        notes: "12-07新增：Free $0(10RPM/1M天)打包DS-V4.1-Flash；Pro $20/Max $200/Ultra $2000；非打包0%加价"
       }
     ];
 
