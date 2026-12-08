@@ -37,8 +37,8 @@
 | **稳定按量 · 固定 `1017` 版本**<br>重度工具调用 / 高输出比任务 | **OpenRouter → Sail Research**<br>或 **OpenScale 按量** | **`$14.79`*** *(12-01有上浮波动)*<br>或 **`$20.27`** | `Sail` 原 `11-30` 低价为 `$0.04/$0.10`（`12-01` 监测浮动至 `$0.05–$0.101/$0.15–$0.30`）；`OpenScale` 24h 恒定同价且支持固定 ID。 |
 | **重度单 Agent · 月耗 `≥ 4B`**<br>全天候挂机、长上下文连续调试 | **OpenScale Unlimited Lite** | **`$39.00 / 月`封顶** | 首周 `$8`、7 天后 `$39/月`，无 token/5h/7d 限流。**盈亏拐点**：对比自家按量约 **`1.92B/月`**，对比 `Eco ≤256K` 约 **`4.17B/月`**（限个人单 Agent，不含 Batch）。 |
 | **国内直连 / 企业合规 / SLA**<br>需要人民币发票、免出海、大厂保障 | **DeepSeek 官方（闲时）** / **火山引擎方舟**<br>或 **硅基流动 / 腾讯云 TokenHub** | **`¥312.10`** *(闲时)*<br>火山经济档约 8 折 | 法定节假日与夜间/周末全天闲时（`¥1 / ¥0.02 / ¥4`）；`阿里云百炼` 22:00–08:00 限时 5 折 Credits（注：新客 ¥19.5 首购已于 `2026-11-30` 截止）。 |
-| **强隐私敏感源码（ZDR 刚需）**<br>禁止请求正文落盘或用于模型训练 | **50X AI** *(ZDR)* / **OpenScale（开启账户 ZDR）**<br>或 **Engy 直连** / **Entrim** *(欧盟 GDPR/DPA)* | **`$15.42* ~ $22.83`**<br>*(Entrim `$63.28`)* | `50X AI` 明确承诺零留存零训练（送 `$100`）；`OpenScale` 开启 ZDR 后 Chat 不存正文；`Entrim` 欧盟自建硬件默认内存 ZDR；**避开** `Chutes`（非 TEE）与非 ZDR 节点。 |
-| **零成本体验 / 低频备用兜底** | **Perplexity** *(12-15前)* / **packet.ai** *(12-16前)*<br>或 **50X AI** *(送$100)* / **Numes** / **Experiential Labs** / **UnoRouter** | **`$0` / 体验额度** | `Perplexity`（12-15前 `$0`）、`packet.ai`（12-16前 `$0`）；`Numes :free` 遇忙直返 `503` 绝不回退扣费；`Experiential Labs Free` 含 1M/天；`UnoRouter` ~`1 RPM`。 |
+| **强隐私敏感源码（ZDR 刚需）**<br>禁止请求正文落盘或用于模型训练 | **50X AI** *(ZDR)* / **OpenScale（开启账户 ZDR）**<br>或 **Engy 直连** / **Entrim** *(欧盟 GDPR/DPA)* | **`$15.42* ~ $22.83`**<br>*(Entrim `$63.28`)* | `50X AI` 明确承诺零留存零训练（实测新注册无自动 `$100` 赠金）；`OpenScale` 开启 ZDR 后 Chat 不存正文；`Entrim` 欧盟自建硬件默认内存 ZDR；**避开** `Chutes`（非 TEE）与非 ZDR 节点。 |
+| **零成本体验 / 低频备用兜底** | **Perplexity** *(12-15前)* / **packet.ai** *(12-16前)*<br>或 **Numes** / **Experiential Labs** / **UnoRouter** | **`$0` / 体验额度** | `Perplexity`（12-15前 `$0`）、`packet.ai`（12-16前 `$0`）；`Numes :free` 遇忙直返 `503` 绝不回退扣费；`Experiential Labs Free` 含 1M/天；`UnoRouter` ~`1 RPM`。 |
 
 ---
 
@@ -57,7 +57,7 @@
 | 🆕 **SrotGateway** *(Fast · 卢比折算)* | `~$0.0183` *(₹1.70)* | `~$0.0022` *(₹0.20)* | `~$0.177` *(₹16.50)* | **`$12.47`** | **`12-07` 新增**：原生 INR 计价（`₹93≈$1`），`₹50`（`~$0.54`）起充、验证送 `₹10`；默认 `60 RPM / 10 并发`；**注：端点为 `deepseek-v4.1-flash-fast`，非固定 `1017` 标识** | ⚠️ 称不保存 Prompt/Response 正文（仅留用量元数据），端到端 ZDR 未独立审计 |
 | 🔴 **LLMTR → Engy** | `$0.030` | `$0.006` | `$0.120` | **`$13.98`** | **必须显式指定 `engy/deepseek-v4.1-flash-1017-engy`**；坑：LLMTR 默认路由 `deepseek/deepseek-v4.1-flash-1017` 为 `$0.20/$0.006/$0.60`（贵近 4 倍） | ⚠️ 不能假定直连 Engy 的 ZDR 会由 LLMTR 透传，需分别确认 |
 | 🔴 **OpenRouter · Sail Research** | `$0.040` | `$0.007` | **`$0.100`** | **`$14.79`** *(+5.5% OR费)* | `11-30` 快照价；⚠️ **`12-01` 监测存在上浮波动**（`$0.05–$0.101` / `$0.15–$0.30`），调用前须在 OR 实时页确认并配合 `allow_fallbacks: false` | ⚠️ 节点 ZDR 状态待确认 |
-| 🆕 **50X AI** *(`api.ai.50x.energy`)* | **`$0.030`** | `$0.003*` | `$0.200` | **`$15.42*`** | **`12-07` 新增**：注册送 **`$100` 免费欢迎额度**；模块化工业电力数据中心，主打后台长时异步 Agent；缓存价*待实账 | ✅ **明确承诺 ZDR**（不训练、不保留 Prompt 与日志） |
+| 🆕 **50X AI** *(`api.ai.50x.energy`)* | **`$0.030`** | `$0.003*` | `$0.200` | **`$15.42*`** | 模块化工业电力数据中心，主打后台长时异步 Agent；**实测新注册无自动 `$100` 赠金**（第三方传闻不实，以控制台为准）；缓存价*待实账 | ✅ **明确承诺 ZDR**（不训练、不保留 Prompt 与日志） |
 | **OpenRouter · Ambient** | `$0.045` | `$0.0025` | `$0.250` | `$18.91` *(+5.5% OR费)* | 独立 `1017` 条目；适合重输入、较短输出场景 | ⚠️ 节点 ZDR 状态待确认 |
 | 🔴 **OpenScale · Flash 1017 按量** | `$0.060` | `$0.003` | `$0.240` | **`$20.27`** | **24h 恒定同价**、零订阅；支持固定 ID `deepseek/deepseek-v4.1-flash-1017`；**坑：勿误选其 Fast 档（`$0.28/$1.10`）** | ✅ 可在账户启用 ZDR（开启后 Chat/Messages 不存正文，Responses API 需注意，Batch 不可用） |
 | 🔴 **OpenScale · Unlimited Lite** | 包月 | 包月 | 包月 | **`$39.00 / 月`** | 官网首周 `$8`、7 天后 `$39/月`；**1 个个人自用 Agent**、无 token/5h/7d 限流；不可用于应用/共享 Key/Batch | ✅ 同 OpenScale（开启 ZDR 时 Batch 不可用） |
@@ -120,7 +120,7 @@
 | 🆕 **SrotGateway** *(Fast · 卢比折算)* | **`$12.47`** | **`$24.94`** | **`$49.88`** | **-86.7%** | `₹50`（`~$0.54`）起充、验证送 `₹10`；端点为 `deepseek-v4.1-flash-fast`（非 `1017` 标识） |
 | 🔴 **LLMTR → Engy** | **`$13.98`** | **`$27.96`** | **`$55.92`** | **-85.1%** | 固定 `engy/deepseek-v4.1-flash-1017-engy` |
 | 🔴 **OpenRouter · Sail Research** | **`$14.79`** | **`$29.57`** | **`$59.14`** | **-84.2%** | `11-30` 基准（未计 5.5% OR 费）；`12-01` 监测存在上浮波动，以实时页为准 |
-| 🆕 **50X AI** *(`api.ai.50x.energy`)* | **`$15.42*`** | **`$30.83*`** | **`$61.66*`** | **-83.5%** | ✅ ZDR 零留存零训练；新客送 `$100` 免费额度；缓存价*待实账 |
+| 🆕 **50X AI** *(`api.ai.50x.energy`)* | **`$15.42*`** | **`$30.83*`** | **`$61.66*`** | **-83.5%** | ✅ ZDR 零留存零训练；实测新注册无自动 `$100` 赠金；缓存价*待实账 |
 | **OpenRouter · Ambient** | `$18.91` | `$37.83` | `$75.65` | -79.8% | 未计 5.5% OR 充值费 |
 | **OpenScale 按量** | `$20.27` | `$40.53` | `$81.06` | -78.4% | 24h 恒定；不含银行卡充值费 |
 | **OpenRouter · DeepInfra Flex** | `$21.22` | `$42.44` | `$84.88` | -77.3% | 51% off 弹性档，未计 OR 充值费 |
@@ -200,7 +200,7 @@
 | **CrowLLM / UnoRouter** | 社区/个人开源中转 | 独立个人开发者维护 *(UnoRouter 作者 Don Cryptus / CrowLLM Solo)* | 活跃于 SillyTavern/Discord/GitHub 极客圈；主打 `:free` 免费额度与 Zero-Log 宣称 |
 | **Cindy.app** | 100% 上海团队（开源） | **上海心动公司** *(XD Inc. 港股 `02400`，CEO 黄一孟；海外 `XD Entertainment Pte. Ltd.`)* | `makecindy/cindy` 开源，原生集成微信/飞书/钉钉/企微；支持纯本地 BYOK 与 8 折托管 |
 | **DeepAI / Railway** | 海外老牌实体 / 云宿主 | **`Deep AI, Inc.`** *(2016 创立)* / **`Railway Corp.`** *(旧金山)* | DeepAI 为按 Theos 计费多媒体/问答（严格不退款）；Railway 为自建代理宿主云 |
-| **50X AI** | 海外基础设施算力云 | **50X** *(Diego Siguelnitzky CEO / Nicolás Núñez CTO)* | 工业电力站点模块化算力，主打长时后台异步 Agent，承诺 ZDR 与 `$100` 试用金 |
+| **50X AI** | 海外基础设施算力云 | **50X** *(Diego Siguelnitzky CEO / Nicolás Núñez CTO)* | 工业电力站点模块化算力，主打长时后台异步 Agent，承诺 ZDR（实测无自动 `$100` 赠金） |
 | **packet.ai** *(Token Factory)* | 海外 Serverless GPU 云 | **packet.ai** *(基于 `hosted.ai` 架构)* | 西方 NVIDIA B200/A100 集群；至 `2026-12-16` 限时全免费（131K 窗口） |
 | **Requesty / LLM Gateway / RelayRouter** | 海外多模型统一路由 | **Requesty** / **LLM Gateway** / **RelayRouter** | `Requesty`（+5% 费、支持企业 ZDR）；`LLM Gateway`（0% 加价、SOC 2）；`RelayRouter`（0% 费、大陆直连） |
 | **TokenMoo / HiAPI / Kado / TokenRouter** | 新锐聚合 / 赞助 / 团队路由 | **`AI CHAMPION LIMITED`** *(TokenMoo)* / **HiAPI** / **Kado** / **TokenRouter** | `TokenMoo`（Model Square 聚合）；`HiAPI`（多模态）；`Kado`（品牌赞助免费层）；`TokenRouter`（订阅制 0% 加价） |
@@ -271,6 +271,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-08 18:17** | 🔧 实测纠偏 | 经实测纠偏 **50X AI**：移除此前第三方汇总站传闻的“新注册自动送 `$100` 欢迎额度”表述（`50x.energy` 官网未作该承诺，实测注册后无自动到账），并从零成本推荐行中移除。 |
 | **2026-12-07 21:11** | 🔄 决策矩阵同步 | 按今日新增节点同步更新 `README.md` 选型决策矩阵：第 5 行（强隐私 ZDR）补入 **50X AI**（`$15.42*` ZDR + `$100` 额度）与 **Entrim**（欧盟 GDPR/DPA 默认内存 ZDR）；第 6 行（零成本/备用）补入 **Perplexity**（12-15 前 `$0`）、**packet.ai**（12-16 前 `$0`）、**Numes `:free`** 与 **Experiential Labs Free**（1M/天）。 |
 | **2026-12-07 17:52** | ➕ 新增 4 家平台 | 补充 **Entrim**（欧盟斯洛文尼亚自建 `1017`，`$0.20/$0.005/$0.80`，`1B=$63.28`，✅ 默认内存 ZDR + GDPR/DPA）、**OfoxAI**（`0%` 平台费三协议聚合，`$0.30/$0.006/$1.20`，`1B=$93.63`，✅ 零正文留存）、**Experiential Labs**（Free `$0` / Pro `$20` 打包 `DS V4.1 Flash` + 0% 加价，✅ `ZDR-only` 路由 + 去审查变体）与 **Runcrate**（API + 按秒 H100/A100/L40S 统一余额，公开列 `V3.2` `$0.273/$0.399`，ZDR 需在控制台核实）。 |
 | **2026-12-07 12:08** | ➕ 新增 9 家网关 | 基于 X / 生态检索补充 9 家平台并明确价格与 ZDR：**50X AI**（`$0.030/$0.003*/$0.200`，`1B=$15.42*`，送 `$100`，✅ ZDR）；**packet.ai**（`12-16` 前 `$0` 免费，后 `$0.23/$0.85`，131K）；**Kado**（Managed Free 品牌赞助，❌ 非 ZDR）；**TokenRouter**（固定订阅 + 0% 加价）；**Requesty**（上游 `+5%`，支持企业 ZDR）；**LLM Gateway**（0% 加价，免费档仅存元数据/SOC 2）；**RelayRouter**（0% 平台费、大陆直连、零训练）；**HiAPI / TokenMoo**（预付多模型聚合，ZDR 待核实）。 |
