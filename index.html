@@ -466,7 +466,7 @@
           <li><strong>$39 包月盈亏线：</strong>OpenScale Unlimited Lite 对比自家按量约 <strong>1.92B/月</strong>，对比 Eco ≤256K 约 <strong>4.17B/月</strong>（限单人单 Agent，不含 Batch）。</li>
           <li><strong>ZDR 必核项：</strong>OpenScale 需在账户设置主动启用 ZDR（Responses API 默认可保留 30 天）；Chutes 1017 明确<strong>非 TEE</strong>；百度千帆非 ZDR。</li>
           <li><strong>竞价撮合与社区中转避坑（MartLLM / CrowLLM）：</strong>MartLLM 1017 地板 <strong>$2.88/1B</strong>（波动区间 <strong>$2.88–$4.49/1B</strong>），刷卡收 <code>5.5% + $0.50</code>，不保证 ZDR；CrowLLM 付费 1017 无折扣（$0.30/$1.20），<code>:free</code> 不含 1017。</li>
-          <li><strong>DeepRelay.ai 优缺点：</strong>优势是 <code>$0.99–$4.99/月</code> 极低包月门槛且聚合多模态模型；<strong>核心缺点是缓存命中按全额输入计费/扣额度</strong>（90% 缓存 Agent 按量达 <strong>$51.75/1B</strong>）、GLM/Kimi 按 12×–24× 扣减、周日硬重置、ZDR 未核实。</li>
+          <li><strong>DeepRelay.ai 优缺点：</strong>优势是 <code>$0.99–$4.99/月</code> 极低包月门槛且聚合多模态模型；<strong>核心缺点是包月额度内缓存全额扣额度</strong>；按量付费缓存按缓存价计费（90% 缓存 Agent 按量约 <strong>$18.73/1B</strong>，错峰）、Kimi ×30 / GLM ×12 扣减、ZDR 未核实。</li>
           <li><strong>Infron.ai（原 OneRouter）优缺点：</strong>优势是原生支持 <code>provider.zdr: true</code>、TEE 机密计算与欧美节点锁定及免费 BYOK；缺点是 1017 折扣下限仅 <strong>$28.45/1B</strong>、充值收 <code>5% + $0.35</code>、<code>:free</code> 需保留 $5 最低余额、SOC 2 尚在推进中。</li>
           <li><strong>Fortytwo Network 优缺点：</strong>优势是去中心化 Swarm 共识推理不额外计费、默认 ZDR、零月费；缺点是 1017 成本达 <strong>$100.47/1B</strong>（缓存读 $0.014 偏贵）、P2P 首字延迟偏高、模型生态较少。</li>
         </ul>
@@ -505,6 +505,8 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-08 23:49 (UTC+8) · 分档调整：</strong>DeepRelay 按量 1B $18.73 低于 Tier 2 下限，已移入 Tier 1。</li>
+          <li><strong>2026-12-08 23:45 (UTC+8) · DeepRelay 计费纠偏：</strong>按官网 pricing 页更正按量价（错峰 $0.06/$0.0012/$0.24，1B=$18.73）与订阅包倍率、重置描述，并将「缓存全额计费」限定为包月额度内。</li>
           <li><strong>2026-12-08 18:17 (UTC+8) · 实测纠偏：</strong>移除 50X AI“新注册自动送 $100 欢迎额度”不实传闻（50x.energy 官网未承诺，实测新注册无自动到账），保留其 $0.030/$0.200 定价与 ZDR 信息。</li>
           <li><strong>2026-12-07 17:52 (UTC+8) · 新增 4 家平台：</strong>补充 Entrim（欧盟斯洛文尼亚自建 1017，$0.20/$0.005/$0.80，1B=$63.28，✅ 默认内存 ZDR + GDPR/DPA）、OfoxAI（0% 平台费，$0.30/$0.006/$1.20，1B=$93.63，✅ 零正文留存）、Experiential Labs（Free $0 / Pro $20 打包 DS V4.1 Flash + 0% 加价，✅ ZDR-only 路由 + 去审查变体）及 Runcrate（API + 按秒 GPU 统一余额，公开列 V3.2 $0.273/$0.399）。</li>
           <li><strong>2026-12-07 12:08 (UTC+8) · 新增 9 家网关：</strong>补充 50X AI（$0.030/$0.003*/$0.200，1B=$15.42*，送 $100，✅ ZDR）、packet.ai（12-16 前 $0 免费，后 $0.23/$0.85）、Kado（品牌赞助免费层，❌ 非 ZDR）、TokenRouter（固定订阅 + 0% 加价）、Requesty（上游 +5%，企业 ZDR）、LLM Gateway（0% 加价，SOC 2）、RelayRouter（0% 费、大陆直连、零训练）及 HiAPI / TokenMoo（预付聚合，ZDR 待核实）。</li>
@@ -796,7 +798,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 端到端 ZDR 未核实",
         url: "https://deeprelay.ai/",
-        notes: "优势：$0.99(500M入)/$4.99(2.5B入)极低门槛多模型聚合；缺点：缓存全额扣额度、GLM/Kimi按12×–24×、周日重置"
+        notes: "优势：$0.99(500M入)/$4.99(2.5B入)极低门槛多模型聚合；缺点：包月额度内缓存全额扣额度、Kimi×30/GLM×12、每周固定时点重置"
       },
       {
         id: "or-deepinfra-flex",
@@ -1108,20 +1110,20 @@
         id: "deeprelay-payg",
         faction: "空壳主体（偏中文圈推广）",
         entity: "Deeprelay, Inc. (特拉华州, 无自然人披露)",
-        supply: "多生态算力聚合按量，缓存按全额计费",
-        name: "DeepRelay.ai (错峰按量 · 缓存全额)",
-        category: "tier2",
+        supply: "多生态算力聚合按量，缓存按缓存价计费",
+        name: "DeepRelay.ai (错峰按量)",
+        category: "tier1",
         currency: "USD",
-        input: 0.045,
-        cache: 0.045,
-        output: 0.180,
+        input: 0.06,
+        cache: 0.0012,
+        output: 0.24,
         monthlyFee: 0,
         isOpenRouter: false,
         unverified: false,
         zdr: "caution",
         zdrLabel: "⚠️ 端到端 ZDR 未核实",
         url: "https://deeprelay.ai/",
-        notes: "优势：错峰$0.045/$0.18零缓存极省(高峰翻倍)；缺点：缓存命中按全额输入计费，90%缓存Agent达$51.75/1B"
+        notes: "2026-12-08官网实查：错峰$0.06/$0.0012/$0.24，高峰$0.12/$0.0024/$0.48（UTC 01–04、06–10点周一至周五）；按量缓存按缓存价计费；端到端ZDR未核实"
       },
       {
         id: "morph",
