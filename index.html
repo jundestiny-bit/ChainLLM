@@ -505,6 +505,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-09 18:29 (UTC+8) · 补充与更新：</strong>Straitly 核实默认开启 ZDR（$5 起充零月费）；新增 OrcaRouter（0% 加价聚合 200+ 模型，Hacker $0/月，✅ 支持 ZDR 强制路由）；Morph API 补齐 Ultra $200/月、Fast Apply 与 SOC 2/ISO/GDPR（默认 30 天留存）。</li>
           <li><strong>2026-12-09 10:30 (UTC+8) · 拆出 Fireworks + 刷新：</strong>Fireworks AI 独立拆出（Flex $46.82 / Standard $93.63 / Priority $117.04，✅ 开源默认 ZDR）；补充 modelsell.com（非直接 API 网关，仅目录比价）；MartLLM 地板刷新为 $0.00785 / $0.0354（1B=$2.95）。</li>
           <li><strong>2026-12-08 23:49 (UTC+8) · 分档调整：</strong>DeepRelay 按量 1B $18.73 低于 Tier 2 下限，已移入 Tier 1。</li>
           <li><strong>2026-12-08 23:45 (UTC+8) · DeepRelay 计费纠偏：</strong>按官网 pricing 页更正按量价（错峰 $0.06/$0.0012/$0.24，1B=$18.73）与订阅包倍率、重置描述，并将「缓存全额计费」限定为包月额度内。</li>
@@ -929,10 +930,10 @@
         monthlyFee: 0,
         isOpenRouter: false,
         unverified: false,
-        zdr: "caution",
-        zdrLabel: "⚠️ 待确认",
+        zdr: "yes",
+        zdrLabel: "✅ 默认开启 ZDR",
         url: "https://straitly.ai/use-cases",
-        notes: "官网列 1017，24h 恒定低价，活动期未说明"
+        notes: "12-09核实默认ZDR；24h恒定低价，$5起充零月费，兼容OpenAI/Anthropic"
       },
       {
         id: "or-streamlake",
@@ -1141,9 +1142,9 @@
         isOpenRouter: false,
         unverified: false,
         zdr: "caution",
-        zdrLabel: "⚠️ 需查阅隐私条款",
+        zdrLabel: "⚠️ 默认30天留存 (SOC 2)",
         url: "https://morphllm.com/",
-        notes: "固定 1017 变体端点，主打快速代码编辑"
+        notes: "固定1017端点；另有Ultra $200/月及Fast Apply(10.5K tok/s)；SOC 2/ISO 27001/GDPR"
       },
       {
         id: "entrim",
@@ -1410,6 +1411,25 @@
         zdrLabel: "⚠️ 承诺零训练，ZDR待核",
         url: "https://relayrouter.io/",
         notes: "12-07新增：0%平台费、失败不计费、部分组最高7折；明确承诺不训练，端到端ZDR待核实"
+      },
+      {
+        id: "orcarouter",
+        faction: "海外多模型统一路由",
+        entity: "OrcaRouter (orcarouter.ai)",
+        supply: "0% Token 加价聚合 200+ 模型，Hacker 永久免费 + 区域驻留",
+        name: "OrcaRouter (0% 加价 · ZDR)",
+        category: "tier3",
+        currency: "USD",
+        input: 0.150,
+        cache: 0.003,
+        output: 0.600,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ 支持 ZDR 强制路由",
+        url: "https://orcarouter.ai/",
+        notes: "12-09新增：Hacker $0/月(0%加价+故障切换)、Team $499/月；日志与载荷分离"
       },
       {
         id: "tokenmoo",
