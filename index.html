@@ -333,7 +333,7 @@
         <h1 class="brand-title">
           ⚡ ChainLLM · DeepSeek V4.1 Flash 1017 性价比雷达
           <span class="badge badge-blue">1M Context</span>
-          <span class="badge badge-green">核查更新 2026-12-07</span>
+          <span class="badge badge-green">核查更新 2026-12-09</span>
         </h1>
         <p class="brand-sub">
           基于固定快照 <code>DeepSeek V4.1 Flash 1017</code>（官方别名 <code>deepseek-flash</code>），合并核验全网超低价节点、国内云渠道与官方标准对照组。
@@ -505,6 +505,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-09 10:30 (UTC+8) · 拆出 Fireworks + 刷新：</strong>Fireworks AI 独立拆出（Flex $46.82 / Standard $93.63 / Priority $117.04，✅ 开源默认 ZDR）；补充 modelsell.com（非直接 API 网关，仅目录比价）；MartLLM 地板刷新为 $0.00785 / $0.0354（1B=$2.95）。</li>
           <li><strong>2026-12-08 23:49 (UTC+8) · 分档调整：</strong>DeepRelay 按量 1B $18.73 低于 Tier 2 下限，已移入 Tier 1。</li>
           <li><strong>2026-12-08 23:45 (UTC+8) · DeepRelay 计费纠偏：</strong>按官网 pricing 页更正按量价（错峰 $0.06/$0.0012/$0.24，1B=$18.73）与订阅包倍率、重置描述，并将「缓存全额计费」限定为包月额度内。</li>
           <li><strong>2026-12-08 18:17 (UTC+8) · 实测纠偏：</strong>移除 50X AI“新注册自动送 $100 欢迎额度”不实传闻（50x.energy 官网未承诺，实测新注册无自动到账），保留其 $0.030/$0.200 定价与 ZDR 信息。</li>
@@ -540,16 +541,16 @@
         name: "MartLLM (多卖家实时竞价)",
         category: "tier1",
         currency: "USD",
-        input: 0.00745,
+        input: 0.00785,
         cache: 0.000511,
-        output: 0.0348,
+        output: 0.0354,
         monthlyFee: 0,
         isOpenRouter: false,
         unverified: false,
         zdr: "caution",
         zdrLabel: "⚠️ 端到端 ZDR 未保证",
         url: "https://martllm.com/",
-        notes: "12-07实时地板$0.00745/$0.0348（波动区间至$0.0128/$0.0568）；坑：充值5.5%+$0.50、非ZDR"
+        notes: "12-09实时地板$0.00785/$0.0354（波动区间至$0.0225/$0.1065）；坑：充值5.5%+$0.50、非ZDR"
       },
       {
         id: "og-eco-le256",
@@ -1242,9 +1243,9 @@
       {
         id: "overseas-std",
         faction: "海外一线推理云",
-        entity: "Together / Fireworks / Nebius / Novita",
+        entity: "Together / Nebius / Novita",
         supply: "欧美合规 GPU 云集群，统一标准牌价与企业 SLA",
-        name: "Together / Fireworks / Nebius / Novita",
+        name: "Together / Nebius / Novita",
         category: "tier3",
         currency: "USD",
         input: 0.300,
@@ -1257,6 +1258,25 @@
         zdrLabel: "⚠️ 按各平台条款",
         url: "https://www.together.ai/",
         notes: "统一对齐 $0.30/$1.20；Together/Baseten 另有 $0.60/$2.40 Fast 档"
+      },
+      {
+        id: "fireworks-flex",
+        faction: "海外一线推理云",
+        entity: "Fireworks AI, Inc. (美国)",
+        supply: "欧美合规 Serverless 集群（SOC 2 Type 2 / ISO），开源模型默认 ZDR",
+        name: "Fireworks AI (Flex/Spot 半价 · ZDR)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.150,
+        cache: 0.003,
+        output: 0.600,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ 开源默认 ZDR (SOC 2)",
+        url: "https://fireworks.ai/",
+        notes: "12-09拆出：Flex/Spot $0.15/$0.60；Standard $0.30/$1.20；Priority $0.375/$1.50"
       },
       {
         id: "ofoxai",
@@ -1644,6 +1664,26 @@
         zdrLabel: "✅ 自建网关可控",
         url: "https://railway.com/",
         notes: "Free/Hobby $5/Pro $20 + 按秒算力；非直接卖 Token，用于自建 LiteLLM 等代理"
+      },
+      {
+        id: "modelsell-dir",
+        faction: "模型目录工具",
+        entity: "Modelsell (modelsell.com)",
+        supply: "AI 模型参数与官方基准比价目录（非直接 API 网关）",
+        name: "modelsell.com (比价目录 · 非网关)",
+        category: "tier3",
+        currency: "USD",
+        input: 0,
+        cache: 0,
+        output: 0,
+        monthlyFee: 0,
+        isFlatMonthly: true,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 依实际调用厂商",
+        url: "https://modelsell.com/",
+        notes: "12-09新增：展示官方基准价($0.15/$0.60错峰·$0.30/$1.20高峰)，非直接Token供应商"
       },
       {
         id: "crowllm-free",
