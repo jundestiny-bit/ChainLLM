@@ -295,7 +295,7 @@
    * `OpenScale`：[官方 Data Policy](https://openscale.so/docs/data-retention)：`12-07` 起新建账户或此后选择默认 `Private` 的账户，调用正文加密留存 30 天；**管理员主动开启 `Private + ZDR`**后才不保存正文并清除既有存储，状态型 Responses / Conversations / Batch 不可用。
    * `Command MOAT`：请求头传入 `x-cmd-zdr: 1` 或环境变量 `CMD_ZDR=1` 强制开启；无 ZDR 上游直接报错，绝不静默降级。
    * `Chutes` 明确标注其 `1017` 节点**非 TEE**；`百度千帆` 节点属于**非 ZDR**。
-5. **用 OpenRouter 薅低价节点必须锁死路由，防止静默回退到 `$0.30/$1.20`**：
+5. **OpenRouter 白名单限制路由，不锁定价格**：
 
 ```json
 {
@@ -307,7 +307,7 @@
   }
 }
 ```
-> *提示：若同时启用 `"zdr": true` 且候选节点未通过 OpenRouter ZDR 认证，请求会直接失败或返回无可用路由——生产上线前请先单发一条小额测试确认实账单价与返回头。*
+> *提示：此模板只允许名单内符合 `zdr: true` 的节点，并关闭供应商回退；没有合格路由时请求会失败。名单内的节点仍可涨价。如需限制单价，另设 [`provider.max_price`](https://openrouter.ai/docs/guides/routing/provider-selection#max-price) 的 `prompt` 和 `completion` 上限（美元 / 百万 token），不是总账单上限。*
 
 6. **竞价撮合市场与社区型中转避坑（MartLLM / CrowLLM）**：
    * **MartLLM**：无固定活动截止期，依靠多卖家实时竞价做到最低 **`$2.18/1B`**（仓库 `12-10` 快照，并非保证下单价；[固定 1017 型号页](https://martllm.com/models/deepseek/deepseek-v4.1-flash-1017)另显示日期为 `12-09` 的挂报价 `$0.00425/$0.000085/$0.018`，折合 `$1.38/1B`，非实际扣费；与目录或当时可成交报价不混用），刷卡充值有 **`5.5% + $0.50`** 手续费，动态切换卖家可能导致缓存命中率波动或偶发 `503`，且**下游卖家不保证端到端 ZDR**；只适合小额按需充值、非涉密批处理或测试。
