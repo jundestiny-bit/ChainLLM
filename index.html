@@ -425,6 +425,7 @@
           <button class="btn tab-btn" data-cat="tier3" type="button">🏛️ 官方与一线基准</button>
           <button class="btn tab-btn" data-cat="domestic" type="button">🇨🇳 国内 CNY &amp; 套餐</button>
           <button class="btn tab-btn" data-cat="free" type="button">🎁 免费额度</button>
+          <button class="btn tab-btn" data-cat="uncensored" type="button">🔓 去审查专版</button>
         </div>
         <div class="filters-right">
           <select id="zdrFilter" aria-label="ZDR 隐私筛选">
@@ -505,6 +506,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-10 12:22 (UTC+8) · 去审查专版 + TryMorse：</strong>新增 TryMorse（$0.30/$1.20 及 Ultra $499/月，✅ Private ZDR / AWS Nitro TEE 硬底线），并在筛选栏新增「🔓 去审查专版」入口（收录 Refuseless / Experiential / OpenUncensored / NEAR AI / TryMorse / Venice AI）。</li>
           <li><strong>2026-12-10 (UTC+8) · 官网复核：</strong>刷新 OpenRouter 路由价；补 Cohere/Cloudflare/Fireworks Spot Flex、OpenCode 免费及按量、Fireworks 直连高速；核对 OpenScale / Experiential Labs 留存、腾讯云别名迁移、百炼首购及 Perplexity / packet.ai 免费条件；另补 UnoRouter 固定版动态按量/免费版许可及 NanoGPT Auto (ZDR) 固定型号价。挂报价并非账户扣费。</li>
           <li><strong>2026-12-10 09:57 (UTC+8) · 价格刷新：</strong>MartLLM 地板价下探至 $0.006 / $0.0234（1B=$2.18，-97.7%）；OpenGateway Eco / UltraFast 与 Nous Portal 维持稳定。</li>
           <li><strong>2026-12-09 18:29 (UTC+8) · 补充与更新：</strong>Straitly 核实默认开启 ZDR（$5 起充零月费）；新增 OrcaRouter（0% 加价聚合 200+ 模型，Hacker $0/月，✅ 支持 ZDR 强制路由）；Morph API 补齐 Ultra $200/月、Fast Apply 与 SOC 2/ISO/GDPR（默认 30 天留存）。</li>
@@ -1998,6 +2000,120 @@
         zdrLabel: "⚠️ 供应商声明型 ZDR",
         url: "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017",
         notes: "指定 Auto (ZDR)，无合规路由拒绝；不外推媒体、状态功能或独立审计，与 Pro 分开"
+      },
+      {
+        id: "trymorse-uncensored",
+        faction: "海外隐私优先 / 去审查",
+        entity: "Watermark Labs, Inc. (TryMorse)",
+        supply: "Private ZDR 与 AWS Nitro 开源 TEE 硬底线，提供 1017-abliterated",
+        name: "TryMorse (1017-abliterated · TEE/ZDR)",
+        category: "uncensored",
+        currency: "USD",
+        input: 0.300,
+        cache: 0.006,
+        output: 1.200,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: true,
+        zdr: "yes",
+        zdrLabel: "✅ ZDR + TEE 硬底线",
+        url: "https://trymorse.ai/",
+        notes: "12-10新增：1 Credit=$0.01无月费；另有Ultra $499/月不限量；Privacy Floor不达标直返400"
+      },
+      {
+        id: "refuseless-uncensored",
+        faction: "去审查推理节点",
+        entity: "Refuseless",
+        supply: "高吞吐去审查路由，1M+ 上下文",
+        name: "Refuseless (abliterated)",
+        category: "uncensored",
+        currency: "USD",
+        input: 0.140,
+        cache: 0.035,
+        output: 0.500,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ ZDR 待核实",
+        url: "https://litellm.ai/",
+        notes: "12-10新增：去审查版单价低但缓存读$0.035偏高，1B约$68.23"
+      },
+      {
+        id: "experiential-uncensored",
+        faction: "海外开源多协议路由",
+        entity: "Experiential Labs (开源网关)",
+        supply: "abliterated / uncensored 变体直连，支持 ZDR-only",
+        name: "Experiential Labs (uncensored)",
+        category: "uncensored",
+        currency: "USD",
+        input: 0.230,
+        cache: 0.006,
+        output: 0.900,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: true,
+        zdr: "yes",
+        zdrLabel: "✅ 支持 ZDR-only 路由",
+        url: "https://experientiallabs.ai/",
+        notes: "12-10新增：deepseek-v4.1-flash-uncensored 按量计费"
+      },
+      {
+        id: "openuncensored",
+        faction: "去审查推理节点",
+        entity: "OpenUncensored",
+        supply: "独立 GPU 托管 1017-uncensored",
+        name: "OpenUncensored (1017-uncensored)",
+        category: "uncensored",
+        currency: "USD",
+        input: 0.280,
+        cache: 0.007,
+        output: 1.120,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ ZDR 待核实",
+        url: "https://huggingface.co/",
+        notes: "12-10新增：独立GPU托管1017去审查版，$0.28/$1.12"
+      },
+      {
+        id: "nearai-uncensored",
+        faction: "去审查 / TEE 推理节点",
+        entity: "NEAR AI",
+        supply: "硬件隔离 TEE + 密码学可验证证明 (Attestation)",
+        name: "NEAR AI (1017-abliterated · TEE)",
+        category: "uncensored",
+        currency: "USD",
+        input: 0.300,
+        cache: 0.006,
+        output: 1.200,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ 硬件 TEE 可验证",
+        url: "https://near.ai/",
+        notes: "12-10新增：deepseek-ai/DeepSeek-V4.1-Flash-1017-abliterated，带密码学TEE证明"
+      },
+      {
+        id: "venice-uncensored",
+        faction: "海外隐私优先 / 去审查",
+        entity: "Venice AI",
+        supply: "隐私优先无日志去审查 API",
+        name: "Venice AI (uncensored · ZDR)",
+        category: "uncensored",
+        currency: "USD",
+        input: 0.330,
+        cache: 0.010,
+        output: 1.200,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: true,
+        zdr: "yes",
+        zdrLabel: "✅ 默认 ZDR 零留存",
+        url: "https://venice.ai/",
+        notes: "12-10新增：deepseek-v4.1-flash-uncensored，输出依档位浮动"
       }
     ];
 
