@@ -346,7 +346,7 @@
     </header>
 
     <div class="notice">
-      <strong>⚠️ 口径提示：</strong>核心报价已覆盖 <code>2026-11-30 ~ 2026-12-07</code> 连续核查；标 <code>*</code> 表示源自历史附件或第三方目录、需小额实账复核。缓存命中是输入的一部分，按 <code>未命中输入 + 缓存读取 + 输出</code> 计费，不重复计入未命中输入。
+      <strong>⚠️ 口径提示：</strong>核心报价已覆盖 <code>2026-11-30 ~ 2026-12-07</code> 连续核查；部分路由于 <code>2026-12-10</code> 按来源补核。标 <code>*</code> 表示源自历史附件或第三方目录、需小额实账复核。缓存命中是输入的一部分，按 <code>未命中输入 + 缓存读取 + 输出</code> 计费，不重复计入未命中输入。
     </div>
 
     <section id="summaryCards" class="kpi-grid"></section>
@@ -356,7 +356,7 @@
         <h2 class="panel-title">🧮 交互式月度成本计算器</h2>
         <div class="filters-right">
           <label class="badge badge-muted" style="cursor:pointer;">
-            <input id="includeOrFee" type="checkbox" style="margin-right:4px;" /> 计入 OpenRouter 5.5% 充值费
+            <input id="includeOrFee" type="checkbox" style="margin-right:4px;" /> 按比例模拟 OpenRouter 5.5% 充值费（未计最低 $0.80）
           </label>
           <select id="currencySelect" aria-label="显示币种">
             <option value="USD">显示 USD ($)</option>
@@ -461,11 +461,11 @@
         </div>
         <ul style="margin:0;padding-left:18px;font-size:0.88rem;display:flex;flex-direction:column;gap:8px;">
           <li><strong>亚太白天峰谷陷阱：</strong>DeepSeek 官方与 Command MOAT 在工作日北京时间 <code>09:00–12:00</code>、<code>14:00–18:00</code> 翻倍；白天主力Coding建议选 <strong>OpenScale（24h 恒定 $0.06/$0.24）</strong>。</li>
-          <li><strong>&gt;256K 长上下文翻倍：</strong>OpenGateway Eco 与 UltraFast 总输入超 256K 时均按 2× 计费（UltraFast 跳过思考 ~848 tok/s，KST 00:00–10:00 及周末 -70% off）；超长仓库连续重构优先 OpenScale。</li>
+          <li><strong>&gt;256K 长上下文翻倍：</strong>OpenGateway UltraFast 单次总输入超 256K 时仅未命中输入价 2×，缓存及输出不变；Eco 是否适用尚待核；超长仓库连续重构优先 OpenScale。</li>
           <li><strong>低输入+高缓存/输出陷阱：</strong>如 Wafer（输入 $0.036 但缓存 $0.010、输出 $0.500），多轮 Agent 下成本反超 OpenScale。</li>
           <li><strong>$39 包月盈亏线：</strong>OpenScale Unlimited Lite 对比自家按量约 <strong>1.92B/月</strong>，对比 Eco ≤256K 约 <strong>4.17B/月</strong>（限单人单 Agent，不含 Batch）。</li>
           <li><strong>ZDR 必核项：</strong>OpenScale 需在账户设置主动启用 ZDR（Responses API 默认可保留 30 天）；Chutes 1017 明确<strong>非 TEE</strong>；百度千帆非 ZDR。</li>
-          <li><strong>竞价撮合与社区中转避坑（MartLLM / CrowLLM）：</strong>MartLLM 1017 地板 <strong>$2.88/1B</strong>（波动区间 <strong>$2.88–$4.49/1B</strong>），刷卡收 <code>5.5% + $0.50</code>，不保证 ZDR；CrowLLM 付费 1017 无折扣（$0.30/$1.20），<code>:free</code> 不含 1017。</li>
+          <li><strong>竞价撮合与社区中转避坑（MartLLM / CrowLLM）：</strong>MartLLM 1017 <strong>$2.18/1B</strong> 为 12-10 快照；不同页面及卖家报价会变，非实际扣费，刷卡收 <code>5.5% + $0.50</code>，不保证 ZDR；CrowLLM 付费 1017 无折扣（$0.30/$1.20），<code>:free</code> 不含 1017。</li>
           <li><strong>DeepRelay.ai 优缺点：</strong>优势是 <code>$0.99–$4.99/月</code> 极低包月门槛且聚合多模态模型；<strong>核心缺点是包月额度内缓存全额扣额度</strong>；按量付费缓存按缓存价计费（90% 缓存 Agent 按量约 <strong>$18.73/1B</strong>，错峰）、Kimi ×30 / GLM ×12 扣减、ZDR 未核实。</li>
           <li><strong>Infron.ai（原 OneRouter）优缺点：</strong>优势是原生支持 <code>provider.zdr: true</code>、TEE 机密计算与欧美节点锁定及免费 BYOK；缺点是 1017 折扣下限仅 <strong>$28.45/1B</strong>、充值收 <code>5% + $0.35</code>、<code>:free</code> 需保留 $5 最低余额、SOC 2 尚在推进中。</li>
           <li><strong>Fortytwo Network 优缺点：</strong>优势是去中心化 Swarm 共识推理不额外计费、默认 ZDR、零月费；缺点是 1017 成本达 <strong>$100.47/1B</strong>（缓存读 $0.014 偏贵）、P2P 首字延迟偏高、模型生态较少。</li>
@@ -505,6 +505,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-10 (UTC+8) · 官网复核：</strong>刷新 OpenRouter 路由价；补 Cohere/Cloudflare/Fireworks Spot Flex、OpenCode 免费及按量、Fireworks 直连高速；核对 OpenScale / Experiential Labs 留存、腾讯云别名迁移、百炼首购及 Perplexity / packet.ai 免费条件。挂报价并非账户扣费。</li>
           <li><strong>2026-12-10 09:57 (UTC+8) · 价格刷新：</strong>MartLLM 地板价下探至 $0.006 / $0.0234（1B=$2.18，-97.7%）；OpenGateway Eco / UltraFast 与 Nous Portal 维持稳定。</li>
           <li><strong>2026-12-09 18:29 (UTC+8) · 补充与更新：</strong>Straitly 核实默认开启 ZDR（$5 起充零月费）；新增 OrcaRouter（0% 加价聚合 200+ 模型，Hacker $0/月，✅ 支持 ZDR 强制路由）；Morph API 补齐 Ultra $200/月、Fast Apply 与 SOC 2/ISO/GDPR（默认 30 天留存）。</li>
           <li><strong>2026-12-09 10:30 (UTC+8) · 拆出 Fireworks + 刷新：</strong>Fireworks AI 独立拆出（Flex $46.82 / Standard $93.63 / Priority $117.04，✅ 开源默认 ZDR）；补充 modelsell.com（非直接 API 网关，仅目录比价）；MartLLM 地板刷新为 $0.00785 / $0.0354（1B=$2.95）。</li>
@@ -552,7 +553,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 端到端 ZDR 未保证",
         url: "https://martllm.com/",
-        notes: "12-10实时地板$0.006/$0.0234（波动区间至$0.00785/$0.0354）；坑：充值5.5%+$0.50、非ZDR"
+        notes: "保留 12-10 $2.18/B 快照；型号详情另列 12-09 更低挂报价，非实扣、报价持续波动；充值 5.5%+$0.50，端到端 ZDR 未保证"
       },
       {
         id: "og-eco-le256",
@@ -571,7 +572,7 @@
         zdr: "yes",
         zdrLabel: "🇰🇷 自托管不存正文(称)",
         url: "https://opengateway.ai/promo",
-        notes: "12-07复核：90% off 常驻折扣，零月费，上限64并发；>256K 确认按 2× 计费"
+        notes: "12-07核查：90% off 常驻，零月费，上限64并发；Eco >256K 是否执行 2× 待核"
       },
       {
         id: "srotgateway",
@@ -653,8 +654,8 @@
         id: "og-eco-gt256",
         faction: "韩国企业自托管",
         entity: "Sionic AI, Inc. (韩国)",
-        supply: "Sionic 自托管韩国节点，>256K 确认 2× 计费",
-        name: "OpenGateway · Flash Eco (>256K 2× 计费)",
+        supply: "模拟仅未命中输入 2×；Eco 适用性未独立核实",
+        name: "OpenGateway · Flash Eco (>256K 假设模拟*)",
         category: "tier1",
         currency: "USD",
         input: 0.060,
@@ -662,11 +663,11 @@
         output: 0.120,
         monthlyFee: 0,
         isOpenRouter: false,
-        unverified: false,
+        unverified: true,
         zdr: "yes",
         zdrLabel: "🇰🇷 自托管不存正文(称)",
         url: "https://opengateway.ai/promo",
-        notes: "12-06复核确认 >256K 上下文按 2× 计费"
+        notes: "仅作 2× 未命中输入敏感性模拟；官方 UltraFast 明示该规则，Eco 独立适用性待核"
       },
       {
         id: "llmtr-engy",
@@ -695,16 +696,16 @@
         name: "OpenRouter · Sail Research",
         category: "tier1",
         currency: "USD",
-        input: 0.040,
-        cache: 0.007,
-        output: 0.100,
+        input: 0.02,
+        cache: 0.001,
+        output: 0.2,
         monthlyFee: 0,
         isOpenRouter: true,
         unverified: false,
         zdr: "caution",
         zdrLabel: "⚠️ 节点 ZDR 待确认",
         url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        notes: "11-30低价快照；⚠️12-01监测存在上浮波动（$0.05–$0.101/$0.15–$0.30），以实时页为准"
+        notes: "12-10 OpenRouter 快照；两条同名端点同价，历史有波动，调用前复核并关闭回退"
       },
       {
         id: "50x-ai",
@@ -759,9 +760,9 @@
         isOpenRouter: false,
         unverified: false,
         zdr: "yes",
-        zdrLabel: "✅ 账户可启用 ZDR",
+        zdrLabel: "✅ 可启用 Private + ZDR",
         url: "https://openscale.so/pricing",
-        notes: "24h恒定低价；开启ZDR后Chat不落盘，Batch不可用；坑：勿误选Fast档($0.28/$1.10)"
+        notes: "固定 1017：24h 同价；Fast 独立定价；12-07 起新账户默认 Private 正文加密留存 30 天，需开启 Private + ZDR"
       },
       {
         id: "openscale-unlimited",
@@ -779,9 +780,9 @@
         isOpenRouter: false,
         unverified: false,
         zdr: "yes",
-        zdrLabel: "✅ 账户可启用 ZDR",
+        zdrLabel: "✅ 可启用 Private + ZDR",
         url: "https://openscale.so/unlimited",
-        notes: "首周$8后$39/月；限个人1个并发Agent、不可用于应用/共享Key/Batch"
+        notes: "仅限个人单 Agent；账户隐私见 Private + ZDR，开启后 Batch 不可用"
       },
       {
         id: "deeprelay-sub",
@@ -801,7 +802,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 端到端 ZDR 未核实",
         url: "https://deeprelay.ai/",
-        notes: "优势：$0.99(500M入)/$4.99(2.5B入)极低门槛多模型聚合；缺点：包月额度内缓存全额扣额度、Kimi×30/GLM×12、每周固定时点重置"
+        notes: "仅月费，不是当前用量总成本。Base 500M 入/50M 出，Plus 2.5B 入/250M 出；每周另限，缓存全额扣；超出后按量"
       },
       {
         id: "or-deepinfra-flex",
@@ -820,7 +821,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 节点 ZDR 待确认",
         url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        notes: "页面显示 51% off Flex 弹性档；标准参考约 $0.098/$0.294"
+        notes: "51% off；需 service_tier=flex；标准价/百万为 $0.098/$0.00294/$0.294"
       },
       {
         id: "or-tenstorrent",
@@ -828,18 +829,18 @@
         entity: "OpenRouter, Inc. (底: Tenstorrent)",
         supply: "OR 聚合 Tenstorrent 专精硬件加速节点",
         name: "OpenRouter · Tenstorrent",
-        category: "tier2",
+        category: "tier1",
         currency: "USD",
-        input: 0.054,
-        cache: 0.0024,
-        output: 0.300,
+        input: 0.051,
+        cache: 0.0021,
+        output: 0.25,
         monthlyFee: 0,
         isOpenRouter: true,
         unverified: false,
         zdr: "caution",
         zdrLabel: "⚠️ 节点 ZDR 待确认",
         url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        notes: "1017 专精硬件加速节点"
+        notes: "12-10 OpenRouter 1017 专精硬件节点报价快照"
       },
       {
         id: "or-pearl",
@@ -887,16 +888,16 @@
         name: "OpenRouter · Pareto Inference (1017)",
         category: "tier2",
         currency: "USD",
-        input: 0.075,
-        cache: 0.0015,
-        output: 0.300,
+        input: 0.15,
+        cache: 0.003,
+        output: 0.6,
         monthlyFee: 0,
         isOpenRouter: true,
         unverified: false,
         zdr: "caution",
         zdrLabel: "⚠️ 节点 ZDR 待确认",
         url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        notes: "1017 低缓存价节点（$0.0015/M）"
+        notes: "12-10 标准路由价；有效成本统计不等于当前标价"
       },
       {
         id: "tokenharbor-offpeak",
@@ -941,19 +942,19 @@
         faction: "海外主流聚合",
         entity: "OpenRouter, Inc. (底: StreamLake)",
         supply: "OR 聚合限时折扣节点",
-        name: "OpenRouter · StreamLake (70% off)",
+        name: "OpenRouter · StreamLake (65% off)",
         category: "tier2",
         currency: "USD",
-        input: 0.090,
-        cache: 0.0018,
-        output: 0.360,
+        input: 0.105,
+        cache: 0.0021,
+        output: 0.42,
         monthlyFee: 0,
         isOpenRouter: true,
         unverified: false,
         zdr: "caution",
         zdrLabel: "⚠️ 待确认",
         url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        notes: "页面显示 70% off，结束时间未公布"
+        notes: "12-10 显示 65% off；结束时间未公布"
       },
       {
         id: "og-ultrafast-promo",
@@ -972,7 +973,7 @@
         zdr: "yes",
         zdrLabel: "🇰🇷 自托管不存正文(称)",
         url: "https://opengateway.ai/promo",
-        notes: "12-07复核：KST 00:00–10:00（BJT 23:00–09:00）及周末 -70% off，17:00起高峰-30%；>256K按2×"
+        notes: "12-07 价格快照；>256K 仅未命中输入 2×，缓存与输出不变（错峰同口径 $36.64/1B）"
       },
       {
         id: "moat-offpeak",
@@ -1098,16 +1099,16 @@
         name: "OpenRouter · 百度千帆 (47% off)",
         category: "tier2",
         currency: "USD",
-        input: 0.1498,
-        cache: 0.00321,
-        output: 0.6046,
+        input: 0.09772,
+        cache: 0.002094,
+        output: 0.3944,
         monthlyFee: 0,
         isOpenRouter: true,
         unverified: false,
         zdr: "caution",
         zdrLabel: "❌ 非 ZDR（留存日志）",
         url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        notes: "核查价为47% off（原83% off已过时）；涉密源码慎用"
+        notes: "12-10 显示 65% off，非 ZDR；结束时间未公布"
       },
       {
         id: "deeprelay-payg",
@@ -1275,10 +1276,10 @@
         monthlyFee: 0,
         isOpenRouter: false,
         unverified: false,
-        zdr: "yes",
-        zdrLabel: "✅ 开源默认 ZDR (SOC 2)",
+        zdr: "caution",
+        zdrLabel: "⚠️ 企业可强制 ZDR",
         url: "https://fireworks.ai/",
-        notes: "12-09拆出：Flex/Spot $0.15/$0.60；Standard $0.30/$1.20；Priority $0.375/$1.50"
+        notes: "Flex 公开价；账户级 ZDR 开关须 Enterprise，留存例外与 Batch 另核"
       },
       {
         id: "ofoxai",
@@ -1543,8 +1544,8 @@
         unverified: false,
         zdr: "caution",
         zdrLabel: "🏢 腾讯云规则",
-        url: "https://cloud.tencent.com/product/tokenhub",
-        notes: "新用户 100 万 tokens 体验额度；国内直连稳定"
+        url: "https://cloud.tencent.com/announce/detail/2568",
+        notes: "旧四 ID 12/10 00:00 北京下线；迁移 deepseek/deepseek-flash (1017)，自动切换仅符合计费或 Token Plan Key 条件"
       },
       {
         id: "bailian-tokenplan",
@@ -1563,8 +1564,8 @@
         unverified: false,
         zdr: "caution",
         zdrLabel: "⚠️ 需核实个人版条款",
-        url: "https://help.aliyun.com/en/model-studio/token-plan-personal-overview",
-        notes: "¥39/月 20,000 Credits（22:00–08:00 1017 5折）；¥19.5新客活动已于11-30过期"
+        url: "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
+        notes: "Lite 标准 ¥39/月；新客首购 Lite ¥19.5 / Essential ¥39.5 至 2027-01-01 00:00 北京（关联账户未购，以结账为准）；1017 22:00–08:00 5 折 Credits"
       },
       {
         id: "unorouter-free",
@@ -1590,8 +1591,8 @@
         id: "perplexity-promo",
         faction: "海外搜索/Agent巨头",
         entity: "Perplexity AI, Inc. (美·DE/SF)",
-        supply: "自建编排与搜索底座，12-15 前限时 $0",
-        name: "Perplexity Orchestrator (12-15前免费)",
+        supply: "Orchestrator 编排 API，官方标免费至 12-15",
+        name: "Perplexity Orchestrator (免费至 12-15)",
         category: "free",
         currency: "USD",
         input: 0,
@@ -1603,8 +1604,8 @@
         unverified: false,
         zdr: "caution",
         zdrLabel: "⚠️ 条款待核实",
-        url: "https://www.perplexity.ai/",
-        notes: "12-15前 $0/M；后付费含 Flex 0.5× / Priority 2×；Search API 另计 $5/1K次"
+        url: "https://docs.perplexity.ai/docs/orchestrator/models",
+        notes: "免费至 12-15，未确认固定 1017；Tier 0 262,144/65,536 上下文/输出；1M TPM、5M TPH/组织，超限 429；不训练不等于默认 ZDR"
       },
       {
         id: "numes-free",
@@ -1770,8 +1771,8 @@
         id: "packet-ai-free",
         faction: "海外 Serverless GPU 云",
         entity: "packet.ai (基于 hosted.ai 架构)",
-        supply: "西方 NVIDIA B200/A100 集群，12-16 前限时全免",
-        name: "packet.ai (12-16前 $0 · 后 $0.23/$0.85)",
+        supply: "Token Factory 公开早期定价；131K",
+        name: "packet.ai (免费至 12-15 · 12-16 起付费)",
         category: "free",
         currency: "USD",
         input: 0,
@@ -1783,8 +1784,8 @@
         unverified: false,
         zdr: "caution",
         zdrLabel: "⚠️ 西方云托管，ZDR待核",
-        url: "https://packet.ai/",
-        notes: "12-07新增：至2026-12-16前$0全免费（手机验证免绑卡）；之后DS-V4.1-Flash(131K)为$0.23/$0.85"
+        url: "https://dash.packet.ai/docs/token-factory-models",
+        notes: "免费至 12-15；12-16 起输入 $0.23/输出 $0.85，日期级无时区；固定 1017/ZDR 未验证"
       },
       {
         id: "kado-free",
@@ -1810,7 +1811,7 @@
         id: "experiential-labs",
         faction: "海外开源多协议路由",
         entity: "Experiential Labs (开源网关)",
-        supply: "三协议统一网关，打包 DS V4.1 Flash + ZDR-only + 去审查变体",
+        supply: "Free 共享额度，按数据许可条款收集内容",
         name: "Experiential Labs (Free $0 / Pro $20)",
         category: "free",
         currency: "USD",
@@ -1821,10 +1822,144 @@
         isFlatMonthly: true,
         isOpenRouter: false,
         unverified: false,
-        zdr: "yes",
-        zdrLabel: "✅ 支持 ZDR-only 路由",
+        zdr: "no",
+        zdrLabel: "❌ Free 非 ZDR",
         url: "https://experientiallabs.ai/",
-        notes: "12-07新增：Free $0(10RPM/1M天)打包DS-V4.1-Flash；Pro $20/Max $200/Ultra $2000；非打包0%加价"
+        notes: "Free：非固定版 Flash 共享 1M/天、10 RPM/250K TPM；Free 保留正文，不是 ZDR；Pro+ 可选 Full 强制，Partial 可回退。固定 1017 单独牌价 $0.38/$0.008/$1.50，不等同免费池"
+      },
+      {
+        id: "or-cohere",
+        faction: "海外主流聚合",
+        entity: "OpenRouter, Inc. (底: Cohere)",
+        supply: "OpenRouter 官方路由报价快照",
+        name: "OpenRouter · Cohere",
+        category: "tier1",
+        currency: "USD",
+        input: 0.045,
+        cache: 0.0025,
+        output: 0.27,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 具体路由 ZDR 待核",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "12-10 官网路由快照；调用前复核分档、价格及回退"
+      },
+      {
+        id: "or-fireworks-spot-flex",
+        faction: "海外主流聚合",
+        entity: "OpenRouter, Inc. (底: Fireworks Spot Flex)",
+        supply: "OpenRouter 官方路由报价快照",
+        name: "OpenRouter · Fireworks Spot Flex",
+        category: "tier2",
+        currency: "USD",
+        input: 0.075,
+        cache: 0.0015,
+        output: 0.3,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 具体路由 ZDR 待核",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "需 service_tier=flex；与 Fireworks 直连独立，未计 OpenRouter 充值费"
+      },
+      {
+        id: "or-cloudflare",
+        faction: "海外主流聚合",
+        entity: "OpenRouter, Inc. (底: Cloudflare)",
+        supply: "OpenRouter 官方路由报价快照",
+        name: "OpenRouter · Cloudflare",
+        category: "tier2",
+        currency: "USD",
+        input: 0.075,
+        cache: 0.003,
+        output: 0.3,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 具体路由 ZDR 待核",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "OpenRouter 路由，不继承 Cloudflare 直连 ZDR"
+      },
+      {
+        id: "opencode-console-standard",
+        faction: "海外开发者工具 / 推理平台",
+        entity: "Anomaly Innovations Inc. (OpenCode)",
+        supply: "1017 路由单独计费",
+        name: "OpenCode Console · Flash 1017 (60% off)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.12,
+        cache: 0.0024,
+        output: 0.48,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 具体路由 ZDR 待核",
+        url: "https://opencode.ai/docs/console/models/#pricing",
+        notes: "Console 限时优惠，常规价 $0.30/$0.006/$1.20；不是 Go 订阅；充值另计 4.6% + $0.31"
+      },
+      {
+        id: "opencode-console-ultrafast",
+        faction: "海外开发者工具 / 推理平台",
+        entity: "Anomaly Innovations Inc. (OpenCode)",
+        supply: "1017 路由单独计费",
+        name: "OpenCode Console · Flash Ultra Fast",
+        category: "tier3",
+        currency: "USD",
+        input: 1.2,
+        cache: 0.024,
+        output: 4.8,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 具体路由 ZDR 待核",
+        url: "https://opencode.ai/docs/console/models/#pricing",
+        notes: "deepseek-v4.1-flash-ultra-fast；元数据指向 1017，官方称限时，截止日未公布；非 Go 福利"
+      },
+      {
+        id: "fireworks-ultrafast",
+        faction: "海外开发者工具 / 推理平台",
+        entity: "Fireworks AI",
+        supply: "1017 路由单独计费",
+        name: "Fireworks AI · 1017 Ultra-fast (直连)",
+        category: "tier3",
+        currency: "USD",
+        input: 1.2,
+        cache: 0.024,
+        output: 4.8,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 具体路由 ZDR 待核",
+        url: "https://fireworks.ai/blog/ultra-fast-now-generally-available",
+        notes: "官方 GA；同 1017 权重，与 OpenCode 路由无归属推断；按账户与功能核实留存"
+      },
+      {
+        id: "opencode-flash-free",
+        faction: "海外开发者工具 / 推理平台",
+        entity: "Anomaly Innovations Inc. (OpenCode)",
+        supply: "1017 路由单独计费",
+        name: "OpenCode · DeepSeek V4.1 Flash Free",
+        category: "free",
+        currency: "USD",
+        input: 0,
+        cache: 0,
+        output: 0,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 该模型上游零留存声明",
+        url: "https://opencode.ai/docs/console/models/#free-models",
+        notes: "限时、截止及固定 1017 版本均未列明；仅 OpenCode 客户端；上游零留存、不训练仅限本模型",
+        isFlatMonthly: true
       }
     ];
 
