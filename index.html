@@ -505,7 +505,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
-          <li><strong>2026-12-10 (UTC+8) · 官网复核：</strong>刷新 OpenRouter 路由价；补 Cohere/Cloudflare/Fireworks Spot Flex、OpenCode 免费及按量、Fireworks 直连高速；核对 OpenScale / Experiential Labs 留存、腾讯云别名迁移、百炼首购及 Perplexity / packet.ai 免费条件。挂报价并非账户扣费。</li>
+          <li><strong>2026-12-10 (UTC+8) · 官网复核：</strong>刷新 OpenRouter 路由价；补 Cohere/Cloudflare/Fireworks Spot Flex、OpenCode 免费及按量、Fireworks 直连高速；核对 OpenScale / Experiential Labs 留存、腾讯云别名迁移、百炼首购及 Perplexity / packet.ai 免费条件；另补 UnoRouter 固定版动态按量/免费版许可及 NanoGPT Auto (ZDR) 固定型号价。挂报价并非账户扣费。</li>
           <li><strong>2026-12-10 09:57 (UTC+8) · 价格刷新：</strong>MartLLM 地板价下探至 $0.006 / $0.0234（1B=$2.18，-97.7%）；OpenGateway Eco / UltraFast 与 Nous Portal 维持稳定。</li>
           <li><strong>2026-12-09 18:29 (UTC+8) · 补充与更新：</strong>Straitly 核实默认开启 ZDR（$5 起充零月费）；新增 OrcaRouter（0% 加价聚合 200+ 模型，Hacker $0/月，✅ 支持 ZDR 强制路由）；Morph API 补齐 Ultra $200/月、Fast Apply 与 SOC 2/ISO/GDPR（默认 30 天留存）。</li>
           <li><strong>2026-12-09 10:30 (UTC+8) · 拆出 Fireworks + 刷新：</strong>Fireworks AI 独立拆出（Flex $46.82 / Standard $93.63 / Priority $117.04，✅ 开源默认 ZDR）；补充 modelsell.com（非直接 API 网关，仅目录比价）；MartLLM 地板刷新为 $0.00785 / $0.0354（1B=$2.95）。</li>
@@ -1582,10 +1582,10 @@
         isFlatMonthly: true,
         isOpenRouter: false,
         unverified: false,
-        zdr: "caution",
-        zdrLabel: "⚠️ ZDR 待核实",
-        url: "https://unorouter.com/en/blog/free-deepseek-api-key",
-        notes: "约 1 请求/分钟/模型；适合低频与备用兜底，不可用于大吞吐"
+        zdr: "no",
+        zdrLabel: "❌ 免费版非 ZDR",
+        url: "https://unorouter.com/en/models/deepseek/deepseek-v4.1-flash-1017:free",
+        notes: "约 1 RPM，非敏感测试；型号页提示上游可自用输入，拒绝同意时不可用"
       },
       {
         id: "perplexity-promo",
@@ -1960,6 +1960,44 @@
         url: "https://opencode.ai/docs/console/models/#free-models",
         notes: "限时、截止及固定 1017 版本均未列明；仅 OpenCode 客户端；上游零留存、不训练仅限本模型",
         isFlatMonthly: true
+      },
+      {
+        id: "unorouter-1017-payg",
+        faction: "海外计算网关",
+        entity: "UnoRouter",
+        supply: "固定 1017 聚合供应组公开报价",
+        name: "UnoRouter · 1017（动态按量）",
+        category: "tier1",
+        currency: "USD",
+        input: 0.01,
+        cache: 0.0003,
+        output: 0.05,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "no",
+        zdrLabel: "❌ 非 ZDR",
+        url: "https://unorouter.com/en/models/deepseek/deepseek-v4.1-flash-1017",
+        notes: "同一供应组 12-10 公开快照，可能波动；上游可留存或自用输入，非账单"
+      },
+      {
+        id: "nanogpt-1017-auto-zdr",
+        faction: "海外主流聚合",
+        entity: "NanoGPT LLC",
+        supply: "开放权重模型，Auto (ZDR) 专用路由",
+        name: "NanoGPT · 1017 Auto (ZDR)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.1,
+        cache: 0.0042,
+        output: 0.6,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 供应商声明型 ZDR",
+        url: "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017",
+        notes: "指定 Auto (ZDR)，无合规路由拒绝；不外推媒体、状态功能或独立审计，与 Pro 分开"
       }
     ];
 
