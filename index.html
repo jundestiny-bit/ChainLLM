@@ -475,10 +475,10 @@
 
       <div class="panel" style="margin-bottom:0;">
         <div class="panel-header">
-          <h2 class="panel-title">🔒 OpenRouter 锁死低价节点模板</h2>
+          <h2 class="panel-title">🔒 OpenRouter 供应商白名单模板</h2>
           <button id="copySnippetBtn" class="btn btn-primary" type="button">📋 复制 JSON</button>
         </div>
-        <p class="provider-meta" style="margin:0 0 10px;">防止限时折扣结束或节点繁忙时静默回退到 <code>$0.30/$1.20</code> 高价上游：</p>
+        <p class="provider-meta" style="margin:0 0 10px;">仅允许名单内符合 ZDR 条件的节点，并关闭供应商回退。名单内节点仍可涨价；如需限制单价，另设 <a href="https://openrouter.ai/docs/guides/routing/provider-selection#max-price"><code>provider.max_price</code></a> 的输入 / 输出单价上限（美元 / 百万 token），这不是总账单上限：</p>
         <pre id="routingSnippet">{
   "model": "deepseek/deepseek-v4.1-flash-1017",
   "provider": {
