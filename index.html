@@ -495,8 +495,8 @@
       <div style="margin-top:12px;font-size:0.88rem;">
         <p>本地多模型路由器（Router）中若同时接入 <strong>OpenScale DeepSeek V4.1 Flash 1017（$0.06 / $0.003 / $0.24）</strong> 与 <strong>Command MOAT 3 折 GLM-5.3 Flash（24h 恒定 $0.045 / $0.009 / $0.15，不含会费）</strong>：</p>
         <ul>
-          <li><strong>94% 缓存盈亏平衡点：</strong>在 95/5 负载下，缓存命中低于 94% 时 GLM-5.3 Flash 更省；高于 94% 时 DS V4.1 Flash 凭 1/3 的缓存价反超。</li>
-          <li><strong>DeepSeek V4.1 Flash 1017 主战场：</strong>200K–1M 跨文件重构（Code Migration 58.9%）、多技能编排（SkillsBench 69.8%）、复杂推理（Vibe Code Bench 67.4%）及 1–100 可控 <code>reasoning_effort</code>。</li>
+          <li><strong>按量与缓存盈亏线：</strong>95% 输入、输入缓存命中 90%、5% 输出时，OpenScale 1017 为 $20.265/1B，MOAT GLM-5.3 Flash 为 $19.470/1B（不含会费）；不计会费时，输入缓存命中约 93.98% 打平。</li>
+          <li><strong>DeepSeek V4.1 Flash 1017 主战场：</strong>200K–1M 跨文件重构（Code Migration 58.9%）、多技能编排（SkillsBench 69.8%）、复杂推理（Vibe Code Bench 67.4%）。<a href="https://openscale.so/docs/models">固定 1017</a> 标称上下文 1,048,568、最大输出 384,000；<a href="https://openscale.so/docs/chat-completions">Chat Completions</a> 的 <code>reasoning_effort</code> 支持 <code>low</code> / <code>high</code>（默认）/ <code>max</code>，<code>none</code> 关思考。标称窗口不等于实测召回。</li>
           <li><strong>GLM-5.3 Flash 主战场：</strong>前端 UI 截图转代码、短链路单轮代码生成、纯终端 Bash 执行（Terminal-Bench 4.0 37.4%）与无缓存并行批处理。</li>
         </ul>
       </div>
@@ -506,6 +506,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-11 (UTC+8) · 官网复核：</strong>OpenRouter Sail Research 刷新至 $16.58/1B（未含充值费）；同步 OpenScale 思考档位、与 MOAT GLM 的纯按量对照与 Morph 直连留存边界。</li>
           <li><strong>2026-12-11 09:26 (UTC+8) · 新增 Inference.net + 刷新：</strong>新增 Inference.net（标准 1017 $0.080/$0.007/$0.635，1B=$45.34；Cyber 去审查变体 $0.30/$1.00，✅ 原生默认 ZDR + 美国本土锁定）；MartLLM 地板刷新为 $0.00637 / $0.027（1B=$2.39）；OpenGateway Eco 维持稳定。</li>
           <li><strong>2026-12-10 12:33 (UTC+8) · 排版精简重构：</strong>README 将 1B/2B/4B 费用与去审查专版上提，Tier 1–3 各保留 Top 10 并折叠其余节点与背景档案；本页同步高亮「🔓 去审查专版 (Uncensored)」筛选按钮。</li>
           <li><strong>2026-12-10 12:22 (UTC+8) · 去审查专版 + TryMorse：</strong>新增 TryMorse（$0.30/$1.20 及 Ultra $499/月，✅ Private ZDR / AWS Nitro TEE 硬底线），并在筛选栏新增「🔓 去审查专版」入口（收录 Refuseless / Experiential / OpenUncensored / NEAR AI / TryMorse / Venice AI）。</li>
@@ -700,16 +701,16 @@
         name: "OpenRouter · Sail Research",
         category: "tier1",
         currency: "USD",
-        input: 0.02,
-        cache: 0.001,
-        output: 0.2,
+        input: 0.026,
+        cache: 0.0013,
+        output: 0.260,
         monthlyFee: 0,
         isOpenRouter: true,
         unverified: false,
         zdr: "caution",
         zdrLabel: "⚠️ 节点 ZDR 待确认",
         url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        notes: "12-10 OpenRouter 快照；两条同名端点同价，历史有波动，调用前复核并关闭回退"
+        notes: "12-11 OpenRouter 公开快照；两条同名端点同价，历史有波动，调用前复核并关闭回退"
       },
       {
         id: "50x-ai",
@@ -1149,8 +1150,8 @@
         unverified: false,
         zdr: "caution",
         zdrLabel: "⚠️ 默认30天留存 (SOC 2)",
-        url: "https://morphllm.com/",
-        notes: "固定1017端点；另有Ultra $200/月及Fast Apply(10.5K tok/s)；SOC 2/ISO 27001/GDPR"
+        url: "https://www.morphllm.com/zdr",
+        notes: "固定1017端点；另有Ultra $200/月及Fast Apply；直连普通档正文最长30天且不训练，签署企业附录方可启用ZDR；元数据和标记内容例外另计"
       },
       {
         id: "entrim",
