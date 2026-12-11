@@ -96,9 +96,9 @@
     <text x="34" y="18" fill="#a7f3d0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="700">MartLLM (实时竞价)</text>
     <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
     <rect x="252" y="5" width="10.2" height="18" rx="9" fill="url(#barEmerald)" />
-    <text x="706" y="18" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$2.18</text>
+    <text x="706" y="18" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$2.39</text>
     <rect x="774" y="4" width="88" height="20" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="0.9" />
-    <text x="818" y="18" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-97.7%</text>
+    <text x="818" y="18" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-97.4%</text>
   </g>
 
   <!-- Row 2: OpenGateway Eco <=256K* ($9.36) -->
@@ -225,6 +225,6 @@
 
   <!-- Footer Note -->
   <text x="28" y="584" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11">
-    注：MartLLM 为实时竞价且端到端 ZDR 未保证；标 * 为待页复核价；OR 未计 5.5% 充值费；MOAT 含 $10/月会费。更新：2026-12-10
+    注：MartLLM 为实时竞价且端到端 ZDR 未保证；标 * 为待页复核价；OR 未计 5.5% 充值费；MOAT 含 $10/月会费。更新：2026-12-11
   </text>
 </svg>
