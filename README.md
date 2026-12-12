@@ -59,7 +59,6 @@
 | 🆕 **SrotGateway** *(Fast · 卢比折算)* | **`$12.47`** | **`$24.94`** | **`$49.88`** | **-86.7%** | `₹50`（`~$0.54`）起充、验证送 `₹10`；端点为 `deepseek-v4.1-flash-fast`（非 `1017` 标识） |
 | 🔴 **LLMTR → Engy** | **`$13.98`** | **`$27.96`** | **`$55.92`** | **-85.1%** | 固定 `engy/deepseek-v4.1-flash-1017-engy` |
 | 🆕 **50X AI** *(`api.ai.50x.energy`)* | **`$15.42*`** | **`$30.83*`** | **`$61.66*`** | **-83.5%** | ✅ ZDR 零留存零训练；实测新注册无自动 `$100` 赠金；缓存价*待实账 |
-| 🔴 **OpenRouter · Sail Research** | `$0.026` | `$0.0013` | `$0.260` | **`$16.58`** *(+5.5% OR费)* | [`12-11` 两条同名路由公开价](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)；历史有波动，调用前以实时页为准并配置 `allow_fallbacks: false` | ⚠️ 节点 ZDR 待确认 |
 | **OpenRouter · Sail Research** | `$16.58` | `$33.16` | `$66.33` | -82.3% | `12-11` 快照；未计 OR 充值费，实际路由会波动 |
 | **OpenRouter · Ambient** | `$18.91` | `$37.83` | `$75.65` | -79.8% | 未计 5.5% OR 充值费 |
 | **OpenScale 按量** | `$20.27` | `$40.53` | `$81.06` | -78.4% | 24h 恒定；不含银行卡充值费 |
@@ -72,6 +71,12 @@
 | **OpenCode Console / Fireworks 直连 · Ultra Fast** | `$374.52` | `$749.04` | `$1,498.08` | +300.0% | 不同服务的 1017 高速路由，仅公开价相同 |
 | **NanoGPT · 1017 Auto (ZDR)** | `$43.09` | `$86.18` | `$172.36` | -54.0% | 供应商声明型 ZDR 路由；非 Pro 会员计费 |
 | **DeepSeek 官方国际站（高峰 USD）** | `$93.63` | `$187.26` | `$374.52` | 基准线 | 官方错峰 USD 为 `$46.82` / `$93.63` / `$187.26` |
+
+> **补充对照：Sail Research 直连，不计入上榜节点。** 同一固定 `deepseek-ai/DeepSeek-V4.1-Flash-1017`，[官方单价](https://docs.sailresearch.com/pricing)如下（未命中输入 / 缓存读取 / 输出，USD/M）：
+>
+> - ASAP `$0.09/$0.006/$0.30` → `$28.68/1B`；Balanced `$0.07/$0.005/$0.22` → `$21.93/1B`；Flex `$0.05/$0.004/$0.15` → `$15.67/1B`，未计可能适用的区域加价。
+> - [档位区别](https://docs.sailresearch.com/service-tiers)：未预留容量时，Balanced 首轮最多排队 5 分钟；Flex 仅后台、非流式，首轮最多 1 小时。Flex 更低的表价不能当作实时交互同档成本。
+> - [数据政策](https://docs.sailresearch.com/security#data-processing)：Sail 声明直连普通推理正文默认 ZDR；不含 Files API、Sailbox 状态和检查点、安全与审计记录。不要外推到 Batch 或 OpenRouter 路由。
 
 ---
 
@@ -91,6 +96,7 @@
 | 🆕 **SrotGateway** *(Fast · 卢比折算)* | `~$0.0183` *(₹1.70)* | `~$0.0022` *(₹0.20)* | `~$0.177` *(₹16.50)* | **`$12.47`** | **`12-07` 新增**：原生 INR 计价（`₹93≈$1`），`₹50`（`~$0.54`）起充、验证送 `₹10`；默认 `60 RPM / 10 并发`；**注：端点为 `deepseek-v4.1-flash-fast`，非固定 `1017` 标识** | ⚠️ 称不保存 Prompt/Response 正文（仅留用量元数据），端到端 ZDR 未独立审计 |
 | 🔴 **LLMTR → Engy** | `$0.030` | `$0.006` | `$0.120` | **`$13.98`** | **必须显式指定 `engy/deepseek-v4.1-flash-1017-engy`**；坑：LLMTR 默认路由 `deepseek/deepseek-v4.1-flash-1017` 为 `$0.20/$0.006/$0.60`（贵近 4 倍） | ⚠️ 不能假定直连 Engy 的 ZDR 会由 LLMTR 透传，需分别确认 |
 | 🆕 **50X AI** *(`api.ai.50x.energy`)* | **`$0.030`** | `$0.003*` | `$0.200` | **`$15.42*`** | 模块化工业电力数据中心，主打后台长时异步 Agent；**实测新注册无自动 `$100` 赠金**（第三方传闻不实，以控制台为准）；缓存价*待实账 | ✅ **明确承诺 ZDR**（不训练、不保留 Prompt 与日志） |
+| 🔴 **OpenRouter · Sail Research** | `$0.026` | `$0.0013` | `$0.260` | **`$16.58`** *(未计充值费)* | [`12-11` 两条同名路由公开价](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)；`12-12` 复查同价，历史有波动 | ⚠️ 节点 ZDR 待确认 |
 | **DeepRelay.ai** *(按量：错峰 / 高峰)* | `$0.060` / `$0.120` | **`$0.0012`** / **`$0.0024`** | `$0.240` / `$0.480` | **`$18.73`** / `$37.45` | **`2026-12-08` 官网实查**：按量缓存读取按缓存价计费；高峰为 UTC 01–04、06–10 点周一至周五；包月额度见订阅包行 | ⚠️ **端到端 ZDR 未核实**（高峰易拥堵） |
 
 <details>
@@ -300,17 +306,19 @@
    * `Chutes` 明确标注其 `1017` 节点**非 TEE**；`百度千帆` 节点属于**非 ZDR**。
 5. **OpenRouter 白名单限制路由，不锁定价格**：
 
+先在 [OpenRouter 隐私设置或 Guardrail](https://openrouter.ai/docs/guides/features/zdr#allowing-or-excluding-safety-retention) 中为对应模型组选 `ZDR only`（本例是 `All other models`），排除 Safety Retention。仅设置 `zdr: true` 仍遵循账户或 Guardrail 是否允许安全留存。模板里的 `REPLACE_WITH_ENDPOINT_SLUG` 是占位符，不要直接发送。
+
 ```json
 {
   "model": "deepseek/deepseek-v4.1-flash-1017",
   "provider": {
-    "only": ["Sail Research", "Ambient", "Pareto Inference"],
+    "only": ["REPLACE_WITH_ENDPOINT_SLUG"],
     "allow_fallbacks": false,
     "zdr": true
   }
 }
 ```
-> *提示：此模板只允许名单内符合 `zdr: true` 的节点，并关闭供应商回退；没有合格路由时请求会失败。名单内的节点仍可涨价。如需限制单价，另设 [`provider.max_price`](https://openrouter.ai/docs/guides/routing/provider-selection#max-price) 的 `prompt` 和 `completion` 上限（美元 / 百万 token），不是总账单上限。*
+> *到[模型页](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)复制目标节点的[完整 endpoint slug](https://openrouter.ai/docs/guides/routing/provider-selection#targeting-specific-provider-endpoints)，而不是显示名称；基础 slug 可能匹配多个地区或版本。`allow_fallbacks: false` 不回退到名单外的供应商；无合格路由则失败，但名单内仍可涨价。另设 [`provider.max_price`](https://openrouter.ai/docs/guides/routing/provider-selection#max-price) 的 `prompt` 和 `completion` 上限（美元 / 百万 token），它不是总账单上限。*
 
 6. **竞价撮合市场与社区型中转避坑（MartLLM / CrowLLM）**：
    * **MartLLM**：无固定活动截止期，依靠多卖家实时竞价做到最低 **`$2.18/1B`**（仓库 `12-10` 快照，并非保证下单价；[固定 1017 型号页](https://martllm.com/models/deepseek/deepseek-v4.1-flash-1017)另显示日期为 `12-09` 的挂报价 `$0.00425/$0.000085/$0.018`，折合 `$1.38/1B`，非实际扣费；与目录或当时可成交报价不混用），刷卡充值有 **`5.5% + $0.50`** 手续费，动态切换卖家可能导致缓存命中率波动或偶发 `503`，且**下游卖家不保证端到端 ZDR**；只适合小额按需充值、非涉密批处理或测试。
@@ -346,6 +354,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-12** | 🔄 官网复核 / 文档修正 | 将 Sail 每百万 token 报价归回 Tier 1 单价表，保留总价对比与原榜单；补充 Sail 直连档位与留存范围，将 OpenRouter 模板改用端点 slug，并明确 `ZDR only` 设置。 |
 | **2026-12-11** | 🔄 官网复核 | 刷新 OpenRouter Sail Research 固定 1017 快照至 `$16.58/1B`（未计充值费），同步图表与计算器；更正 OpenScale 思考档位、与 MOAT GLM 的纯按量对照，分清 Morph 直连数据留存与中转 ZDR 证据。 |
 | **2026-12-11 09:26** | ➕ 新增 + 刷新 | 补充 **Inference.net**（标准 `1017` `$0.080/$0.007/$0.635`，`1B=$45.34` 归入 Tier 2；另有 Cyber 去审查变体 `$0.30/$1.00`，`1B≈$84.49*` 归入 `🔓 去审查专版`；✅ 原生节点默认 ZDR + 美国本土锁定 `us.api.inference.net`）；**MartLLM** `12-11` 地板刷新为 `$0.00637/$0.027`（`1B=$2.39`）；**OpenGateway Eco** 维持稳定。 |
 | **2026-12-10 12:33** | 📐 排版精简重构 | 将 **`1B / 2B / 4B 预计费用`** 与 **`🔓 去审查专版`** 大幅上提至核心主表前后并增加高亮入口；**Tier 1 / 2 / 3 各保留 Top 10 直接展示**，其余节点与 **服务商背景档案** 折叠进 `<details>`；`index.html` 同步高亮 `🔓 去审查专版` 筛选按钮。 |
