@@ -198,17 +198,17 @@
     <text x="818" y="18" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">单 Agent 封顶</text>
   </g>
 
-  <!-- Row 10: OpenRouter · 百度千帆 ($47.21) -->
+  <!-- Row 10: OpenRouter · 百度千帆 ($30.79) -->
   <g transform="translate(28, 448)">
     <rect x="0" y="2" width="24" height="24" rx="6" fill="#2e1065" stroke="#a78bfa" stroke-width="1" />
     <rect x="7" y="9" width="10" height="10" rx="2" fill="none" stroke="#c4b5fd" stroke-width="1.6" />
     <circle cx="12" cy="14" r="1.8" fill="#c4b5fd" />
     <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">OpenRouter · 百度千帆</text>
     <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
-    <rect x="252" y="5" width="221.8" height="18" rx="9" fill="url(#barPurple)" />
-    <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$47.21</text>
+    <rect x="252" y="5" width="144.7" height="18" rx="9" fill="url(#barPurple)" />
+    <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$30.79</text>
     <rect x="774" y="4" width="88" height="20" rx="10" fill="#2e1065" stroke="#a78bfa" stroke-width="0.9" />
-    <text x="818" y="18" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-49.6%</text>
+    <text x="818" y="18" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-67.1%</text>
   </g>
 
   <!-- Row 11: DeepSeek 官方高峰 ($93.63) -->
@@ -225,6 +225,6 @@
 
   <!-- Footer Note -->
   <text x="28" y="584" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11">
-    注：MartLLM 为实时竞价且端到端 ZDR 未保证；标 * 为待页复核价；OR 未计 5.5% 充值费；MOAT 含 $10/月会费。更新：2026-12-11
+    注：MartLLM 为实时竞价且端到端 ZDR 未保证；标 * 为待页复核价；OR 未计 5.5% 充值费；MOAT 含 $10/月会费。更新：2026-12-12
   </text>
 </svg>
