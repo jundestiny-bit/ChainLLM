@@ -333,7 +333,7 @@
         <h1 class="brand-title">
           ⚡ ChainLLM · DeepSeek V4.1 Flash 1017 性价比雷达
           <span class="badge badge-blue">1M Context</span>
-          <span class="badge badge-green">核查更新 2026-12-11</span>
+          <span class="badge badge-green">核查更新 2026-12-12</span>
         </h1>
         <p class="brand-sub">
           基于固定快照 <code>DeepSeek V4.1 Flash 1017</code>（官方别名 <code>deepseek-flash</code>），合并核验全网超低价节点、国内云渠道与官方标准对照组。
@@ -516,6 +516,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-12 09:22 (UTC+8) · 新增 3 家网关：</strong>补充 APIMaster（$0.1575/$0.003*/$0.630，1B=$49.03*，$1 起充支持 USDT/epay）、SlashModel（免费试用金 + 双协议自动故障切换）与 BazaarLink（免绑卡免费层 + ✅ ZDR Key Mode + 东京节点）。</li>
           <li><strong>2026-12-12 (UTC+8) · 官网复核 / 文档修正：</strong>补充 Sail 直连档位与留存范围；OpenRouter 模板改用端点 slug，并明确 ZDR only 设置。排行榜与计算器数据不变。</li>
           <li><strong>2026-12-11 (UTC+8) · 官网复核：</strong>OpenRouter Sail Research 刷新至 $16.58/1B（未含充值费）；同步 OpenScale 思考档位、与 MOAT GLM 的纯按量对照与 Morph 直连留存边界。</li>
           <li><strong>2026-12-11 09:26 (UTC+8) · 新增 Inference.net + 刷新：</strong>新增 Inference.net（标准 1017 $0.080/$0.007/$0.635，1B=$45.34；Cyber 去审查变体 $0.30/$1.00，✅ 原生默认 ZDR + 美国本土锁定）；MartLLM 地板刷新为 $0.00637 / $0.027（1B=$2.39）；OpenGateway Eco 维持稳定。</li>
@@ -2166,6 +2167,65 @@
         zdrLabel: "✅ 原生默认 ZDR (US)",
         url: "https://inference.net/",
         notes: "12-11新增：Cyber去审查变体，$0.30/$1.00，缓存价*待实账"
+      },
+      {
+        id: "apimaster",
+        faction: "新锐多模型聚合网关",
+        entity: "APIMaster (apimaster.ai)",
+        supply: "多模型聚合，$1 起充支持卡/PayPal/USDT/epay",
+        name: "APIMaster ($1起充 · USDT)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.1575,
+        cache: 0.003,
+        output: 0.630,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: true,
+        zdr: "caution",
+        zdrLabel: "⚠️ 称不长期留存正文",
+        url: "https://apimaster.ai/",
+        notes: "12-12新增：deepseek-flash约$0.1575/$0.63；另含MiniMax M4 4.5折；缓存价*按错峰估算"
+      },
+      {
+        id: "slashmodel",
+        faction: "新锐多模型聚合网关",
+        entity: "SlashModel (slashmodel.com)",
+        supply: "OpenAI + Anthropic 双协议兼容，多渠道自动故障切换",
+        name: "SlashModel (试用金 · 故障切换)",
+        category: "free",
+        currency: "USD",
+        input: 0,
+        cache: 0,
+        output: 0,
+        monthlyFee: 0,
+        isFlatMonthly: true,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 依运行时上游渠道",
+        url: "https://slashmodel.com/",
+        notes: "12-12新增：新客送免费试用金；预付$10起充无月费，多渠道路由宣称65%–91% off"
+      },
+      {
+        id: "bazaarlink",
+        faction: "新锐多模型聚合网关",
+        entity: "BazaarLink (bazaarlink.ai)",
+        supply: "免绑卡免费层 + 东京节点避开大陆中转，支持加密货币",
+        name: "BazaarLink (免费层 · ZDR Key)",
+        category: "free",
+        currency: "USD",
+        input: 0,
+        cache: 0,
+        output: 0,
+        monthlyFee: 0,
+        isFlatMonthly: true,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ 支持 ZDR Key Mode",
+        url: "https://bazaarlink.ai/",
+        notes: "12-12新增：免绑卡10 RPM/60单位天(有余额翻倍)；含Flash/Pro及去审查变体"
       }
     ];
 

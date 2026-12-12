@@ -6,7 +6,7 @@
 
 [![Model](https://img.shields.io/badge/Target%20Model-DeepSeek%20V4.1%20Flash%201017-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/)
 [![Context](https://img.shields.io/badge/Context%20Window-1M%20Tokens-0ea5e9?style=flat-square)](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)
-[![Verified](https://img.shields.io/badge/Data%20Verified-2026--12--11-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜)
+[![Verified](https://img.shields.io/badge/Data%20Verified-2026--12--12-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜)
 [![Live Demo](https://img.shields.io/badge/GitHub%20Pages-交互式成本计算器-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 [![License](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](https://github.com/jundestiny-bit/ChainLLM)
 
@@ -128,7 +128,7 @@
 | **Command MOAT** *(错峰 / 高峰)* | `$0.060` / `$0.120` | `$0.0012` / `$0.0024*` | `$0.240` / `$0.480` | `$28.73` / `$47.45` *(含$10会费)* | `Flash latest`；月付 `$10`（年付 `$60` 折 `$5/月`）；高峰为**工作日 BJT 09:00–12:00 & 14:00–18:00** | ✅ 支持 `CMD_ZDR=1` 或 `x-cmd-zdr: 1` 强制（无上游即报错不回退） |
 
 <details>
-<summary><b>📂 展开 Tier 2 其余 13 个节点（第 11–23 名）</b></summary>
+<summary><b>📂 展开 Tier 2 其余 14 个节点（第 11–24 名）</b></summary>
 
 | 平台 / 路由节点 | 未命中输入 | 缓存读取 | 输出 | 1B 成本 | 时段 / 版本 / 费用规则 | ZDR 与数据处理状态 |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
@@ -142,6 +142,7 @@
 | 🆕 **NanoGPT · 1017 Auto (ZDR)** | `$0.100` | `$0.0042` | `$0.600` | **`$43.09`** | [官方型号表](https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017)指定 Auto (ZDR) 方案，非 Pro 会员额度折算 | ⚠️ [供应商声明型 ZDR](https://nano-gpt.com/support)，无合规路由时拒绝；不代表独立审计或覆盖媒体及状态功能 |
 | 🆕 **Inference.net** *(`inference.net` · 美国原生)* | `$0.080` | `$0.007` | `$0.635` | **`$45.34`** | **`12-11` 新增**：`1017` 1M 窗口 + 自动前缀缓存；支持 **`us.api.inference.net` 美国纯本土锁定**（OR 可走 `inference-net/us`） | ✅ **原生自托管默认开启 ZDR**（不记录、不训练；仅第三方转接旧模型例外） |
 | **OpenRouter · Pareto Inference** | `$0.15` | `$0.003` | `$0.6` | **`$46.82`** *(+5.5% OR费)* | `12-10` 标准路由标价，非有效成本统计 | ⚠️ 具体节点待确认 |
+| 🆕 **APIMaster** *(`apimaster.ai` · $1起充)* | `$0.1575` | `$0.003*` | `$0.630` | **`$49.03*`** | **`12-12` 新增**：`deepseek-flash` 无月费 `$1` 起充（卡/PayPal/USDT/epay）；另含 MiniMax M4 4.5 折 | ⚠️ 隐私政策称不长期留存正文、不训练，端到端 ZDR 未独立审计 |
 | **Morph** *(`morph-dsv41flash-1017`)* | `$0.120` | `$0.008` | `$0.800` | `$58.24` | 固定 `1017` 变体端点；另有 **Morph Ultra `$200/月`** 及 **Fast Apply**（`10.5K tok/s` 代码合并） | ⚠️ [直连 API 留存政策](https://www.morphllm.com/zdr)：普通免费/付费请求正文最长 30 天、不用于训练；仅企业签署附录方可启用 ZDR，元数据和政策第 4 节例外另计 |
 | 🆕 **Entrim** *(`entrim.ai` · 欧盟自建)* | `$0.200` | `$0.005` | `$0.800` | **`$63.28`** | **`12-07` 新增**：欧盟斯洛文尼亚自有硬件直营 `1017`（1M 窗口）；Batch/折扣档低至 `$0.138/$0.552`（`1B≈$44.99*`） | ✅ **默认内存 ZDR + 欧盟 GDPR / 可签 DPA**（不存储、不训练） |
 | **Chutes** | `$0.195` | `$0.020` | `$0.780` | `$74.63` | 具体 `1017` 模型详情页报价 | ❌ 该 `1017` 节点明确标示**不是 TEE** |
@@ -229,6 +230,8 @@
 | 🆕 **HiAPI / TokenMoo** *(`hiapi.ai` / `tokenmoo.com`)* | 预付充值按量（`HiAPI` 主打文本/音视频多模态聚合；`TokenMoo` Model Square 动态折算 `ds-v4-1-flash`） | ⚠️ 独立聚合代理，端到端 ZDR 与数据留存条款均待核实 |
 | 🆕 **Experiential Labs** *(`experientiallabs.ai`)* | **Free `$0/月`**：未区分版本的 DS V4.1 Flash 与其他模型共享 1M tokens/天，另限 10 RPM / 250K TPM；[固定 `1017` 路线](https://platform.experientiallabs.ai/models/deepseek-v4.1-flash-1017)牌价 `$0.38 / $0.008 / $1.50`，付费套餐内抵扣另计，不等于固定版也在免费池 | ❌ [Free 条款](https://www.experientiallabs.ai/blog/deepseek-api-pricing)有正文采集与数据许可，**不是 ZDR**；[Pro+](https://docs.experientiallabs.ai/docs/data-controls)可开启 Full 强制 ZDR，Partial 可能回退非 ZDR |
 | 🆕 **Runcrate** *(`runcrate.ai` · GPU + API)* | 无月费预付按量；公开列出 `DeepSeek V3.2`（`$0.273 / $0.399`）与 `R1`，暂未见 `1017` 专属标价 | ⚠️ 托管推理隔离环境，未公开独立 ZDR/TEE 审计；特色：**同一余额兼顾按 token API 与按秒 H100/A100/L40S 裸机微调** |
+| 🆕 **SlashModel** *(`slashmodel.com` · 试用金)* | 新注册送**免费试用额度**（免绑卡测试）；预付 `$10` 起充无月费，宣称多渠道低至官方 `65%–91% off` | ⚠️ 多渠道自动故障切换（兼容 OpenAI + Anthropic SDK），ZDR 依运行时具体上游通道而定 |
+| 🆕 **BazaarLink** *(`bazaarlink.ai` · 免费层+ZDR)* | **免绑卡免费层**：`deepseek-flash-free` / `0731free`（无余额 `10 RPM / 60 加权单位/天`，有余额翻倍至 `20 RPM / 120`）；按量支持 Flash/Pro 及去审查变体 | ✅ **支持 `ZDR Key Mode`** + 东京等区域节点避开大陆中转；支持卡/PayPal/加密货币，普通成功请求不存正文 |
 | **ModelScope 魔搭** | `1017` 页面显示 API Inference `2 魔粒/次`；每日登录可获 `200 魔粒` | 适合轻量测试体验，不视为无限商用 API |
 
 ---
@@ -281,6 +284,7 @@
 | **OrcaRouter** | 海外多模型统一路由 | **OrcaRouter** *(`orcarouter.ai`)* | 0% Token 加价聚合 200+ 模型；Hacker 永久免费，支持 ZDR 强制路由与区域驻留 |
 | **TryMorse** | 海外隐私优先 / 去审查 | **Watermark Labs, Inc.** *(美国)* | Private ZDR 与开源 TEE（AWS Nitro）硬底线，不达标直返 `400`；提供 `1017-abliterated` 与 `$499/月` Ultra |
 | **Inference.net** | 海外原生 Serverless / ZDR | **Inference.net** *(美国)* | 自建开源算力，原生端点默认 ZDR + 美国本土锁定（`us.api.inference.net`），另供 Cyber 去审查变体 |
+| **APIMaster / SlashModel / BazaarLink** | 新锐多模型聚合网关 | **APIMaster** / **SlashModel** / **BazaarLink** | `APIMaster`（$1 起充+USDT）；`SlashModel`（双协议故障切换）；`BazaarLink`（免绑卡免费层 + `ZDR Key Mode` + 东京节点） |
 | **Venice AI / NEAR AI / Refuseless / OpenUncensored** | 去审查 / TEE 推理节点 | **Venice AI / NEAR AI / Refuseless / OpenUncensored** | 专注 `uncensored / abliterated` 解除拒绝权重节点（含 NEAR AI 密码学 TEE 证明与 Venice ZDR） |
 | **TokenMoo / HiAPI / Kado / TokenRouter** | 新锐聚合 / 赞助 / 团队路由 | **`AI CHAMPION LIMITED`** *(TokenMoo)* / **HiAPI** / **Kado** / **TokenRouter** | `TokenMoo`（Model Square 聚合）；`HiAPI`（多模态）；`Kado`（品牌赞助免费层）；`TokenRouter`（订阅制 0% 加价） |
 | **Entrim** | 欧洲自有算力推理云 | **Entrim** *(欧盟斯洛文尼亚)* | 斯洛文尼亚自建硬件直营（非转售），GDPR / DPA 合规且默认内存 ZDR |
@@ -354,6 +358,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-12 09:22** | ➕ 新增 3 家 + 活动 | 新增 **APIMaster**（`$0.1575/$0.003*/$0.630`，`1B=$49.03*`，`$1` 起充支持 USDT/epay，称不长期留存正文）、**SlashModel**（新客试用金 + `$10` 起充，OpenAI/Anthropic 双协议故障切换）与 **BazaarLink**（免绑卡免费层 `10 RPM/60 单位天`，✅ 支持 `ZDR Key Mode` + 东京节点避开大陆中转）；另记 `12-11` OpenAI 推出 ChatGPT Pro/Business 订阅送等额 API 额度、OpenRouter 充 `$10` 解锁 `:free` `1,000 次/天`。 |
 | **2026-12-12** | 🔄 官网复核 / 文档修正 | 将 Sail 每百万 token 报价归回 Tier 1 单价表，保留总价对比与原榜单；补充 Sail 直连档位与留存范围，将 OpenRouter 模板改用端点 slug，并明确 `ZDR only` 设置。 |
 | **2026-12-11** | 🔄 官网复核 | 刷新 OpenRouter Sail Research 固定 1017 快照至 `$16.58/1B`（未计充值费），同步图表与计算器；更正 OpenScale 思考档位、与 MOAT GLM 的纯按量对照，分清 Morph 直连数据留存与中转 ZDR 证据。 |
 | **2026-12-11 09:26** | ➕ 新增 + 刷新 | 补充 **Inference.net**（标准 `1017` `$0.080/$0.007/$0.635`，`1B=$45.34` 归入 Tier 2；另有 Cyber 去审查变体 `$0.30/$1.00`，`1B≈$84.49*` 归入 `🔓 去审查专版`；✅ 原生节点默认 ZDR + 美国本土锁定 `us.api.inference.net`）；**MartLLM** `12-11` 地板刷新为 `$0.00637/$0.027`（`1B=$2.39`）；**OpenGateway Eco** 维持稳定。 |
@@ -396,5 +401,5 @@
 - **Command Code MOAT**：[MOAT 文档](https://commandcode.ai/docs/moat) · [会员价格](https://commandcode.ai/moat) · [ZDR 说明](https://commandcode.ai/docs/resources/zdr)
 - **OpenRouter**：[1017 节点实时价格](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) · [平台费率](https://openrouter.ai/pricing) · [Provider 路由控制](https://learn.openrouter.ai/courses/control-routing/provider-selection)
 - **超低价新锐节点**：[Nous 促销页](https://portal.nousresearch.com/models?onSale=1) · [Nous 活动报道](https://news.sulat.com/2026/11/24/nous-portal-deepseek-flash/) · [SrotGateway](https://srotgateway.com/) · [ModelDirectory 缓存目录](https://www.modeldirectory.dev/models/deepseek-v4-1-flash-1017) · [NagaAI 1017](https://naga.ac/models/deepseek/deepseek-v4.1-flash-1017) · [LLMTR Engy 文档](https://llmtr.com/docs/en/gateway/engy/) · [Engy 定价](https://engy.ai/docs/get-started/models-and-pricing) · [Engy 隐私](https://engy.ai/docs/using-the-api/data-retention) · [relay.fast 1017](https://relay.fast/pricing/deepseek-v4.1-flash-1017) · [BoostRail](https://www.boostrail.com/zh/models/deepseek-v4-1-flash-1017/) · [Token Harbor](https://tokenharbor.ai/models/deepseek-v4.1-flash-1017) · [Straitly](https://straitly.ai/use-cases) · [Chutes 1017](https://chutes.ai/app/chute/chutes-deepseek-ai-deepseek-v4-1-flash-1017) · [NanoGPT](https://nano-gpt.com/pricing)
-- **2026-12-01 / 12-11 补充云厂商、中转与主体考证**：[中转背景交叉核验参考](https://github.com/jundestiny-bit/ai-subscription/blob/main/docs/coding-plans.md) · [Inference.net](https://inference.net/) · [TryMorse](https://trymorse.ai/) · [Venice AI](https://venice.ai/) · [NEAR AI](https://near.ai/) · [OrcaRouter](https://orcarouter.ai/) · [Entrim](https://entrim.ai/) · [Experiential Labs](https://experientiallabs.ai/) · [OfoxAI](https://ofox.ai/) · [Runcrate](https://runcrate.ai/) · [50X AI](https://50x.energy/) · [packet.ai](https://packet.ai/) · [Requesty](https://requesty.ai/) · [LLM Gateway](https://llmgateway.io/) · [RelayRouter](https://relayrouter.io/) · [TokenMoo](https://tokenmoo.com/) · [HiAPI](https://hiapi.ai/) · [Kado](https://kado.so/) · [TokenRouter](https://tokenrouter.io/) · [Perplexity API](https://www.perplexity.ai/) · [Numes](https://numes.ai/) · [Cindy.app](https://cindy.app/) · [DeepAI](https://deepai.org/) · [Railway](https://railway.com/) · [Fortytwo Network](https://fortytwo.network/) · [Infron.ai](https://infron.ai/) · [DeepRelay.ai](https://deeprelay.ai/) · [MartLLM](https://martllm.com/) · [CrowLLM](https://crowllm.com/) · [SiliconFlow](https://siliconflow.cn/) · [Together AI](https://www.together.ai/) · [Fireworks AI](https://fireworks.ai/) · [Nebius Token Factory](https://nebius.com/) · [Novita AI](https://novita.ai/) · [FlexAI](https://flex.ai/) · [Morph](https://morphllm.com/) · [Baseten](https://www.baseten.co/)
+- **2026-12-01 / 12-12 补充云厂商、中转与主体考证**：[中转背景交叉核验参考](https://github.com/jundestiny-bit/ai-subscription/blob/main/docs/coding-plans.md) · [APIMaster](https://apimaster.ai/) · [SlashModel](https://slashmodel.com/) · [BazaarLink](https://bazaarlink.ai/) · [Inference.net](https://inference.net/) · [TryMorse](https://trymorse.ai/) · [Venice AI](https://venice.ai/) · [NEAR AI](https://near.ai/) · [OrcaRouter](https://orcarouter.ai/) · [Entrim](https://entrim.ai/) · [Experiential Labs](https://experientiallabs.ai/) · [OfoxAI](https://ofox.ai/) · [Runcrate](https://runcrate.ai/) · [50X AI](https://50x.energy/) · [packet.ai](https://packet.ai/) · [Requesty](https://requesty.ai/) · [LLM Gateway](https://llmgateway.io/) · [RelayRouter](https://relayrouter.io/) · [TokenMoo](https://tokenmoo.com/) · [HiAPI](https://hiapi.ai/) · [Kado](https://kado.so/) · [TokenRouter](https://tokenrouter.io/) · [Perplexity API](https://www.perplexity.ai/) · [Numes](https://numes.ai/) · [Cindy.app](https://cindy.app/) · [DeepAI](https://deepai.org/) · [Railway](https://railway.com/) · [Fortytwo Network](https://fortytwo.network/) · [Infron.ai](https://infron.ai/) · [DeepRelay.ai](https://deeprelay.ai/) · [MartLLM](https://martllm.com/) · [CrowLLM](https://crowllm.com/) · [SiliconFlow](https://siliconflow.cn/) · [Together AI](https://www.together.ai/) · [Fireworks AI](https://fireworks.ai/) · [Nebius Token Factory](https://nebius.com/) · [Novita AI](https://novita.ai/) · [FlexAI](https://flex.ai/) · [Morph](https://morphllm.com/) · [Baseten](https://www.baseten.co/)
 - **免费额度与国内云**：[UnoRouter 免费版](https://unorouter.com/en/blog/free-deepseek-api-key) · [魔搭 1017](https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1017) · [阿里云百炼 Token Plan](https://help.aliyun.com/en/model-studio/token-plan-personal-overview) · [华为云 MaaS Token Plan](https://support.huaweicloud.com/Token-plan-maas/MaaS%E6%A8%A1%E5%9E%8B%E5%8D%B3%E6%9C%8D%E5%8A%A1%20Token%20Plan-pdf.pdf) · [腾讯云 TokenHub](https://cloud.tencent.com/product/tokenhub)
