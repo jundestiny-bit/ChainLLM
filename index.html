@@ -469,7 +469,7 @@
           <li><strong>竞价撮合与社区中转避坑（MartLLM / CrowLLM）：</strong>MartLLM 1017 <strong>$2.18/1B</strong> 为 12-10 快照；不同页面及卖家报价会变，非实际扣费，刷卡收 <code>5.5% + $0.50</code>，不保证 ZDR；CrowLLM 付费 1017 无折扣（$0.30/$1.20），<code>:free</code> 不含 1017。</li>
           <li><strong>DeepRelay.ai 优缺点：</strong>优势是 <code>$0.99–$4.99/月</code> 极低包月门槛且聚合多模态模型；<strong>核心缺点是包月额度内缓存全额扣额度</strong>；按量付费缓存按缓存价计费（90% 缓存 Agent 按量约 <strong>$18.73/1B</strong>，错峰）、Kimi ×30 / GLM ×12 扣减、ZDR 未核实。</li>
           <li><strong>Infron.ai（原 OneRouter）优缺点：</strong>优势是原生支持 <code>provider.zdr: true</code>、TEE 机密计算与欧美节点锁定及免费 BYOK；缺点是 1017 折扣下限仅 <strong>$28.45/1B</strong>、充值收 <code>5% + $0.35</code>、<code>:free</code> 需保留 $5 最低余额、SOC 2 尚在推进中。</li>
-          <li><strong>Fortytwo Network 优缺点：</strong>优势是去中心化 Swarm 共识推理不额外计费、默认 ZDR、零月费；缺点是 1017 成本达 <strong>$100.47/1B</strong>（缓存读 $0.014 偏贵）、P2P 首字延迟偏高、模型生态较少。</li>
+          <li><strong>Fortytwo Network：</strong><a href="https://docs.fortytwo.network/docs/pricing">直连付费 1017</a> 为 <strong>$93.63/1B</strong>，共识中间步骤不收费。<a href="https://docs.fortytwo.network/docs/data-handling">默认 ZDR</a> 不含主动贡献、:free 或搜索词；缓存可留至末次使用后 15 分钟，风控标记可留 30 天，调查等另计。</li>
         </ul>
       </div>
 
@@ -501,6 +501,14 @@
     </details>
 
     <details>
+      <summary>📌 OpenCode Go 普通与 Fast（订阅额度，不计入榜单或计算器）</summary>
+      <div style="margin-top:12px;font-size:0.88rem;">
+        <p><a href="https://opencode.ai/console/go">Go 预估</a>：普通 1017 每 5 小时 43,300 次，<a href="https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode-go/models/deepseek-v4.1-flash-fast.toml">限时 Fast</a> 为 4,330 次；单独使用时月度等值分别为 $100 / $20，共享额度，不相加。</p>
+        <p>核对响应中的 <a href="https://opencode.ai/docs/console/api/inference#cost">usage.opencode.allowance</a>；这不是 Console 按量价，Fast 也不是 Ultra Fast。</p>
+      </div>
+    </details>
+
+    <details>
       <summary>📌 附表：DeepSeek V4.1 Flash 1017 vs GLM-5.3 Flash（Command MOAT 3 折）多模型路由边界</summary>
       <div style="margin-top:12px;font-size:0.88rem;">
         <p>本地多模型路由器（Router）中若同时接入 <strong>OpenScale DeepSeek V4.1 Flash 1017（$0.06 / $0.003 / $0.24）</strong> 与 <strong>Command MOAT 3 折 GLM-5.3 Flash（24h 恒定 $0.045 / $0.009 / $0.15，不含会费）</strong>：</p>
@@ -516,6 +524,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-12 (UTC+8) · 1017 路由补核：</strong>更新千帆、StreamLake、Pareto 与 Fortytwo，新增 Relace、StepFun、Vercel 的 Morph / Baseten Fast 及 Fortytwo 免费档；单价显示保留原始精度。</li>
           <li><strong>2026-12-12 09:28 (UTC+8) · 补价与分类修正：</strong>补齐 SlashModel（$0.199/$0.004*/$0.793，1B=$61.98*）与 BazaarLink（$0.20/$0.03/$0.40，1B=$64.65）按量单价并移入 Tier 2；补充 Runcrate 1017 免费额度说明。</li>
           <li><strong>2026-12-12 09:22 (UTC+8) · 新增 3 家网关：</strong>补充 APIMaster（$0.1575/$0.003*/$0.630，1B=$49.03*，$1 起充支持 USDT/epay）、SlashModel（免费试用金 + 双协议自动故障切换）与 BazaarLink（免绑卡免费层 + ✅ ZDR Key Mode + 东京节点）。</li>
           <li><strong>2026-12-12 (UTC+8) · 官网复核 / 文档修正：</strong>补充 Sail 直连档位与留存范围；OpenRouter 模板改用端点 slug，并明确 ZDR only 设置。排行榜与计算器数据不变。</li>
@@ -726,6 +735,25 @@
         notes: "12-11 OpenRouter 公开快照；两条同名端点同价，历史有波动，调用前复核并关闭回退"
       },
       {
+        id: "or-relace",
+        faction: "海外主流聚合",
+        entity: "OpenRouter, Inc. (底: Relace)",
+        supply: "OR 标准节点",
+        name: "OpenRouter · Relace (1017)",
+        category: "tier1",
+        currency: "USD",
+        input: 0.08,
+        cache: 0.006,
+        output: 0.1,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 节点 ZDR 待确认",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "12-12 标准路由价；非 Relace Prime"
+      },
+      {
         id: "50x-ai",
         faction: "海外基础设施算力云",
         entity: "50X (Diego Siguelnitzky CEO / Nicolás Núñez CTO)",
@@ -906,16 +934,35 @@
         name: "OpenRouter · Pareto Inference (1017)",
         category: "tier2",
         currency: "USD",
-        input: 0.15,
-        cache: 0.003,
-        output: 0.6,
+        input: 0.075,
+        cache: 0.0015,
+        output: 0.300,
         monthlyFee: 0,
         isOpenRouter: true,
         unverified: false,
         zdr: "caution",
         zdrLabel: "⚠️ 节点 ZDR 待确认",
         url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        notes: "12-10 标准路由价；有效成本统计不等于当前标价"
+        notes: "12-12 标准路由价；有效成本统计不等于当前标价"
+      },
+      {
+        id: "or-stepfun",
+        faction: "海外主流聚合",
+        entity: "OpenRouter, Inc. (底: StepFun)",
+        supply: "OR 折扣节点",
+        name: "OpenRouter · StepFun (75% off)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.075,
+        cache: 0.0015,
+        output: 0.3,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 节点 ZDR 待确认",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "12-12 显示 75% off；结束时间未公布"
       },
       {
         id: "tokenharbor-offpeak",
@@ -960,19 +1007,19 @@
         faction: "海外主流聚合",
         entity: "OpenRouter, Inc. (底: StreamLake)",
         supply: "OR 聚合限时折扣节点",
-        name: "OpenRouter · StreamLake (65% off)",
+        name: "OpenRouter · StreamLake (75% off)",
         category: "tier2",
         currency: "USD",
-        input: 0.105,
-        cache: 0.0021,
-        output: 0.42,
+        input: 0.075,
+        cache: 0.0015,
+        output: 0.300,
         monthlyFee: 0,
         isOpenRouter: true,
         unverified: false,
         zdr: "caution",
-        zdrLabel: "⚠️ 待确认",
+        zdrLabel: "⚠️ 安全审核未完成",
         url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        notes: "12-10 显示 65% off；结束时间未公布"
+        notes: "12-12 显示 75% off；Provisional，仅在隐私设置允许临时供应商时可路由"
       },
       {
         id: "og-ultrafast-promo",
@@ -1114,19 +1161,38 @@
         faction: "海外主流聚合",
         entity: "OpenRouter, Inc. (底: 百度智能云千帆)",
         supply: "OR 聚合百度云节点，非 ZDR",
-        name: "OpenRouter · 百度千帆 (47% off)",
+        name: "OpenRouter · 百度千帆 (72% off)",
         category: "tier2",
         currency: "USD",
-        input: 0.09772,
-        cache: 0.002094,
-        output: 0.3944,
+        input: 0.0798,
+        cache: 0.00171,
+        output: 0.3221,
         monthlyFee: 0,
         isOpenRouter: true,
         unverified: false,
         zdr: "caution",
         zdrLabel: "❌ 非 ZDR（留存日志）",
         url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        notes: "12-10 显示 65% off，非 ZDR；结束时间未公布"
+        notes: "12-12 显示 72% off，非 ZDR；结束时间未公布"
+      },
+      {
+        id: "vercel-morph",
+        faction: "海外聚合网关",
+        entity: "Vercel (底: Morph)",
+        supply: "1017 标准模型的 Morph 报价",
+        name: "Vercel AI Gateway → Morph (1017)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.02,
+        cache: 0.004,
+        output: 0.4,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 网关及上游 ZDR 待核",
+        url: "https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1017",
+        notes: "12-12 按供应商表的显示精度估算；非 Morph 直连或其他上游价"
       },
       {
         id: "deeprelay-payg",
@@ -1360,20 +1426,39 @@
         id: "fortytwo",
         faction: "纯海外（东欧/北美）",
         entity: "Fortytwo Network (CEO Ivan Nikitin)",
-        supply: "P2P 消费级 GPU Swarm 共识网，默认 ZDR",
-        name: "Fortytwo Network (Swarm 共识)",
+        supply: "P2P 消费级 GPU Swarm 共识网，直连付费",
+        name: "Fortytwo Network (1017 付费)",
         category: "tier3",
         currency: "USD",
         input: 0.300,
-        cache: 0.014,
+        cache: 0.006,
         output: 1.200,
         monthlyFee: 0,
         isOpenRouter: false,
         unverified: false,
         zdr: "yes",
-        zdrLabel: "✅ 默认 ZDR (Swarm)",
-        url: "https://fortytwo.network/",
-        notes: "优势：默认ZDR、Swarm共识开销免计费、$5起预付；缺点：缓存$0.014偏贵(1B=$100.47)、P2P延迟较高"
+        zdrLabel: "✅ 付费默认 ZDR，有例外",
+        url: "https://docs.fortytwo.network/docs/pricing",
+        notes: "12-12 付费缓存读 $0.006；$5 起充，服务费、搜索另计；数据贡献、缓存、风控及搜索例外见留存说明"
+      },
+      {
+        id: "vercel-baseten-fast",
+        faction: "海外聚合网关",
+        entity: "Vercel (底: Baseten)",
+        supply: "1017-fast 独立模型 ID",
+        name: "Vercel AI Gateway → Baseten Fast",
+        category: "tier3",
+        currency: "USD",
+        input: 0.6,
+        cache: 0.01,
+        output: 2.4,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 不套用直连 ZDR 声明",
+        url: "https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1017-fast",
+        notes: "12-12 按供应商表显示精度估算；不能据此断定比直连便宜"
       },
       {
         id: "requesty",
@@ -1980,6 +2065,26 @@
         isFlatMonthly: true
       },
       {
+        id: "fortytwo-free",
+        faction: "纯海外（东欧/北美）",
+        entity: "Fortytwo Network (CEO Ivan Nikitin)",
+        supply: "deepseek/deepseek-v4.1-flash-1017:free",
+        name: "Fortytwo Network · 1017 Free",
+        category: "free",
+        currency: "USD",
+        input: 0,
+        cache: 0,
+        output: 0,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "❌ 请求采集，非 ZDR",
+        url: "https://docs.fortytwo.network/docs/data-handling#free-models",
+        notes: "不限账户余额，独立限流；直连请求均采集，可用于评测和训练，即使已关闭数据贡献",
+        isFlatMonthly: true
+      },
+      {
         id: "unorouter-1017-payg",
         faction: "海外计算网关",
         entity: "UnoRouter",
@@ -2390,12 +2495,13 @@
         return;
       }
 
+      const unitPrice = (value, minDigits) => value.toFixed(Math.max(minDigits, (String(value).split(".")[1] || "").length));
       tbody.innerHTML = rankedList.map((p) => {
         const curPrefix = p.currency === "CNY" ? "¥" : "$";
         const star = p.unverified ? "*" : "";
-        const priceIn = p.isFlatMonthly ? "包月/额度" : `${curPrefix}${p.input.toFixed(p.input < 0.05 ? 4 : 3)}${star}`;
-        const priceCache = p.isFlatMonthly ? "—" : `${curPrefix}${p.cache.toFixed(p.cache < 0.01 ? 4 : 3)}${star}`;
-        const priceOut = p.isFlatMonthly ? "—" : `${curPrefix}${p.output.toFixed(3)}${star}`;
+        const priceIn = p.isFlatMonthly ? "包月/额度" : `${curPrefix}${unitPrice(p.input, p.input < 0.05 ? 4 : 3)}${star}`;
+        const priceCache = p.isFlatMonthly ? "—" : `${curPrefix}${unitPrice(p.cache, p.cache < 0.01 ? 4 : 3)}${star}`;
+        const priceOut = p.isFlatMonthly ? "—" : `${curPrefix}${unitPrice(p.output, 3)}${star}`;
 
         const ratioPct = maxBaseline > 0 ? Math.min(100, Math.max(3, (p._calc.usdCost / maxBaseline) * 100)) : 0;
         const zdrBadgeClass = p.zdr === "yes" ? "badge-green" : "badge-amber";
