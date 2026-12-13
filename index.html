@@ -524,6 +524,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-13 (UTC+8) · 1017 路由与周额度：</strong>新增 OpenRouter · ModelRun $20.58、RouterPlus · 50X $22.75、HIPS Certified $53.89、Inworld $93.63（每 1B）；dl.new 免费额度另列，续领待核。同步修正 README 的 Tier 2 重复行与取整。</li>
           <li><strong>2026-12-13 (UTC+8) · 全量复核 + 新增路由：</strong>补全 Vercel AI Gateway（每 30 天送 $5，聚合 25 家固定 1017 路由：Pareto $23.88 / Relace $25.81 / DeepInfra $26.48 / Sail $28.68 / Novita $46.23 等）及 LiteLLM 目录节点（CLF AI Gateway $37.11 / Sarvam $45.67 / ai&amp; $75.60 / Azure AI Foundry $93.63 / Databricks $114.18）；OpenGateway UltraFast 刷新为常规 -30%（$65.54）/ 19:00 KST 后 -50%（$46.81）并纠偏 &gt;256K 三项全 2×；BoostRail 涨价至 $41.68（+42.1%）；OR :batch 降至 $0.035/$0.149；提醒 Perplexity / packet.ai 限免 12-15 到期（剩 2 天）。</li>
           <li><strong>2026-12-12 (UTC+8) · 1017 路由补核：</strong>更新千帆、StreamLake、Pareto 与 Fortytwo，新增 Relace、StepFun、Vercel 的 Morph / Baseten Fast 及 Fortytwo 免费档；单价显示保留原始精度。</li>
           <li><strong>2026-12-12 09:28 (UTC+8) · 补价与分类修正：</strong>补齐 SlashModel（$0.199/$0.004*/$0.793，1B=$61.98*）与 BazaarLink（$0.20/$0.03/$0.40，1B=$64.65）按量单价并移入 Tier 2；补充 Runcrate 1017 免费额度说明。</li>
@@ -1039,7 +1040,7 @@
         zdr: "yes",
         zdrLabel: "🇰🇷 自托管不存正文(称)",
         url: "https://opengateway.ai/models/deepseek/deepseek-v4.1-flash-ultrafast",
-        notes: "12-13调价纠偏：19:00 KST后-50%($46.81/1B)，常规-30%($65.54/1B)；>256K时输入/缓存/输出三项全2×(-50%达$93.63)"
+        notes: "12-13调价纠偏：19:00 KST后-50%($46.82/1B)，常规-30%($65.54/1B)；>256K时输入/缓存/输出三项全2×(-50%达$93.63)"
       },
       {
         id: "moat-offpeak",
@@ -2616,6 +2617,102 @@
         zdrLabel: "✅ 企业托管合规条款",
         url: "https://models.litellm.ai/models/deepseek-v4.1-flash",
         notes: "12-13新增：锁定1017，缓存读写均高($114.18/1B)"
+      },
+      {
+        id: "or-modelrun",
+        faction: "海外主流聚合",
+        entity: "OpenRouter, Inc.",
+        supply: "OpenRouter → ModelRun (Modular)",
+        name: "OpenRouter · ModelRun (Modular)",
+        category: "tier1",
+        currency: "USD",
+        input: 0.055,
+        cache: 0.001,
+        output: 0.290,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 供应商标零留存，需核路由",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "12-13新增：固定 1017 标准按量，不含充值费；可用 provider.zdr: true 强制路由"
+      },
+      {
+        id: "routerplus-50x",
+        faction: "海外多模型统一路由",
+        entity: "EVO HQ Inc",
+        supply: "RouterPlus → 50X",
+        name: "RouterPlus · 50X",
+        category: "tier2",
+        currency: "USD",
+        input: 0.076,
+        cache: 0.0015,
+        output: 0.285,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 非专属端点默认留存最长 30 天",
+        url: "https://routerplus.com/models/deepseek/deepseek-v4.1-flash-1017/",
+        notes: "12-13新增：1017 需用 provider.only 锁定 50X；默认首选 Nebius，报价不同。组织可退出请求日志"
+      },
+      {
+        id: "hips-certified",
+        faction: "海外撮合市场",
+        entity: "HIPS Payment Group Limited",
+        supply: "HIPS Certified 算力池",
+        name: "HIPS · Certified (受邀团队)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.098,
+        cache: 0.0112,
+        output: 0.700,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 普通推理不记正文，主动保存另计",
+        url: "https://hips.com/inference/models/deepseek/pricing",
+        notes: "12-13新增：deepseek-v4.1-flash-1017 按量，限受邀团队，无 Batch；目录修订号 916"
+      },
+      {
+        id: "inworld-1017",
+        faction: "海外推理云",
+        entity: "Theai, Inc.",
+        supply: "Inworld 固定版本直连",
+        name: "Inworld · 1017 直连",
+        category: "tier3",
+        currency: "USD",
+        input: 0.300,
+        cache: 0.006,
+        output: 1.200,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 仅 Inworld 托管模型可配 ZDR",
+        url: "https://inworld.ai/models/inworld-models-deepseek-v4-1-flash-1017",
+        notes: "12-13新增：inworld/models/deepseek-v4.1-flash-1017，上下文 524.3K，最大输出 131.1K；Developer 及以上可自助配置 ZDR，不含第三方转发"
+      },
+      {
+        id: "dl-new-free",
+        faction: "客户端与宿主工具",
+        entity: "Directionally Local Inc.",
+        supply: "dl.new 托管 Flash，未锁 1017",
+        name: "dl.new · Flash 周额度 (待核)",
+        category: "free",
+        currency: "USD",
+        input: 0,
+        cache: 0,
+        output: 0,
+        monthlyFee: 0,
+        isFlatMonthly: true,
+        isOpenRouter: false,
+        unverified: true,
+        zdr: "caution",
+        zdrLabel: "⚠️ 留存会话摘要，上游另计",
+        url: "https://dl.new/pricing",
+        notes: "12-13：定价页列每周 10M（按 95.5% 缓存占比），周一北京时间 08:00 重置；默认负载约 3.95M。条款仍写一次性试用，续领以账户为准，不计首轮加赠"
       },
       {
         id: "vercel-free-5usd",
