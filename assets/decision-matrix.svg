@@ -118,8 +118,8 @@
     <text x="54" y="34" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">零成本尝鲜 · 低频备用兜底</text>
     <rect x="316" y="18" width="92" height="22" rx="11" fill="#500724" stroke="#f472b6" stroke-width="0.9" />
     <text x="362" y="33" fill="#fbcfe8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$0 免费额度</text>
-    <text x="16" y="68" fill="#f472b6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：Perplexity / Vercel AI / Numes</text>
-    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Perplexity &amp; packet.ai 12-15 免费到期（剩 2 天）</text>
-    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Vercel AI Gateway 每 30 天送 $5；Numes :free 不回退付费</text>
+    <text x="16" y="68" fill="#f472b6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：OrcaRouter Free / Helve / Numes</text>
+    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• OrcaRouter Free (1M+ZDR) 接棒 12-15 到期 Perplexity/packet.ai</text>
+    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Helve 免绑卡送$1；BazaarLink 10 RPM；Numes :free 不扣费</text>
   </g>
 </svg>
