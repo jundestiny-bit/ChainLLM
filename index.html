@@ -333,7 +333,7 @@
         <h1 class="brand-title">
           ⚡ ChainLLM · DeepSeek V4.1 Flash 1017 性价比雷达
           <span class="badge badge-blue">1M Context</span>
-          <span class="badge badge-green">核查更新 2026-12-14 09:30 UTC+8</span>
+          <span class="badge badge-green">核查更新 2026-12-14 13:53 UTC+8</span>
         </h1>
         <p class="brand-sub">
           基于固定快照 <code>DeepSeek V4.1 Flash 1017</code>（官方别名 <code>deepseek-flash</code>），合并核验全网超低价节点、国内云渠道与官方标准对照组。
@@ -462,6 +462,7 @@
         </div>
         <ul style="margin:0;padding-left:18px;font-size:0.88rem;display:flex;flex-direction:column;gap:8px;">
           <li><strong>亚太白天峰谷陷阱：</strong>DeepSeek 官方与 Command MOAT 在工作日北京时间 <code>09:00–12:00</code>、<code>14:00–18:00</code> 翻倍；白天主力Coding建议选 <strong>OpenScale（24h 恒定 $0.06/$0.24）</strong>。</li>
+          <li><strong>腾讯云通用 Token Plan 个人版：</strong><code>deepseek-v4.1-flash-1017</code> <a href="https://cloud.tencent.com/document/product/1823/140042">限时 3 折</a>至北京时间 2026-12-15 12:00，跨活动按请求发起时间。默认负载下每 1B 闲时 / 高峰扣 1,872.6 / 3,745.2 积分，之后按<a href="https://cloud.tencent.com/document/product/1823/133811">刊例价</a>扣 6,242 / 12,484 积分；非现金报价，不适用于原厂直供 <code>deepseek/deepseek-flash</code>。</li>
           <li><strong>&gt;256K 长上下文三项全翻倍：</strong>OpenGateway UltraFast 官网明确 &gt;256K 时输入、缓存读取、输出<strong>三项全部 2×</strong>（-50% 达 $93.63/1B、-30% 达 $131.08/1B）；Eco 是否适用尚待核；超长仓库连续重构优先 OpenScale。</li>
           <li><strong>低输入+高缓存/输出陷阱：</strong>如 Wafer（输入 $0.036 但缓存 $0.010、输出 $0.500），多轮 Agent 下成本反超 OpenScale。</li>
           <li><strong>$39 包月盈亏线：</strong>OpenScale Unlimited Lite 对比自家按量约 <strong>1.92B/月</strong>，对比 Eco ≤256K 约 <strong>4.17B/月</strong>（限单人单 Agent，不含 Batch）。</li>
@@ -524,6 +525,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-14 13:53 (UTC+8) · 1017 路由与积分优惠：</strong>补 OR 的 Fireworks Flex / Ultrafast、Modal Fast、Together Fast 和 Vercel 的 Inference.net；更新 OR 6 个节点及 Vercel Relace（缓存读 $0.006/M，$29.23/1B）。腾讯云个人版积分另列，不计入现金排名。</li>
           <li><strong>2026-12-14 09:30 (UTC+8) · 全量刷新 + CoralBricks 订阅：</strong>NagaAI (1017) 地板下探至 $0.010/$0.0005/$0.100（$6.38/1B，-93.2%）；MartLLM 地板回弹至 $12.48/1B；50X AI 调价为分时自服务（谷 $22.75 / 峰 $44.22，取消缓存 * 估算并移入 Tier 2）；OpenGateway Eco 官网确认 &gt;256K 全单 2×；Vercel · Relace 实查缓存读 $0.002/M（$25.81/1B）；CoralBricks 上线 $9.99/月个人无限订阅；补录 OpenRouter 1017 19 条路由与 LiteLLM/Bifrost 8 个节点；Perplexity / packet.ai 限免进入最后 2 天（12-15 止）。</li>
           <li><strong>2026-12-13 23:00 (UTC+8) · 新锐中转与免费兜底：</strong>新增 UplinkSwitch（1017 $15.25*–$19.22*/1B，2× 月包等效 ~$7.63*–$9.61*/1B）、OR 百度千帆非 1017（$15.54/1B）、CoralBricks value（FP4 $29.45*/1B，$5+$5 赠金）、OrcaRouter Free（$0 / 1M / ZDR / 限流 429 不扣费）及 Helve（免绑卡 $1 试用金）；补录 OR（Particle AI / CoreWeave）、W&amp;B、ResetData、SCX.ai、GMI Cloud 1017 与 EmpirioLabs 1017。</li>
           <li><strong>2026-12-13 22:07 (UTC+8) · 1017 路由与免费资格：</strong>补录 Together 直连 Spot / US-only / Fast、OpenRouter 的 PrimaLabs / River / Relace Prime / Together Spot 以及 Vercel 的 Fireworks Ultrafast。更正 Vercel：1017 标准、Fast、Ultrafast 均不适用 $5 赠额；Relace 缓存读 $0.006/M，每 1B 由 $25.81 修正为 $29.23。Cache Hit 是缓存命中率，不是在线率；总部不等于推理地点。</li>
@@ -1011,20 +1013,20 @@
         id: "or-streamlake",
         faction: "海外主流聚合",
         entity: "OpenRouter, Inc. (底: StreamLake)",
-        supply: "OR 聚合限时折扣节点",
-        name: "OpenRouter · StreamLake (75% off)",
+        supply: "OpenRouter 1017 路由报价快照",
+        name: "OpenRouter · StreamLake (65% off)",
         category: "tier2",
         currency: "USD",
-        input: 0.075,
-        cache: 0.0015,
-        output: 0.300,
+        input: 0.105,
+        cache: 0.0021,
+        output: 0.42,
         monthlyFee: 0,
         isOpenRouter: true,
         unverified: false,
         zdr: "caution",
-        zdrLabel: "⚠️ 安全审核未完成",
+        zdrLabel: "⚠️ Provisional，安全审核未完成",
         url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        notes: "12-12 显示 75% off；Provisional，仅在隐私设置允许临时供应商时可路由"
+        notes: "12-14 复核：65% off；仅允许临时供应商时可用。12-12 的 75% off 为历史报价；未计 OR 充值费"
       },
       {
         id: "og-ultrafast-promo",
@@ -1165,20 +1167,20 @@
         id: "or-qianfan",
         faction: "海外主流聚合",
         entity: "OpenRouter, Inc. (底: 百度智能云千帆)",
-        supply: "OR 聚合百度云节点，非 ZDR",
-        name: "OpenRouter · 百度千帆 (72% off)",
-        category: "tier2",
+        supply: "OpenRouter 1017 路由报价快照",
+        name: "OpenRouter · 百度千帆 (1017)",
+        category: "tier3",
         currency: "USD",
-        input: 0.0798,
-        cache: 0.00171,
-        output: 0.3221,
+        input: 0.28,
+        cache: 0.006,
+        output: 1.13,
         monthlyFee: 0,
         isOpenRouter: true,
         unverified: false,
         zdr: "caution",
         zdrLabel: "❌ 非 ZDR（留存日志）",
         url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        notes: "12-12 显示 72% off，非 ZDR；结束时间未公布"
+        notes: "12-14 复核：本次未见折扣；12-10 的 $30.79、12-12 的 $25.15 为历史快照；未计 OR 充值费"
       },
       {
         id: "vercel-morph",
@@ -2359,12 +2361,12 @@
         id: "vercel-relace",
         faction: "海外云与网关聚合",
         entity: "Vercel, Inc. (底: Relace)",
-        supply: "Vercel AI Gateway 聚合路由",
+        supply: "Vercel AI Gateway 1017 路由报价快照",
         name: "Vercel AI Gateway · Relace",
         category: "tier2",
         currency: "USD",
         input: 0.080,
-        cache: 0.002,
+        cache: 0.006,
         output: 0.330,
         monthlyFee: 0,
         isOpenRouter: false,
@@ -2372,7 +2374,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ ZDR 依上游条款",
         url: "https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1017",
-        notes: "12-14回调：固定 1017，实查缓存读 $0.002/M（$25.81/1B），不支持免费额度"
+        notes: "12-14 复核：缓存读本次显示 $0.006/M，早间 $0.002/M 为另一时点；不适用 $5 赠额"
       },
       {
         id: "vercel-deepinfra",
@@ -3142,20 +3144,20 @@
         id: "or-alibaba-1017",
         faction: "海外主流聚合商",
         entity: "OpenRouter, Inc. (底: Alibaba Cloud Int.)",
-        supply: "OpenRouter 1017 路由 (148 tok/s)",
+        supply: "OpenRouter 1017 路由报价快照",
         name: "OpenRouter · Alibaba Cloud Int. (1017)",
         category: "tier2",
         currency: "USD",
-        input: 0.0846,
-        cache: 0.0018,
-        output: 0.339,
+        input: 0.1698,
+        cache: 0.0036,
+        output: 0.6786,
         monthlyFee: 0,
         isOpenRouter: true,
         unverified: false,
         zdr: "caution",
         zdrLabel: "⚠️ 节点 ZDR 待核",
         url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        notes: "12-14新增：锁定1017，0.69s/148 tok/s/99.88%(未计OR 5.5%充值费)"
+        notes: "12-14 复核：按页面当前报价，非全天固定价；未计 OR 充值费"
       },
       {
         id: "or-particle-1017",
@@ -3256,20 +3258,20 @@
         id: "or-inferencenet-1017",
         faction: "海外主流聚合商",
         entity: "OpenRouter, Inc. (底: inference.net)",
-        supply: "OpenRouter 1017 路由 (169 tok/s)",
+        supply: "OpenRouter 1017 路由报价快照",
         name: "OpenRouter · inference.net (1017)",
         category: "tier2",
         currency: "USD",
-        input: 0.080,
-        cache: 0.008,
-        output: 0.635,
+        input: 0.088,
+        cache: 0.009,
+        output: 0.698,
         monthlyFee: 0,
         isOpenRouter: true,
         unverified: false,
         zdr: "caution",
         zdrLabel: "⚠️ 节点 ZDR 待核",
         url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        notes: "12-14新增：锁定1017，0.24s/165–169 tok/s，缓存读略高于直连$0.007"
+        notes: "12-14 复核：两条同价记录合并列示；不是直连或 Vercel 报价；未计 OR 充值费"
       },
       {
         id: "or-venice-1017",
@@ -3389,20 +3391,20 @@
         id: "or-doubleword-1017",
         faction: "海外主流聚合商",
         entity: "OpenRouter, Inc. (底: Doubleword)",
-        supply: "OpenRouter 1017 路由 (221 tok/s)",
+        supply: "OpenRouter 1017 路由报价快照",
         name: "OpenRouter · Doubleword (1017)",
-        category: "tier2",
+        category: "tier3",
         currency: "USD",
-        input: 0.200,
-        cache: 0.004,
-        output: 0.800,
+        input: 0.29,
+        cache: 0.0058,
+        output: 1.16,
         monthlyFee: 0,
         isOpenRouter: true,
         unverified: false,
         zdr: "caution",
         zdrLabel: "⚠️ 节点 ZDR 待核",
         url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        notes: "12-14新增：锁定1017，0.38s/221 tok/s/99.97%(未计OR 5.5%充值费)"
+        notes: "12-14 复核：按标准路由报价；未计 OR 充值费"
       },
       {
         id: "or-crusoe-1017",
@@ -3446,20 +3448,115 @@
         id: "or-baseten-1017",
         faction: "海外主流聚合商",
         entity: "OpenRouter, Inc. (底: Baseten 标准)",
-        supply: "OpenRouter 1017 路由 (210 tok/s)",
+        supply: "OpenRouter 1017 路由报价快照",
         name: "OpenRouter · Baseten (1017)",
-        category: "tier2",
+        category: "tier3",
         currency: "USD",
-        input: 0.231,
-        cache: 0.0054,
-        output: 0.924,
+        input: 0.3,
+        cache: 0.007,
+        output: 1.2,
         monthlyFee: 0,
         isOpenRouter: true,
         unverified: false,
         zdr: "caution",
         zdrLabel: "⚠️ 节点 ZDR 待核",
         url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        notes: "12-14新增：锁定1017，0.40s/210 tok/s/100%(未计OR 5.5%充值费)"
+        notes: "12-14 复核：不含 Fast 节点；未计 OR 充值费"
+      },
+      {
+        id: "or-fireworks-flex-1017",
+        faction: "海外主流聚合商",
+        entity: "OpenRouter, Inc. (底: Fireworks Flex)",
+        supply: "OpenRouter 1017 路由报价快照",
+        name: "OpenRouter · Fireworks Flex (1017)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.15,
+        cache: 0.003,
+        output: 0.6,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 节点 ZDR 待核",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "12-14 复核：用 service_tier 选 Flex，区别于 Fireworks Spot Flex（$23.41/1B）；未计 OR 充值费"
+      },
+      {
+        id: "or-fireworks-ultrafast-1017",
+        faction: "海外主流聚合商",
+        entity: "OpenRouter, Inc. (底: Fireworks Ultrafast)",
+        supply: "OpenRouter 1017 路由报价快照",
+        name: "OpenRouter · Fireworks Ultrafast (1017)",
+        category: "tier3",
+        currency: "USD",
+        input: 1.2,
+        cache: 0.024,
+        output: 4.8,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 节点 ZDR 待核",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "12-14 复核：用 service_tier 选 Ultrafast，非 Vercel 或直连；未计 OR 充值费"
+      },
+      {
+        id: "or-modal-fast-1017",
+        faction: "海外主流聚合商",
+        entity: "OpenRouter, Inc. (底: Modal Fast)",
+        supply: "OpenRouter 1017 路由报价快照",
+        name: "OpenRouter · Modal Fast (1017)",
+        category: "tier3",
+        currency: "USD",
+        input: 0.5,
+        cache: 0.01,
+        output: 2,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 节点 ZDR 待核",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "12-14 复核：非 Modal 标准档（$78.03/1B）；未计 OR 充值费"
+      },
+      {
+        id: "or-together-fast-1017",
+        faction: "海外主流聚合商",
+        entity: "OpenRouter, Inc. (底: Together Fast)",
+        supply: "OpenRouter 1017 路由报价快照",
+        name: "OpenRouter · Together Fast (1017)",
+        category: "tier3",
+        currency: "USD",
+        input: 0.6,
+        cache: 0.012,
+        output: 2.4,
+        monthlyFee: 0,
+        isOpenRouter: true,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 节点 ZDR 待核",
+        url: "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+        notes: "12-14 复核：与 Together 直连 Fast 分列，不套用直连数据条款；未计 OR 充值费"
+      },
+      {
+        id: "vercel-inferencenet-1017",
+        faction: "海外云与网关聚合",
+        entity: "Vercel, Inc. (底: Inference.net)",
+        supply: "Vercel AI Gateway 1017 路由报价快照",
+        name: "Vercel AI Gateway · Inference.net (1017)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.08,
+        cache: 0.007,
+        output: 0.64,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "❌ 页面标示非 ZDR",
+        url: "https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1017",
+        notes: "12-14 复核：262K 上下文、131K 最大输出；按网关显示精度估算，不适用 $5 赠额"
       },
       {
         id: "or-modal-1017",
