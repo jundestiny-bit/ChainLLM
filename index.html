@@ -333,7 +333,7 @@
         <h1 class="brand-title">
           ⚡ ChainLLM · DeepSeek V4.1 Flash 1017 性价比雷达
           <span class="badge badge-blue">1M Context</span>
-          <span class="badge badge-green">核查更新 2026-12-14 13:53 UTC+8</span>
+          <span class="badge badge-green">核查更新 2026-12-14 17:45 UTC+8</span>
         </h1>
         <p class="brand-sub">
           基于固定快照 <code>DeepSeek V4.1 Flash 1017</code>（官方别名 <code>deepseek-flash</code>），合并核验全网超低价节点、国内云渠道与官方标准对照组。
@@ -525,6 +525,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-14 17:45 (UTC+8) · 新增独立中转与免费层：</strong>新增 AI/ML API（1017 $21.07/1B，另设 ZDR 去审查专版）、TokenRouter (.com 1017-free $0 + ZDR / 付费 $46.81)、APInex（1017 免绑卡 15 RPM）、SandBase（免绑卡 30 RPM）、Freebuff（免费客户端 ⚠️ 强隐私警示）及 Oathbreaker（1017 去审查 $140.75/1B）；同步 Kado（日 1,000 次或 2M 有效 tokens 全量 1017）、Doubleword 直连（Batch $31.15 / Async $43.95 / RT $52.80）与 LLM Gateway（Sciforium $62.42 + DevPass 2× 月包）。</li>
           <li><strong>2026-12-14 13:53 (UTC+8) · 1017 路由与积分优惠：</strong>补 OR 的 Fireworks Flex / Ultrafast、Modal Fast、Together Fast 和 Vercel 的 Inference.net；更新 OR 6 个节点及 Vercel Relace（缓存读 $0.006/M，$29.23/1B）。腾讯云个人版积分另列，不计入现金排名。</li>
           <li><strong>2026-12-14 09:30 (UTC+8) · 全量刷新 + CoralBricks 订阅：</strong>NagaAI (1017) 地板下探至 $0.010/$0.0005/$0.100（$6.38/1B，-93.2%）；MartLLM 地板回弹至 $12.48/1B；50X AI 调价为分时自服务（谷 $22.75 / 峰 $44.22，取消缓存 * 估算并移入 Tier 2）；OpenGateway Eco 官网确认 &gt;256K 全单 2×；Vercel · Relace 实查缓存读 $0.002/M（$25.81/1B）；CoralBricks 上线 $9.99/月个人无限订阅；补录 OpenRouter 1017 19 条路由与 LiteLLM/Bifrost 8 个节点；Perplexity / packet.ai 限免进入最后 2 天（12-15 止）。</li>
           <li><strong>2026-12-13 23:00 (UTC+8) · 新锐中转与免费兜底：</strong>新增 UplinkSwitch（1017 $15.25*–$19.22*/1B，2× 月包等效 ~$7.63*–$9.61*/1B）、OR 百度千帆非 1017（$15.54/1B）、CoralBricks value（FP4 $29.45*/1B，$5+$5 赠金）、OrcaRouter Free（$0 / 1M / ZDR / 限流 429 不扣费）及 Helve（免绑卡 $1 试用金）；补录 OR（Particle AI / CoreWeave）、W&amp;B、ResetData、SCX.ai、GMI Cloud 1017 与 EmpirioLabs 1017。</li>
@@ -1915,7 +1916,7 @@
         zdr: "caution",
         zdrLabel: "❌ 含赞助注入，非 ZDR",
         url: "https://kado.so/",
-        notes: "12-07新增：Managed Free $0但含品牌赞助上下文注入（非ZDR）；另支持BYOK透传"
+        notes: "12-12升级：Managed Free 每日1,000次或2M有效tokens全量1017(高缓存实测10–12M/天)；含上下文赞助注入，非ZDR"
       },
       {
         id: "experiential-labs",
@@ -3728,6 +3729,200 @@
         zdrLabel: "⚠️ 待确认",
         url: "https://models.litellm.ai/models/deepseek-v4.1-flash",
         notes: "12-14新增：1M上下文($126.55/1B)"
+      },
+      {
+        id: "aimlapi-1017",
+        faction: "海外商业网关",
+        entity: "Boiler Labs FZ-LLC / AIMLAPI OÜ",
+        supply: "aimlapi.com 直连 1017 节点 (卡$20/币$15起充)",
+        name: "AI/ML API (1017)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.0675,
+        cache: 0.00135,
+        output: 0.270,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 依 GDPR/PDPL (去审查版ZDR)",
+        url: "https://aimlapi.com/models/deepseek-v4-1-flash-1017",
+        notes: "12-14新增：deepseek/deepseek-v4.1-flash 标明路由至1017，卡$20/币$15起充；另设ZDR去审查版($33.65–$63.05)"
+      },
+      {
+        id: "aimlapi-uncensored",
+        faction: "海外商业网关",
+        entity: "Boiler Labs FZ-LLC / AIMLAPI OÜ",
+        supply: "独立 GPU 托管 1017 去审查权重",
+        name: "AI/ML API (Uncensored · ZDR)",
+        category: "uncensored",
+        currency: "USD",
+        input: 0.080,
+        cache: 0.010,
+        output: 0.350,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: true,
+        zdr: "yes",
+        zdrLabel: "✅ 明确声明 ZDR",
+        url: "https://aimlapi.com/models/deepseek-v4-1-flash-1017",
+        notes: "12-14新增：12-08/12-09 价区 $33.65–$63.05/1B，结账前实测"
+      },
+      {
+        id: "tokenrouter-com-free",
+        faction: "海外自托管网关",
+        entity: "TokenRouter (tokenrouter.com)",
+        supply: "自托管 1017 免费节点 (与 .io 不同实体)",
+        name: "TokenRouter.com (1017-free · ZDR)",
+        category: "free",
+        currency: "USD",
+        input: 0,
+        cache: 0,
+        output: 0,
+        monthlyFee: 0,
+        isFlatMonthly: true,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ Zero-Retention (ZDR)",
+        url: "https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017-free/",
+        notes: "12-14新增：锁定1017-free，$0免费+首页声明ZDR；付费5折$46.81/1B(Stripe 0手续费)"
+      },
+      {
+        id: "tokenrouter-com-paid",
+        faction: "海外自托管网关",
+        entity: "TokenRouter (tokenrouter.com)",
+        supply: "50% off 付费路由 (Stripe 0 手续费)",
+        name: "TokenRouter.com (50% off · ZDR)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.150,
+        cache: 0.003,
+        output: 0.600,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ Zero-Retention (ZDR)",
+        url: "https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017-free/",
+        notes: "12-14新增：支持充8送2活动，与 tokenrouter.io 为不同实体"
+      },
+      {
+        id: "apinex-free",
+        faction: "海外多模型网关",
+        entity: "APInex (apinex.bond)",
+        supply: "免绑卡 15 RPM (签到) / ≥$7 解锁 25M/天",
+        name: "APInex (1017 · 15 RPM 免费)",
+        category: "free",
+        currency: "USD",
+        input: 0,
+        cache: 0,
+        output: 0,
+        monthlyFee: 0,
+        isFlatMonthly: true,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ ZDR 未核实",
+        url: "https://apinex.bond/models/free-deepseek-v4-1-flash",
+        notes: "12-14新增：free/deepseek-v4.1-flash(标明1017)，免绑卡15 RPM(每日签到)，充≥$7解锁25M/天免签到"
+      },
+      {
+        id: "sandbase-free",
+        faction: "海外多模型网关",
+        entity: "SandBase (sandbase.ai)",
+        supply: "免绑卡 30 RPM (充$10升60 RPM)",
+        name: "SandBase (30 RPM 免费层)",
+        category: "free",
+        currency: "USD",
+        input: 0,
+        cache: 0,
+        output: 0,
+        monthlyFee: 0,
+        isFlatMonthly: true,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 未见 ZDR 声明",
+        url: "https://www.sandbase.ai/models/deepseek/deepseek-v4.1-flash-free",
+        notes: "12-14新增：deepseek/deepseek-v4.1-flash:free(非1017后缀)，1M上下文；付费$0.30/$1.00"
+      },
+      {
+        id: "freebuff-client",
+        faction: "海外客户端工具",
+        entity: "Freebuff (freebuff.com)",
+        supply: "广告资助免费无限 Coding Agent 客户端 (无 API)",
+        name: "Freebuff (免费无限客户端 · 强隐私警示)",
+        category: "free",
+        currency: "USD",
+        input: 0,
+        cache: 0,
+        output: 0,
+        monthlyFee: 0,
+        isFlatMonthly: true,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "no",
+        zdrLabel: "❌ 采集数据用于广告/训练/出售",
+        url: "https://freebuff.com/",
+        notes: "12-14新增：仅限CLI/Desktop/Web无外部API；明确采集消息/代码用于广告与AI训练并可售予第三方"
+      },
+      {
+        id: "oathbreaker-uncensored",
+        faction: "海外去审查专版",
+        entity: "Oathbreaker AI (oathbreaker.ai)",
+        supply: "1017 Abliterated 去审查 (131K / 仅文本)",
+        name: "Oathbreaker (1017 · Abliterated)",
+        category: "uncensored",
+        currency: "USD",
+        input: 0.400,
+        cache: 0.050,
+        output: 1.200,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 条款待核实",
+        url: "https://huggingface.co/blog/Oathbreaker-AI/uncensored-deepseek-api",
+        notes: "12-14新增：$5起充，131K上下文/仅文本，0%拒答($140.75/1B)"
+      },
+      {
+        id: "doubleword-direct",
+        faction: "海外推理云",
+        entity: "Doubleword (api.doubleword.ai)",
+        supply: "直连 1017 (Batch 24h / Async / Realtime)",
+        name: "Doubleword 直连 (1017 · Batch/RT)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.080,
+        cache: 0.010,
+        output: 0.300,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "caution",
+        zdrLabel: "⚠️ 依直连隐私条款",
+        url: "https://api.doubleword.ai/",
+        notes: "12-14新增：Batch $31.15 / Async $43.95 / Realtime $52.80/1B，均低于OR路由($62.42)"
+      },
+      {
+        id: "llmgateway-sciforium",
+        faction: "海外商业网关",
+        entity: "LLM Gateway (llmgateway.io)",
+        supply: "Sciforium 1017 路由 + DevPass 2× 月包",
+        name: "LLM Gateway · Sciforium (1017)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.200,
+        cache: 0.004,
+        output: 0.800,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ 声明不训练不留存正文",
+        url: "https://llmgateway.io/",
+        notes: "12-14新增：$62.42/1B；另上线DevPass 2×月包(Lite $29→$58 / Pro $79→$158 / Max $179→$358)"
       }
     ];
 
