@@ -38,7 +38,7 @@
 | **重度单 Agent · 月耗 `≥ 4B`**<br>全天候挂机、长上下文连续调试 | **OpenScale Unlimited Lite** *(或 **CoralBricks**)* | **`$39.00 / 月`** *(或 **`$9.99/月`**)* | `OpenScale` 首周 `$8` 后 `$39/月`（无 5h/7d 限流，拐点 `1.92B`）；**CoralBricks** `12-14` 上线 `$9.99/月` 个人无限订阅（`91 tok/s`，未独立审计 ZDR）。 |
 | **国内直连 / 企业合规 / SLA**<br>需要人民币发票、免出海、大厂保障 | **DeepSeek 官方（闲时）** / **火山引擎方舟**<br>或 **硅基流动 / 腾讯云 TokenHub** | **`¥312.10`** *(闲时)*<br>火山经济档约 8 折 | 法定节假日与夜间/周末全天闲时（`¥1 / ¥0.02 / ¥4`）；`阿里云百炼` 22:00–08:00 限时 5 折 Credits；合资格新客首购见下表。 |
 | **强隐私敏感源码（ZDR 刚需）**<br>禁止请求正文落盘或用于模型训练 | **OpenScale（开启账户 ZDR）** / **50X AI** *(谷)*<br>或 **Engy 直连** / **Straitly** / **Entrim** *(欧盟)* | **`$20.27 ~ $28.09`**<br>*(Entrim `$63.28`)* | `OpenScale` 开启 ZDR 后 Chat 不存正文；`50X AI`（谷 `$22.75`）承诺零留存；`Straitly` 默认开启 ZDR（`$5` 起充）；`Entrim` 欧盟默认内存 ZDR；**避开** `Chutes`（非 TEE）。 |
-| **零成本体验 / 低频备用兜底** | **OrcaRouter Free** *(ZDR · 1M)* / **Helve** *(送$1)*<br>或 **Perplexity** / **packet.ai** *(12-15 止)* / **BazaarLink** | **`$0` / 体验额度** | `OrcaRouter Free`（1M 上下文 + ZDR，达限 `429` 不扣费）可接棒 `12-15` 到期的 `Perplexity`/`packet.ai`；`Helve` 免绑卡送 `$1`；`BazaarLink` `10 RPM`；`Numes :free` `503` 不扣费。 |
+| **零成本体验 / 低频备用兜底** | **OrcaRouter Free** *(1017·ZDR)* / **TokenRouter.com** *(1017·ZDR)*<br>或 **APInex** *(15 RPM)* / **SandBase** *(30 RPM)* / **Helve** | **`$0` / 体验额度** | `OrcaRouter Free` 与 `TokenRouter.com` 均支持 `1017` + **ZDR**，接棒 `12-15` 到期的 `Perplexity`/`packet.ai`；`APInex` `15 RPM` / `SandBase` `30 RPM` 免绑卡；`Helve` 送 `$1`。 |
 
 ---
 
@@ -124,7 +124,7 @@
 | 🆕 **OpenRouter · StepFun** | `$0.075` | `$0.0015` | `$0.300` | **`$23.41`** *(未计充值费)* | [12-12 路由表](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)：`75% off`，截止时间未公布 | ⚠️ 节点 ZDR 待确认 |
 
 <details>
-<summary><b>📂 展开 Tier 2 其余 65 个节点（第 11–75 名）</b></summary>
+<summary><b>📂 展开 Tier 2 其余 66 个节点（第 11–76 名）</b></summary>
 
 | 平台 / 路由节点 | 未命中输入 | 缓存读取 | 输出 | 1B 成本 | 时段 / 版本 / 费用规则 | ZDR 与数据处理状态 |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
@@ -165,8 +165,8 @@
 | 🆕 **Vercel AI Gateway · Inference.net** | `$0.080` | `$0.007` | `$0.640` | **`≈$45.59`** | [Vercel 1017](https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1017)：262K 上下文、131K 最大输出；按网关显示精度估算，不适用 `$5` 赠额 | ❌ 页面标示非 ZDR |
 | 🆕 **Sarvam** *(`sarvam/deepseekv4.1-flash-1017`)* | `$0.1489` | `$0.00266` | `$0.5851` | **`$45.67`** | **`12-13` 新增**：[LiteLLM 目录](https://models.litellm.ai/models/deepseekv4.1-flash)；锁定 `1017`，1M 上下文 | ⚠️ ZDR 待核 |
 | 🆕 **Vercel AI Gateway · Novita (51% off)** | `$0.150` | `$0.0029` | `$0.590` | **`$46.23`** | **`12-13` 新增**：锁定 `1017`（fp8），不支持免费额度 | ⚠️ ZDR 依上游条款 |
-| **OpenGateway · UltraFast** *(-50% / -30% 分时)* | `$0.150` / `$0.210` | `$0.003` / `$0.0042` | `$0.600` / `$0.840` | **`$46.82`** / `$65.54` | **`12-13` 调价纠偏**：常规 **`-30%`**（`$65.54`），`19:00 KST` 后 **`-50%`**（`$46.82`）；**`>256K` 时输入、缓存、输出三项全 2×**（`-50%` 达 `$93.63`，`-30%` 达 `$131.08`） | 🇰🇷 自托管政策同 Eco |
 | 🆕 **TokenRouter (`tokenrouter.com`)** *(5 折付费)* | `$0.150` | `$0.003` | `$0.600` | **`$46.81`** | **`12-14` 新增**：Stripe 0 手续费，另提供 `1017-free` 自托管免费节点；与 `.io` 为不同实体 | ✅ 首页声明 **Zero-Retention (ZDR)** |
+| **OpenGateway · UltraFast** *(-50% / -30% 分时)* | `$0.150` / `$0.210` | `$0.003` / `$0.0042` | `$0.600` / `$0.840` | **`$46.82`** / `$65.54` | **`12-13` 调价纠偏**：常规 **`-30%`**（`$65.54`），`19:00 KST` 后 **`-50%`**（`$46.82`）；**`>256K` 时输入、缓存、输出三项全 2×**（`-50%` 达 `$93.63`，`-30%` 达 `$131.08`） | 🇰🇷 自托管政策同 Eco |
 | 🆕 **OpenRouter · Fireworks Flex** | `$0.150` | `$0.003` | `$0.600` | **`$46.82`** *(未计充值费)* | [OR 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)：用 `service_tier` 选 Flex，区别于 Fireworks Spot Flex（`$23.41/1B`） | ⚠️ 节点 ZDR 待核 |
 | 🆕 **APIMaster** *(`apimaster.ai` · $1起充)* | `$0.1575` | `$0.003*` | `$0.630` | **`$49.03*`** | **`12-12` 新增**：`deepseek-flash` 无月费 `$1` 起充（卡/PayPal/USDT/epay）；另含 MiniMax M4 4.5 折 | ⚠️ 隐私政策称不长期留存正文、不训练，端到端 ZDR 未独立审计 |
 | **OpenRouter · inference.net** | `$0.088` | `$0.009` | `$0.698` | **`$50.96`** *(未计充值费)* | [OR 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)：两条同价记录合并列示；不是直连或 Vercel 报价 | ⚠️ 节点 ZDR 待核 |
