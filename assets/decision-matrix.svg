@@ -44,12 +44,12 @@
     <text x="54" y="34" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">极客个人 · 月耗 &lt; 1B–4B</text>
     <!-- Price Pill -->
     <rect x="304" y="18" width="104" height="22" rx="11" fill="#064e3b" stroke="#10b981" stroke-width="0.9" />
-    <text x="356" y="33" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$6.38–$12.48</text>
+    <text x="356" y="33" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$6.38–$13.57</text>
     <!-- Recommendation -->
     <text x="16" y="68" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：NagaAI / Eco / SrotGateway</text>
     <!-- Detail -->
     <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• NagaAI 12-14 下探至 $6.38；Eco 常驻 1 折(&gt;256K 2×)</text>
-    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• MartLLM 回弹至 $12.48；SrotGateway 为 Fast 通道</text>
+    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• MartLLM 回弹至 $13.57；SrotGateway 为 Fast 通道</text>
   </g>
 
   <!-- Card 2 (Row 1 Col 2): 重度单 Agent >= 4B -->
@@ -106,7 +106,7 @@
     <text x="358" y="33" fill="#99f6e4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">¥312.10/1B</text>
     <text x="16" y="68" fill="#2dd4bf" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：DeepSeek 官方闲时 / 火山 / 硅基</text>
     <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• 夜间、周末及法定节假日全天闲时半价（¥1 / ¥0.02 / ¥4）</text>
-    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• 百炼 22:00–08:00 5折 Credits（¥19.5 新客优惠已到期）</text>
+    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• 百炼 22:00–08:00 5折 Credits（新客首购 ¥19.5 至 2027-01-01）</text>
   </g>
 
   <!-- Card 6 (Row 3 Col 2): 零成本尝鲜 & 备用兜底 -->
