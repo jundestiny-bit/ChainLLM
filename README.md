@@ -10,7 +10,7 @@
 [![Live Demo](https://img.shields.io/badge/GitHub%20Pages-交互式成本计算器-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 [![License](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](https://github.com/jundestiny-bit/ChainLLM)
 
-[🎯 30 秒选型](#-30-秒快速选型决策矩阵) · [📊 1B/2B/4B 成本对比](#-统一口径1b--2b--4b-tokens-预计费用) · [💰 USD 节点 Top 10](#-核心价格总表usd-节点分级榜top-10--完整折叠) · [🔓 去审查专版](#-去审查版uncensored--abliterateddeepseek-v41-flash-节点对照) · [🇨🇳 国内渠道与免费额度](#-国内渠道海外包月与免费额度) · [🏢 厂商档案](#-全部服务商背景档案归属阵营--注册主体--供应链与社区特征) · [🛡️ 避坑与锁路由](#️-实战避坑与-openrouter-锁路由模板) · [📝 变更日志](#-数据变更日志-changelog) · [🌐 在线交互页](https://jundestiny-bit.github.io/ChainLLM/)
+[🎯 30 秒选型](#-30-秒快速选型决策矩阵) · [🔄 1017→1214 迁移追踪](./MIGRATION_1214.md) · [📊 1B/2B/4B 成本对比](#-统一口径1b--2b--4b-tokens-预计费用) · [💰 USD 节点 Top 10](#-核心价格总表usd-节点分级榜top-10--完整折叠) · [🔓 去审查专版](#-去审查版uncensored--abliterateddeepseek-v41-flash-节点对照) · [🇨🇳 国内渠道与免费额度](#-国内渠道海外包月与免费额度) · [🏢 厂商档案](#-全部服务商背景档案归属阵营--注册主体--供应链与社区特征) · [🛡️ 避坑与锁路由](#️-实战避坑与-openrouter-锁路由模板) · [📝 变更日志](#-数据变更日志-changelog) · [🌐 在线交互页](https://jundestiny-bit.github.io/ChainLLM/)
 
 </div>
 
@@ -463,6 +463,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-14 21:35** | 🔄 新增 `1214` 迁移追踪入口 | 新建独立专题页 [MIGRATION_1214.md](./MIGRATION_1214.md) 并于 `README.md` / `index.html` 顶部新增入口：DeepSeek 今日正式发布 **`DeepSeek-V4.1-Flash-1214`**（`deepseek-flash` 别名已切，定价不变，新增并行工具调用）；**OpenRouter** 已建 `1214` 条目并切换 `~deepseek/deepseek-flash-latest`（`:tee` 仍为 `1017`），**DreamTo** 已转接上线；其余绝大多数第三方推理云与国内云仍锁定 `1017` 或未发迁移声明。 |
 | **2026-12-14 17:45** | ➕ 新增独立中转与免费层 | 新增 **AI/ML API**（`1017` `$0.0675/$0.00135/$0.270` = **`$21.07/1B`**，另设 ZDR 去审查专版 `$33.65–$63.05`）、**TokenRouter (`tokenrouter.com`)**（锁定 `1017-free` 自托管 `$0` + ✅ **Zero-Retention ZDR**，付费 5 折 `$46.81/1B`）、**APInex**（`1017` 免绑卡 `15 RPM`，`$7` 解锁 `25M/天`）、**SandBase**（免绑卡 `30 RPM` 免费层）、**Freebuff**（免费无限客户端，⚠️ 明确采集数据用于广告/训练并可售予第三方）及 **Oathbreaker**（`1017` 去审查 `$140.75/1B`）；同步 **Kado**（`12-12` 升级 `1,000 次/天` 或 `2M 有效 tokens` 全量 `1017`）、**Doubleword 直连**（Batch `$31.15` / Async `$43.95` / RT `$52.80`）与 **LLM Gateway**（新增 Sciforium `$62.42` + DevPass 2× 月包）。 |
 | **2026-12-14 13:53** | 🔄 1017 路由复核与积分优惠 | 补录 OR 的 Fireworks Flex / Ultrafast、Modal Fast、Together Fast 和 Vercel 的 Inference.net。更新 OR 6 个节点及 Vercel Relace（缓存读 `$0.006/M`，`$29.23/1B`）；百度千帆旧折扣留作图中历史对照。补腾讯云通用 Token Plan `1017` 的限时积分价与恢复价，不计入现金排名。 |
 | **2026-12-14 09:30** | 🔄 全量刷新 + CoralBricks 订阅 | ① **NagaAI (`1017`)** 地板下探至 `$0.010/$0.0005/$0.100`（理论最低 **`$6.38/1B`**，`-93.2%`，近 7 天 47% 请求按最低价成交）；② **MartLLM (`1017`)** 地板回弹至 `$0.0369/$0.000738/$0.1669`（**`$12.48/1B`**，226 卖家）；③ **50X AI** 调价为分时自服务（Off-peak `$0.076/$0.0015/$0.285` = **`$22.75/1B`**、Peak `$0.152/$0.0015/$0.570` = `$44.22/1B`，取消缓存 `*` 估算，由 Tier 1 移入 Tier 2）；④ **OpenGateway Eco** 官网确认 `Context over 256K is billed at 2×`；⑤ **Vercel · Relace** 实查 Cache Read `$0.002/M`（**`$25.81/1B`**）；⑥ **CoralBricks** 上线 **`$9.99/月` 个人单 Agent 无限订阅**及 `Abliterated` 去审查版；⑦ 补录 **OpenRouter `1017`** 19 条路由（DeepInfra 51% off `$26.52` / Alibaba Cloud Int. `$26.53` / Particle `$33.61` / Morph `$35.88` / Reka `$37.06` 等）及 **LiteLLM/Bifrost** 8 个节点；⑧ **Perplexity / packet.ai** 进入最后 2 天限免窗口（`12-15` 止），建议切换 **OrcaRouter Free**；同步更新 `cost-chart.svg` 与 `decision-matrix.svg`。 |
