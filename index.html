@@ -429,6 +429,13 @@
           <button class="btn tab-btn" data-cat="uncensored" type="button" style="border-color:#f59e0b;color:#d97706;font-weight:700;">🔓 去审查专版 (Uncensored)</button>
         </div>
         <div class="filters-right">
+          <select id="dsVerFilter" aria-label="DS 版本筛选">
+            <option value="all">版本：全部</option>
+            <option value="1214-ready">支持 1214（含并存/已切）</option>
+            <option value="switched">仅已切 1214</option>
+            <option value="dual">仅 1017+1214 并存</option>
+            <option value="1017-only">仅锁 1017 / 未声明</option>
+          </select>
           <select id="zdrFilter" aria-label="ZDR 隐私筛选">
             <option value="all">隐私：全部状态</option>
             <option value="yes">仅支持 / 宣称 ZDR</option>
@@ -3942,6 +3949,7 @@
 
     const APP_STATE = {
       category: "all",
+      dsVer: "all",
       zdr: "all",
       search: "",
       sortBy: "cost",
@@ -4005,9 +4013,20 @@
       const fx = Number(state.fxRate) > 0 ? Number(state.fxRate) : 7.25;
 
       const filtered = providers
-        .map((item) => ({ ...item, _calc: calculateProviderCost(item, state) }))
+        .map((item) => {
+          const dsVer = (item.id.includes("ds-official") || item.id.includes("coralbricks") || item.id.includes("qianfan") || item.id.includes("opencode-go") || item.id.includes("openkodo"))
+            ? "switched"
+            : (item.isOpenRouter || /vercel|fireworks|nous|tokenrouter-com|aimlapi|sandbase|inference-net|nanogpt|routerplus|llmgateway|inworld|novita|cloudflare|tencent|ppio/.test(item.id))
+              ? "dual"
+              : "1017-only";
+          return { ...item, _dsVer: dsVer, _calc: calculateProviderCost(item, state) };
+        })
         .filter((item) => {
           if (state.category !== "all" && item.category !== state.category) return false;
+          if (state.dsVer === "1214-ready" && item._dsVer === "1017-only") return false;
+          if (state.dsVer === "switched" && item._dsVer !== "switched") return false;
+          if (state.dsVer === "dual" && item._dsVer !== "dual") return false;
+          if (state.dsVer === "1017-only" && item._dsVer !== "1017-only") return false;
           if (state.zdr !== "all" && item.zdr !== state.zdr) return false;
           if (q) {
             const hay = (item.name + " " + item.notes + " " + item.zdrLabel + " " + (item.faction || "") + " " + (item.entity || "") + " " + (item.supply || "")).toLowerCase();
@@ -4107,9 +4126,9 @@
         const zdrBadgeClass = p.zdr === "yes" ? "badge-green" : "badge-amber";
         const orTag = p.isOpenRouter ? `<span class="badge badge-muted">OR${config.includeOrFee ? " 含5.5%" : " +5.5%另计"}</span>` : "";
         const unverifiedTag = p.unverified ? `<span class="badge badge-amber">待页核</span>` : "";
-        const dsVerTag = p.id.includes("ds-official") || p.id.includes("coralbricks") || p.id.includes("qianfan") || p.id.includes("opencode-go") || p.id.includes("openkodo")
+        const dsVerTag = p._dsVer === "switched"
           ? `<span class="badge badge-green">已切1214</span>`
-          : (p.isOpenRouter || /vercel|fireworks|nous|tokenrouter-com|aimlapi|sandbase|inference-net|nanogpt|routerplus|llmgateway|inworld|novita|cloudflare|tencent|ppio/.test(p.id))
+          : p._dsVer === "dual"
             ? `<span class="badge badge-blue">1017+1214</span>`
             : `<span class="badge badge-muted">仅1017</span>`;
 
@@ -4243,6 +4262,10 @@
       });
       document.getElementById("moatAnnualToggle").addEventListener("change", (e) => {
         APP_STATE.moatAnnual = e.target.checked;
+        refresh();
+      });
+      document.getElementById("dsVerFilter").addEventListener("change", (e) => {
+        APP_STATE.dsVer = e.target.value;
         refresh();
       });
       document.getElementById("zdrFilter").addEventListener("change", (e) => {
