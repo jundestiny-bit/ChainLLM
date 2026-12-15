@@ -503,10 +503,11 @@
     </details>
 
     <details>
-      <summary>📌 OpenCode Go 普通与 Fast（订阅额度，不计入榜单或计算器）</summary>
+      <summary>📌 OpenCode Go 与 OpenKodo（订阅额度，不计入榜单或计算器）</summary>
       <div style="margin-top:12px;font-size:0.88rem;">
-        <p><a href="https://opencode.ai/console/go">Go 预估</a>：普通 1017 每 5 小时 43,300 次，<a href="https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode-go/models/deepseek-v4.1-flash-fast.toml">限时 Fast</a> 为 4,330 次；单独使用时月度等值分别为 $100 / $20，共享额度，不相加。</p>
-        <p>核对响应中的 <a href="https://opencode.ai/docs/console/api/inference#cost">usage.opencode.allowance</a>；这不是 Console 按量价，Fast 也不是 Ultra Fast。</p>
+        <p><a href="https://models.opencode.ai/providers/opencode-go/">OpenCode Go 普通版</a>已切至 1214。<a href="https://x.com/opencode/status/2132532491500376566">$10/月，单用等值 $100</a>，<a href="https://opencode.ai/docs/console/go/#usage-limits">5 小时 / 周上限</a>为月额度的 20% / 50%，共享、不相加。<a href="https://opencode.ai/console/go">旧页</a>的 43,300 次估算仍标 1017，不套用于 1214。</p>
+        <p>核对响应中的 <a href="https://opencode.ai/docs/console/api/inference#cost">usage.opencode.allowance</a>。<a href="https://models.opencode.ai/providers/opencode/">Console 目录</a>的 Fast 标为 1214，普通、Free 与 Ultra Fast 标为 1017，不能与 Go 订阅混算。</p>
+        <p><a href="https://x.com/OpenKodo/status/2132642004568051967">OpenKodo 官宣 1214 全套餐可用</a>。月费 → 标称用量：Lite $4.99 → $40、Go $9.9 → $100、Pro $19.9 → $250；<a href="https://openkodo.ai/pricing">分模型表</a>仍标 1017，未核实 1214 独立上限和实际扣款。</p>
       </div>
     </details>
 
@@ -526,7 +527,8 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
-          <li><strong>2026-12-15 10:37 (UTC+8) · 12-15 到期复核 + 1214 迁移首批放量：</strong>Perplexity Orchestrator 与 packet.ai 今日（12-15）为 $0 免费最后一天，明日（12-16）起停免/转按量；腾讯云 TokenHub 1017 3 折活动今日 12:00 截止；OpenRouter 1214 上线 14 条供应商路由（Pareto $23.41 / Inferact $27.63 / Relace $31.21 等），常规别名已切 1214 但 :tee 别名仍锁 1017；Vercel AI Gateway（-51% $0.05/$0.29，可用 $5 赠额）与国内 PPIO 派欧云上线 1214。</li>
+          <li><strong>2026-12-15 10:37 (UTC+8) · 到期与迁移复核：</strong>复核 Perplexity / packet.ai 免费窗口和腾讯云托管 1017 的 3 折截止；迁移页收录 OpenRouter 14 路目录快照与 PPIO 1214。Vercel 1214 赠额按逐路 Free Credit 标记，不按横幅判断。</li>
+          <li><strong>2026-12-15 10:10 (UTC+8) · 1214 路由与套餐：</strong>迁移页补录 OpenRouter / Vercel 分上游报价、Fireworks 等直连入口。更新 OpenKodo 与 OpenCode 订阅说明；1017 历史报价与计算公式不变。</li>
           <li><strong>2026-12-14 21:35 (UTC+8) · 新增 1017→1214 迁移追踪入口：</strong>新建独立专题页 MIGRATION_1214.md 并在顶部新增入口：DeepSeek 今日发布 DeepSeek-V4.1-Flash-1214（deepseek-flash 别名已切，定价不变）；OpenRouter 已上线 1214 并切换 ~deepseek/deepseek-flash-latest（:tee 仍为 1017），其余绝大多数第三方平台仍锁定 1017 或未发迁移公告。</li>
           <li><strong>2026-12-14 17:45 (UTC+8) · 新增独立中转与免费层：</strong>新增 AI/ML API（1017 $21.07/1B，另设 ZDR 去审查专版）、TokenRouter (.com 1017-free $0 + ZDR / 付费 $46.81)、APInex（1017 免绑卡 15 RPM）、SandBase（免绑卡 30 RPM）、Freebuff（免费客户端 ⚠️ 强隐私警示）及 Oathbreaker（1017 去审查 $140.75/1B）；同步 Kado（日 1,000 次或 2M 有效 tokens 全量 1017）、Doubleword 直连（Batch $31.15 / Async $43.95 / RT $52.80）与 LLM Gateway（Sciforium $62.42 + DevPass 2× 月包）。</li>
           <li><strong>2026-12-14 13:53 (UTC+8) · 1017 路由与积分优惠：</strong>补 OR 的 Fireworks Flex / Ultrafast、Modal Fast、Together Fast 和 Vercel 的 Inference.net；更新 OR 6 个节点及 Vercel Relace（缓存读 $0.006/M，$29.23/1B）。腾讯云个人版积分另列，不计入现金排名。</li>
@@ -1706,7 +1708,7 @@
         faction: "海外搜索/Agent巨头",
         entity: "Perplexity AI, Inc. (美·DE/SF)",
         supply: "Orchestrator 编排 API，官方标免费至 12-15",
-        name: "Perplexity Orchestrator (今日 12-15 最后一天)",
+        name: "Perplexity Orchestrator (免费至 12-15)",
         category: "free",
         currency: "USD",
         input: 0,
@@ -1719,7 +1721,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 条款待核实",
         url: "https://docs.perplexity.ai/docs/orchestrator/models",
-        notes: "12-15复核：今日为$0最后一天，明日12-16起停免计费；Tier 0 262K/65K，1M TPM/5M TPH，建议切换TokenRouter/OrcaRouter Free"
+        notes: "官方标免费至 12-15，切换时区未注明；未确认固定 1017；Tier 0 262,144/65,536 上下文/输出；1M TPM、5M TPH/组织，超限 429；不训练不等于默认 ZDR"
       },
       {
         id: "numes-free",
@@ -1886,7 +1888,7 @@
         faction: "海外 Serverless GPU 云",
         entity: "packet.ai (基于 hosted.ai 架构)",
         supply: "Token Factory 公开早期定价；131K",
-        name: "packet.ai (今日 12-15 最后窗口 · 12-16 起付费)",
+        name: "packet.ai (免费至 12-15 · 12-16 起付费)",
         category: "free",
         currency: "USD",
         input: 0,
@@ -1899,7 +1901,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 西方云托管，ZDR待核",
         url: "https://packet.ai/token-factory-free",
-        notes: "12-15复核：今日为$0最后窗口，12-16起转按量($0.23/$0.85)；131K窗口，固定1017/ZDR未核实"
+        notes: "官方活动页标 12-16 起计费；原 Key 与端点继续有效，输入 $0.23/输出 $0.85，日期级无时区；固定 1017/ZDR 未验证"
       },
       {
         id: "kado-free",
@@ -2059,7 +2061,7 @@
         id: "opencode-flash-free",
         faction: "海外开发者工具 / 推理平台",
         entity: "Anomaly Innovations Inc. (OpenCode)",
-        supply: "1017 路由单独计费",
+        supply: "OpenCode 免费端点，目录标注 1017",
         name: "OpenCode · DeepSeek V4.1 Flash Free",
         category: "free",
         currency: "USD",
@@ -2072,7 +2074,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 该模型上游零留存声明",
         url: "https://opencode.ai/docs/console/models/#free-models",
-        notes: "限时、截止及固定 1017 版本均未列明；仅 OpenCode 客户端；上游零留存、不训练仅限本模型",
+        notes: "限时、截止未公布；目录标注 1017，非永久锁版；仅 OpenCode 客户端；上游零留存、不训练仅限本模型",
         isFlatMonthly: true
       },
       {
