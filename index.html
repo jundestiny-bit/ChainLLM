@@ -333,7 +333,7 @@
         <h1 class="brand-title">
           ⚡ ChainLLM · DeepSeek V4.1 Flash 1017 性价比雷达
           <span class="badge badge-blue">1M Context</span>
-          <span class="badge badge-green">核查更新 2026-12-14 17:45 UTC+8</span>
+          <span class="badge badge-green">1017 价格 2026-12-14 17:45 · 迁移与订阅 2026-12-15 10:10 UTC+8</span>
         </h1>
         <p class="brand-sub">
           基于固定快照 <code>DeepSeek V4.1 Flash 1017</code>（官方别名 <code>deepseek-flash</code>），合并核验全网超低价节点、国内云渠道与官方标准对照组。
@@ -503,10 +503,11 @@
     </details>
 
     <details>
-      <summary>📌 OpenCode Go 普通与 Fast（订阅额度，不计入榜单或计算器）</summary>
+      <summary>📌 OpenCode Go 与 OpenKodo（订阅额度，不计入榜单或计算器）</summary>
       <div style="margin-top:12px;font-size:0.88rem;">
-        <p><a href="https://opencode.ai/console/go">Go 预估</a>：普通 1017 每 5 小时 43,300 次，<a href="https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode-go/models/deepseek-v4.1-flash-fast.toml">限时 Fast</a> 为 4,330 次；单独使用时月度等值分别为 $100 / $20，共享额度，不相加。</p>
-        <p>核对响应中的 <a href="https://opencode.ai/docs/console/api/inference#cost">usage.opencode.allowance</a>；这不是 Console 按量价，Fast 也不是 Ultra Fast。</p>
+        <p><a href="https://models.opencode.ai/providers/opencode-go/">OpenCode Go 普通版</a>已切至 1214。<a href="https://x.com/opencode/status/2132532491500376566">$10/月，单用等值 $100</a>，<a href="https://opencode.ai/docs/console/go/#usage-limits">5 小时 / 周上限</a>为月额度的 20% / 50%，共享、不相加。<a href="https://opencode.ai/console/go">旧页</a>的 43,300 次估算仍标 1017，不套用于 1214。</p>
+        <p>核对响应中的 <a href="https://opencode.ai/docs/console/api/inference#cost">usage.opencode.allowance</a>。<a href="https://models.opencode.ai/providers/opencode/">Console 目录</a>的 Fast 标为 1214，普通、Free 与 Ultra Fast 标为 1017，不能与 Go 订阅混算。</p>
+        <p><a href="https://x.com/OpenKodo/status/2132642004568051967">OpenKodo 官宣 1214 全套餐可用</a>。月费 → 标称用量：Lite $4.99 → $40、Go $9.9 → $100、Pro $19.9 → $250；<a href="https://openkodo.ai/pricing">分模型表</a>仍标 1017，未核实 1214 独立上限和实际扣款。</p>
       </div>
     </details>
 
@@ -526,6 +527,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-15 10:10 (UTC+8) · 1214 路由与套餐：</strong>迁移页补录 OpenRouter / Vercel 分上游报价、Fireworks 等直连入口。更新 OpenKodo 与 OpenCode 订阅说明；1017 历史报价与计算公式不变。</li>
           <li><strong>2026-12-14 21:35 (UTC+8) · 新增 1017→1214 迁移追踪入口：</strong>新建独立专题页 MIGRATION_1214.md 并在顶部新增入口：DeepSeek 今日发布 DeepSeek-V4.1-Flash-1214（deepseek-flash 别名已切，定价不变）；OpenRouter 已上线 1214 并切换 ~deepseek/deepseek-flash-latest（:tee 仍为 1017），其余绝大多数第三方平台仍锁定 1017 或未发迁移公告。</li>
           <li><strong>2026-12-14 17:45 (UTC+8) · 新增独立中转与免费层：</strong>新增 AI/ML API（1017 $21.07/1B，另设 ZDR 去审查专版）、TokenRouter (.com 1017-free $0 + ZDR / 付费 $46.81)、APInex（1017 免绑卡 15 RPM）、SandBase（免绑卡 30 RPM）、Freebuff（免费客户端 ⚠️ 强隐私警示）及 Oathbreaker（1017 去审查 $140.75/1B）；同步 Kado（日 1,000 次或 2M 有效 tokens 全量 1017）、Doubleword 直连（Batch $31.15 / Async $43.95 / RT $52.80）与 LLM Gateway（Sciforium $62.42 + DevPass 2× 月包）。</li>
           <li><strong>2026-12-14 13:53 (UTC+8) · 1017 路由与积分优惠：</strong>补 OR 的 Fireworks Flex / Ultrafast、Modal Fast、Together Fast 和 Vercel 的 Inference.net；更新 OR 6 个节点及 Vercel Relace（缓存读 $0.006/M，$29.23/1B）。腾讯云个人版积分另列，不计入现金排名。</li>
@@ -2058,7 +2060,7 @@
         id: "opencode-flash-free",
         faction: "海外开发者工具 / 推理平台",
         entity: "Anomaly Innovations Inc. (OpenCode)",
-        supply: "1017 路由单独计费",
+        supply: "OpenCode 免费端点，目录标注 1017",
         name: "OpenCode · DeepSeek V4.1 Flash Free",
         category: "free",
         currency: "USD",
@@ -2071,7 +2073,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 该模型上游零留存声明",
         url: "https://opencode.ai/docs/console/models/#free-models",
-        notes: "限时、截止及固定 1017 版本均未列明；仅 OpenCode 客户端；上游零留存、不训练仅限本模型",
+        notes: "限时、截止未公布；目录标注 1017，非永久锁版；仅 OpenCode 客户端；上游零留存、不训练仅限本模型",
         isFlatMonthly: true
       },
       {
