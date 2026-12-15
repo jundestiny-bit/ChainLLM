@@ -17,7 +17,7 @@
 ---
 
 > [!IMPORTANT]
-> **核查口径与风险边界（1017 价格与到期窗口复核至 `2026-12-15 10:37 UTC+8`；迁移与订阅资料同步至 `2026-12-15 10:37 UTC+8`）**：
+> **核查口径与风险边界（1017 价格与到期窗口复核至 `2026-12-15 10:37 UTC+8`；`1214` 迁移与订阅资料更新至 `2026-12-15 14:45 UTC+8`）**：
 > 1. **固定基准模型**：本文保留 **`DeepSeek V4.1 Flash 1017`** 的历史对照。[DeepSeek 官方 `deepseek-flash`](https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update) 已于 `2026-12-14` 切至 `1214`，下方原厂费率只作同价参照。复测 `1017` 应核对平台的版本与上游路由，不仅看响应体 `model` 或带版本号的 ID；见 [迁移追踪](./MIGRATION_1214.md)。
 > 2. **已核对 vs 待复核**：核心报价已覆盖 `2026-11-30 ~ 2026-12-14` 连续复核（涵盖 DeepSeek 官方国际/国内站、OpenGateway、SrotGateway、Nous Portal、MartLLM、NagaAI、50X AI、OpenScale、Infron.ai、DeepRelay.ai、Fortytwo Network、Perplexity、Numes、Cindy.app、Vercel AI Gateway、CoralBricks、LiteLLM 目录及海外一线标准对照组）。`12-12 ~ 12-14` 补核 OpenRouter、Together AI、Vercel AI Gateway、Fortytwo、OpenCode、LiteLLM/Bifrost 目录、RouterPlus、HIPS、Inworld 与 CoralBricks，均按公开报价，不代表实付。标 `*` 号代表**仅来自历史附件或第三方目录、尚未在当期官网结账页逐项复核**的价格。
 > 3. **统一算账公式**：重度 Coding Agent 负载按 **95% 输入 / 5% 输出、输入中 90% 命中缓存**测算，即每 **1B（10 亿）tokens** = `95M 未命中输入 + 855M 缓存读取 + 50M 输出`（缓存命中属于输入组成部分，不重复计入未命中输入）。
@@ -464,6 +464,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-15 14:45** | 🔄 复核 `1017→1214` 迁移进度 | 全面复核未迁移/待上线厂商（详见 [MIGRATION_1214.md](./MIGRATION_1214.md)）：① **新确认上线 `1214`**：**Fireworks AI**、**Nous Portal**（`$0.08/$0.10`）、**TokenRouter**（`$0.15/$0.60`）、**CoralBricks**（全档位）、**SandBase**（`$0.30/$0.006/$1.20`）及 **AI/ML API**（含去审查版）；② **OpenRouter** 新增 `1214:free` 页，`:tee` 实查描述仍标 `1017`；③ **Chutes** 目录价更新为 `$0.35/$0.049/$1.40`；④ **Together / Modal / OpenDesign Eco** 仍待上线；NagaAI / OpenGateway / MartLLM / 国内四大云仍锁 `1017` 或未声明。 |
 | **2026-12-15 10:37** | 🔄 `12-15` 到期复核 + `1214` 首批放量 | 复核 Perplexity Orchestrator / packet.ai 免费窗口与腾讯云托管 `1017` 3 折活动截止；记录 [迁移页](./MIGRATION_1214.md) 的 OpenRouter 14 路报价快照和 PPIO `1214` 模型页。`latest:tee` 需区分最新模型目录与历史用量；Vercel `1214` 以逐路 `Free Credit` 为准，不套用通用赠额。 |
 | **2026-12-15 10:10** | 🔄 `1214` 网关报价与套餐更新 | [迁移页](./MIGRATION_1214.md) 补录 OpenRouter / Vercel 按上游的报价及 Fireworks、Inworld、Ollama Cloud、NanoGPT 等版本入口；OpenKodo 已官宣全套餐开放，区分 OpenCode Go、Console Fast 与 `1017` 路线。更新 Perplexity / packet.ai 限免日期说明。 |
 | **2026-12-15 07:45** | 🔄 更新 `1214` 路由与别名 | 更正 DeepSeek 与腾讯云原厂直供版本；[迁移页](./MIGRATION_1214.md) 补录已确认的网关、直连、订阅和国内云，区分钱包限定、目录与预告。保留 `1017` 历史价格与计算器。 |
