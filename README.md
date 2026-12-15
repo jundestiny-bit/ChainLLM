@@ -17,7 +17,7 @@
 ---
 
 > [!IMPORTANT]
-> **核查口径与风险边界（1017 价格与到期窗口复核至 `2026-12-15 10:37 UTC+8`；`1214` 迁移与订阅资料更新至 `2026-12-15 14:45 UTC+8`）**：
+> **核查口径与风险边界（全仓交叉核对至 `2026-12-15 15:25 UTC+8`）**：
 > 1. **固定基准模型**：本文保留 **`DeepSeek V4.1 Flash 1017`** 的历史对照。[DeepSeek 官方 `deepseek-flash`](https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update) 已于 `2026-12-14` 切至 `1214`，下方原厂费率只作同价参照。复测 `1017` 应核对平台的版本与上游路由，不仅看响应体 `model` 或带版本号的 ID；见 [迁移追踪](./MIGRATION_1214.md)。
 > 2. **已核对 vs 待复核**：核心报价已覆盖 `2026-11-30 ~ 2026-12-14` 连续复核（涵盖 DeepSeek 官方国际/国内站、OpenGateway、SrotGateway、Nous Portal、MartLLM、NagaAI、50X AI、OpenScale、Infron.ai、DeepRelay.ai、Fortytwo Network、Perplexity、Numes、Cindy.app、Vercel AI Gateway、CoralBricks、LiteLLM 目录及海外一线标准对照组）。`12-12 ~ 12-14` 补核 OpenRouter、Together AI、Vercel AI Gateway、Fortytwo、OpenCode、LiteLLM/Bifrost 目录、RouterPlus、HIPS、Inworld 与 CoralBricks，均按公开报价，不代表实付。标 `*` 号代表**仅来自历史附件或第三方目录、尚未在当期官网结账页逐项复核**的价格。
 > 3. **统一算账公式**：重度 Coding Agent 负载按 **95% 输入 / 5% 输出、输入中 90% 命中缓存**测算，即每 **1B（10 亿）tokens** = `95M 未命中输入 + 855M 缓存读取 + 50M 输出`（缓存命中属于输入组成部分，不重复计入未命中输入）。
@@ -77,6 +77,7 @@
 
 > 价格单位：**USD / 1M tokens**（按 `未命中输入 / 缓存读取 / 输出` 排列）。`1B 成本` 统一按 `95M × 输入 + 855M × 缓存 + 50M × 输出` 计算（OpenRouter 充值费不纳入表价；[官方说明](https://openrouter.ai/blog/simplifying-our-platform-fee/)非加密货币充值为 5.5%、最低 `$0.80`，不是逐次推理加价）。
 >
+> [!NOTE]
 > **DS 版本状态标签**（同步 [MIGRATION_1214.md](./MIGRATION_1214.md)）：`📌 仅1017`（官网/节点仍锁定 `1017`） · `✅ 1017+1214`（已上线独立 `1214` 且保留 `1017`） · `🔄 已切1214`（默认别名或全档位已切 `1214`） · `❓ 未知`（未见 `1214` 公开声明或未验证）
 
 ### Tier 1 · 超低价主力区（1B 成本 `< $21`，最高省 90%）
@@ -289,7 +290,7 @@
 | **火山引擎方舟** *(Volcengine Ark)* | • 标准版同步官方峰谷价（闲时 `¥1 / ¥4`，高峰 `¥2 / ¥8`）<br>• 部分企业/低优先级经济通道约 **8 折**（闲时约 `¥0.80 / ¥3.20`） | `❓ 未知` · 适合企业级 SLA 稳定保障与大批量可容忍调度的离线任务 |
 | **硅基流动** *(SiliconFlow 国内)* | 全面同步官方峰谷定价基准；新用户提供体验金，免企业签约 | `❓ 未知` · OpenAI 兼容直连，适合国内个人开发者快速接入 |
 | **腾讯云 TokenHub** | [原厂直供 `deepseek/deepseek-flash` 已标 `1214`](https://cloud.tencent.com/document/product/1823/130051)，与下方托管 `1017` 并存；闲时 `¥1 / ¥0.02 / ¥4`；[官方下线公告](https://cloud.tencent.com/announce/detail/2568)：四个旧 ID 于北京时间 `12/10 00:00` 起下线 | `✅ 1017+1214` · 后付费需已开通目标模型计费、Token Plan 需使用符合条件的对应 Key，方可自动切换；CloudBase 另按自身公告规则。体验额度以账户页为准 |
-| 🔴 **腾讯云通用 Token Plan 个人版** | `deepseek-v4.1-flash-1017` [限时 3 折](https://cloud.tencent.com/document/product/1823/140042)至北京时间 **`2026-12-15 12:00`**；每百万未命中输入 / 缓存读取 / 输出：闲时 `6 / 0.12 / 24`、高峰 `12 / 0.24 / 48` 积分 | `📌 仅1017` · 按本文负载，闲时 / 高峰每 1B 扣 **`1,872.6 / 3,745.2`** 积分；活动后按[刊例价](https://cloud.tencent.com/document/product/1823/133811)为 `6,242 / 12,484` 积分。跨活动看请求发起时间，峰谷看服务端收件时间；非现金报价，不套用到原厂直供 `deepseek/deepseek-flash` |
+| 🔴 **腾讯云通用 Token Plan 个人版** | `deepseek-v4.1-flash-1017` [限时 3 折](https://cloud.tencent.com/document/product/1823/140042)已于北京时间 **`2026-12-15 12:00` 到期**；恢复[刊例价](https://cloud.tencent.com/document/product/1823/133811)（活动期每百万为闲时 `6 / 0.12 / 24`、高峰 `12 / 0.24 / 48` 积分） | `📌 仅1017` · 按本文负载，活动后恢复刊例价每 1B 扣 **`6,242 / 12,484`** 积分（原 3 折为 `1,872.6 / 3,745.2` 积分）。跨活动看请求发起时间，峰谷看服务端收件时间；非现金报价，不套用到原厂直供 `deepseek/deepseek-flash` |
 | **PPIO 派欧云 / 模力方舟** | 对标官方刊例价，另提供 **Token Plan 资源包**（可折算约 **5–7 折**） | `✅ 1017+1214` *(PPIO 已上 `1214`)* · `❓ 未知` *(模力方舟)* · 适合有固定月度大批量业务、可预购资源包压低单价的企业用户 |
 | 🔴 **阿里云百炼 Token Plan 个人版** | Lite **`¥39/月`**（20,000 Credits）；`1017` 每晚 **22:00–次日 08:00 限时 5 折 Credits**<br>[官方活动](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview)：合资格新客首购 Lite `¥19.5` / Essential `¥39.5`，至北京时间 `2027-01-01 00:00` | `❓ 未知` · 本人及关联账号均未买过个人版 Token Plan 方可参与，以结账页面为准；Credits 随调用扣减，不可直接折算固定 1B |
 | **华为云 MaaS Token Plan 个人版** | Lite `¥59/50M` · Standard `¥149/130M` · Pro `¥399/380M` · Max `¥799/880M` | `❓ 未知` · 仅限个人开发且套餐额度仅在支持的 AI 工具中生效，不可用于普通应用 API；`1B–4B` 超单月上限 |
@@ -466,6 +467,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-15 15:25** | ✨ 仓内交叉核对与排版优化 | ① **时效核对**：确认 **腾讯云 TokenHub `1017` 3 折**已于今日 `12:00` 到期并同步更新 `README.md` / `index.html`（恢复刊例价 `6,242 / 12,484` 积分/1B）；**Perplexity / packet.ai** 维持今日最后限免窗口；② **排版与 UI 优化**：将 [MIGRATION_1214.md](./MIGRATION_1214.md) `3.3` 节拆分为「订阅与钱包 / 临期与免费」双子表并精简顶部口径说明；`README.md` 版本图例改用 Note 警示框；[index.html](https://jundestiny-bit.github.io/ChainLLM/) 同步增加 `1017 / 1214` 版本状态徽标与表格视觉优化。 |
 | **2026-12-15 15:02** | 🏷️ 首页增补 DS 版本标签 | 在 `README.md` 核心价格总表（Tier 1–3）、国内渠道表与海外免费/订阅表中统一加注 **`📌 仅1017` / `✅ 1017+1214` / `🔄 已切1214` / `❓ 未知`** 状态标签，方便首页选型时直接分辨 `1017` 与 `1214` 供给状态（仍以 `1017` 作为统一 1B 成本对照基准）。 |
 | **2026-12-15 14:45** | 🔄 复核 `1017→1214` 迁移进度 | 全面复核未迁移/待上线厂商（详见 [MIGRATION_1214.md](./MIGRATION_1214.md)）：① **新确认上线 `1214`**：**Fireworks AI**、**Nous Portal**（`$0.08/$0.10`）、**TokenRouter**（`$0.15/$0.60`）、**CoralBricks**（全档位）、**SandBase**（`$0.30/$0.006/$1.20`）及 **AI/ML API**（含去审查版）；② **OpenRouter** 新增 `1214:free` 页，`:tee` 实查描述仍标 `1017`；③ **Chutes** 目录价更新为 `$0.35/$0.049/$1.40`；④ **Together / Modal / OpenDesign Eco** 仍待上线；NagaAI / OpenGateway / MartLLM / 国内四大云仍锁 `1017` 或未声明。 |
 | **2026-12-15 10:37** | 🔄 `12-15` 到期复核 + `1214` 首批放量 | 复核 Perplexity Orchestrator / packet.ai 免费窗口与腾讯云托管 `1017` 3 折活动截止；记录 [迁移页](./MIGRATION_1214.md) 的 OpenRouter 14 路报价快照和 PPIO `1214` 模型页。`latest:tee` 需区分最新模型目录与历史用量；Vercel `1214` 以逐路 `Free Credit` 为准，不套用通用赠额。 |

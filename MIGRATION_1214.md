@@ -5,7 +5,7 @@
 **官方 `1214` 发布动态、别名切换状态与第三方推理平台迁移进度雷达**
 
 [![Target](https://img.shields.io/badge/Migration-1017%20%E2%86%92%201214-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/updates/)
-[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--15%2014%3A45%20UTC%2B8-16a34a?style=flat-square)](#-迁移进度总览按状态分类)
+[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--15%2015%3A25%20UTC%2B8-16a34a?style=flat-square)](#-迁移进度总览按状态分类)
 [![Back](https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20%E8%BF%94%E5%9B%9E%E4%B8%BB%E6%A6%9C-ChainLLM%20README-0ea5e9?style=flat-square)](./README.md)
 [![Calculator](https://img.shields.io/badge/GitHub%20Pages-%E4%BA%A4%E4%BA%92%E5%BC%8F%E6%88%90%E6%9C%AC%E8%AE%A1%E7%AE%97%E5%99%A8-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 
@@ -14,9 +14,10 @@
 ---
 
 > [!IMPORTANT]
-> **追踪口径说明（截至 `2026-12-15 14:45 UTC+8`）**：
+> **追踪口径说明（截至 `2026-12-15 15:25 UTC+8`）**：
 > - `DeepSeek-V4.1-Flash-1214` 于 **`2026-12-14`** 正式发布，全网第三方生态正处于首批同步窗口期。
-> - **状态标签**：`✅ 已上线 1214`（已见明确模型 ID / 端点） · `🔄 别名已切`（`deepseek-flash` / `latest` 已指向 `1214`） · `📌 仍锁定 1017`（官网明确锁定 `1017` 快照，未见 `1214` 公告） · `🔍 未见公开声明`（未检索到迁移公告或页面受限）。 目录与公开报价不代表账户实测；版本化 ID 也可能被平台重指向。 `📋 官方目录` 表示确认列名、未验证调用；`⏳ 待上线` 表示官方预告、未确认可用。以下不把 1214 衍生版计作标准快照。
+> - **状态标签**：`✅ 已上线 1214`（已见明确模型 ID / 端点） · `🔄 别名已切`（`deepseek-flash` / `latest` 已指向 `1214`） · `📋 官方目录`（确认列名、未实测直连调用） · `⏳ 待上线`（官方预告、未确认可用） · `📌 仍锁定 1017`（官网锁定 `1017` 快照，未见 `1214` 公告） · `🔍 未见公开声明`（未检索到迁移公告或页面受限）。
+> - **统计边界**：目录与公开报价不代表账户实测；版本化 ID 也可能被平台重指向；以下不把 `1214` 衍生版（Uncensored / Abliterated / Silk / OrcaCyber）计作标准快照。
 
 ---
 
@@ -154,6 +155,8 @@
 
 ### 3.3 订阅、钱包与临期渠道
 
+#### 3.3.1 订阅与钱包渠道
+
 | 渠道 | 迁移状态 | 当前状态与说明 |
 | :--- | :---: | :--- |
 | **OpenCode Go** | `✅ 已上线 1214`<br>`🔄 别名已切` | 普通 Go `deepseek-v4.1-flash` 已切；[套餐页](https://opencode.ai/console/go)仍标 `1017`，不把旧请求数估算套到 `1214`。[官宣](https://x.com/opencode/status/2132532491500376566) · [Go 目录](https://models.opencode.ai/providers/opencode-go/) |
@@ -163,6 +166,7 @@
 | **Perch AI** | `✅ 已上线 1214` | [官方文档](https://www.perchai.app/docs/plans/unlimited-deepseek)确认 Unlimited DeepSeek 付费通行证提供 `1214`；不外推免费档或独立 API。 |
 | **CodingPass / Command Code** | `🔍 未见公开声明` | [CodingPass 额度表](https://codingpass.ai/usage-limits) 仍标 `1017`，博客不是托管切换公告；[Command Code](https://commandcode.ai/changelog) 未见明确切换。 |
 
+#### 3.3.2 临期与免费渠道
 
 | 渠道 | 迁移状态 | 当前状态与说明 |
 | :--- | :---: | :--- |
@@ -180,7 +184,7 @@
 | **腾讯云 TokenHub** | `✅ 已上线 1214`<br>`🔄 别名已切` | [官方模型列表](https://cloud.tencent.com/document/product/1823/130051)把 `deepseek/deepseek-flash` 明确列为 `1214` 原厂直供；托管 `deepseek-v4.1-flash-1017` 并存，其个人 Token Plan [3 折活动](https://cloud.tencent.com/document/product/1823/140042)已于北京时间 **`2026-12-15 12:00`** 到期（实扣以账单为准，未见延期或 `1214` 个人套餐新活动），不套用到原厂直供。 |
 | **百度千帆** | `✅ 已上线 1214` | [官方更新记录](https://cloud.baidu.com/doc/qianfan/s/Kmh4stnjp#2026%E5%B9%B412%E6%9C%88)列 12 月 15 日推理服务 API V2（文本生成）上新 `1214`；未给具体时刻与独立新单价页，不外推到 Token Plan。 |
 | **ModelScope 魔搭** | `🔍 权重已开源 / API 未切` | [`deepseek-ai/DeepSeek-V4.1-Flash-1214`](https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214) 已按 MIT 协议同步开源权重（4.4k 下载量）；但 `API-Inference` 托管页目前仅见 `1017`（`2 魔粒/次`），尚无切换 `1214` 公告。 |
-| **火山引擎方舟 / 阿里云百炼 / 硅基流动 / 华为云 MaaS / 模力方舟** | `🔍 未见公开声明` | 截至 `2026-12-15 14:45 UTC+8` 均未检索到 `1214` 上线或替换 `1017` 的官方公告。 |
+| **火山引擎方舟 / 阿里云百炼 / 硅基流动 / 华为云 MaaS / 模力方舟** | `🔍 未见公开声明` | 截至 `2026-12-15 15:25 UTC+8` 均未检索到 `1214` 上线或替换 `1017` 的官方公告。 |
 
 ### 3.5 预告与非标准快照
 
