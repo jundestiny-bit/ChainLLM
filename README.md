@@ -17,7 +17,7 @@
 ---
 
 > [!IMPORTANT]
-> **核查口径与风险边界（全仓更新至 `2026-12-16 17:53 UTC+8`）**：
+> **核查口径与风险边界（主榜截至 `2026-12-16 17:53 UTC+8`；迁移页增量核查至 `22:17 UTC+8`）**：
 > 1. **固定基准模型**：本文保留 **`DeepSeek V4.1 Flash 1017`** 的历史对照。[DeepSeek 官方 `deepseek-flash`](https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update) 已于 `2026-12-14` 切至 `1214`，下方原厂费率只作同价参照。复测 `1017` 应核对平台的版本与上游路由，不仅看响应体 `model` 或带版本号的 ID；见 [迁移追踪](./MIGRATION_1214.md)。
 > 2. **已核对 vs 待复核**：核心报价已覆盖 `2026-11-30 ~ 2026-12-14` 连续复核（涵盖 DeepSeek 官方国际/国内站、OpenGateway、SrotGateway、Nous Portal、MartLLM、NagaAI、50X AI、OpenScale、Infron.ai、DeepRelay.ai、Fortytwo Network、Perplexity、Numes、Cindy.app、Vercel AI Gateway、CoralBricks、LiteLLM 目录及海外一线标准对照组）。`12-12 ~ 12-16` 分批补核 OpenRouter、Together AI、Vercel AI Gateway、Fortytwo、OpenCode、LiteLLM/Bifrost 目录、RouterPlus、HIPS、Inworld 与 CoralBricks，均按公开报价，不代表实付。标 `*` 号代表**仅来自历史附件或第三方目录、尚未在当期官网结账页逐项复核**的价格。
 > 3. **统一算账公式**：重度 Coding Agent 负载按 **95% 输入 / 5% 输出、输入中 90% 命中缓存**测算，即每 **1B（10 亿）tokens** = `95M 未命中输入 + 855M 缓存读取 + 50M 输出`（缓存命中属于输入组成部分，不重复计入未命中输入）。
@@ -477,6 +477,7 @@
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
 | **2026-12-16 18:04** | 🎨 校准矩阵配图与折叠计数 | 同步清理 `README.md` 决策矩阵与 [decision-matrix.svg](./assets/decision-matrix.svg) 中已迁出的订阅残留（Card 2 收敛为 `OpenScale $39/月` + `ai-subscription` 跳转，Card 5 对齐国内按量直连，Card 6 补入 `TokenRouter 1214-free`）；修正 `Tier 3` 折叠标题计数（`30 → 31` 个节点）并同步 [cost-chart.svg](./assets/cost-chart.svg) 更新时间戳。 |
+| **2026-12-16 22:17** | 🔄 `1214` 版本与计费 | [迁移追踪](./MIGRATION_1214.md) 补充 B.AI 双版本限时五折及原价回退、Ollama CLI 与云 API 的不同写法、Vercel Token Pass 的别名切换和用尽额度后的扣费规则。`1017` 主榜及成本公式不变。 |
 | **2026-12-16 17:53** | ➕ 新增中转站与年末优惠 | ① **新增平台**：**Conifer**（`$93.63/1B`，明确列为 6 个 Zero Retention 零留存主机之一）与 **Netlify AI Gateway & Agent Runners**（`1214` 零配置接入）；② **既有网关扩围与优惠**：**Requesty** 上线 `1214` 多上游（含 `DeepInfra FP8` `$26.52/1B` + 5%、EU 零留存节点及 Free Tier `200 req/day`）；**TokenRouter** 新增 `1214-free`（`$0.00/1M`）与 `1017-free` 并列；**SandBase** 付费 `deepseek/deepseek-v4.1-flash` 维持 5 折（`$46.82/1B`）；**OrcaRouter Free** 明确 `$0` 账户限 `10 RPM / 50 RPD`。 |
 | **2026-12-16 12:45** | 📦 包月订阅统一迁移至 `ai-subscription` | 将海外与国内包月/Token Plan 订阅（OpenCode Go、OpenKodo、OpenDesign、UplinkSwitch 2× 月包、CoralBricks `$9.99/月`、DeepRelay.ai `$0.99/$4.99`、NanoGPT Pro、TokenRouter.io、Perch AI、Cindy.app 托管月付、DeepAI Pro 及国内 Token Plan 个人版/资源包）统一迁出至 **[ai-subscription](https://github.com/jundestiny-bit/ai-subscription)** 维护；`ChainLLM` 仅保留 **OpenScale Unlimited Lite (`$39.00/月`)** 作为 1B/2B/4B 封顶对照及按量/免费额度。 |
 | **2026-12-16 11:55** | 🔄 `12-16` 迁移扩围与新站挖掘 | 在 `10:13` 全量复核基础上新增确认 `1214`：**火山引擎方舟**、**OpenGateway UltraFast**（`Eco` 仍锁 `1017`）、**OrcaRouter**（`$0.15/M` 输入）、**Infron.ai**、**EmpirioLabs AI**（`$0.1125/$0.45`）及 **百度千帆**（公布 1M/RPM60/`reasoning_effort=none` 规格）；**OR `1214:batch`** 新接入 **Morph**；另挖掘 **Verda Inference**（欧区 `$0.15/$0.006`）与 **AnyRouter**（`1214` 聚合）。 |
