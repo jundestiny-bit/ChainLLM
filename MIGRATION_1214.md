@@ -5,7 +5,7 @@
 **官方 `1214` 发布动态、别名切换状态与第三方推理平台迁移进度雷达**
 
 [![Target](https://img.shields.io/badge/Migration-1017%20%E2%86%92%201214-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/updates/)
-[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--16%2010%3A13%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
+[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--16%2011%3A55%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
 [![Back](https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20%E8%BF%94%E5%9B%9E%E4%B8%BB%E6%A6%9C-ChainLLM%20README-0ea5e9?style=flat-square)](./README.md)
 [![Calculator](https://img.shields.io/badge/GitHub%20Pages-%E4%BA%A4%E4%BA%92%E5%BC%8F%E6%88%90%E6%9C%AC%E8%AE%A1%E7%AE%97%E5%99%A8-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 
@@ -14,7 +14,7 @@
 ---
 
 > [!IMPORTANT]
-> **追踪口径说明（截至 `2026-12-16 10:13 UTC+8`）**：
+> **追踪口径说明（截至 `2026-12-16 11:55 UTC+8`）**：
 > - `DeepSeek-V4.1-Flash-1214` 于 **`2026-12-14`** 正式发布，全网第三方生态正处于首批同步窗口期。
 > - **状态标签**：`✅ 已上线 1214`（已见明确模型 ID / 端点） · `🔄 别名已切`（`deepseek-flash` / `latest` 已指向 `1214`） · `📋 官方目录`（确认列名、未实测直连调用） · `⏳ 待上线`（官方预告、未确认可用） · `📌 仍锁定 1017`（官网锁定 `1017` 快照，未见 `1214` 公告） · `🔍 未见公开声明`（未检索到迁移公告或页面受限）。
 > - **统计边界**：目录与公开报价不代表账户实测；版本化 ID 也可能被平台重指向；以下不把 `1214` 衍生版（Uncensored / Abliterated / Silk / OrcaCyber）计作标准快照。
@@ -40,23 +40,24 @@
 | 状态分类 | 平台 / 渠道 | 核心进展摘要 |
 | :--- | :--- | :--- |
 | **`✅ 已上线 1214`** | **DeepSeek 官方（国际站 / 国内站）** | 网页、App、API（`deepseek-flash`）全量切换 `1214`，定价不变；HF / ModelScope 同步开源。 |
-| **`✅ 已上线 1214`** | **OpenRouter** *(41 条标准报价 + 1 条可选档)* | 本次标准路由报价 **`$15.61/1B`** 起，另有 Ultrafast、`:batch` 与 `:free`。`latest` 与 `latest:tee` 均指向 `1214`；旧 `1017` 用量与独立 ID 保留。 |
+| **`✅ 已上线 1214`** | **OpenRouter** *(41 条标准报价 + `:batch` + `:free`)* | 标准路由报价 **`$15.61/1B`** 起，另有 Ultrafast、`:batch`（`$16.46/1B`，`12-16` 新接入 Morph）与 `:free`。`latest` 与 `latest:tee` 均指向 `1214`；旧 `1017` 用量与独立 ID 保留。 |
 | **`✅ 已上线 1214`** | **Vercel AI Gateway、Inference.net 直连** | Vercel 列 12 家供应商，逐项 `Free Credit: No`；Inference.net 直连 **`$37.64/1B`**，与 Vercel 路由分列。 |
 | **`✅ 已上线 1214`** | **UnoRouter、MartLLM、NagaAI** | 各有独立 `1214` 型号页；按页面低价分别约 **`$3.71 / $6.31 / $7.80`** 每 1B，非稳定成交价或 ZDR 保证。 |
-| **`✅ 已上线 1214`** | **PPIO 派欧云** *(国内独立模型页)* | 已上线 `deepseek/deepseek-v4.1-flash-1214` 独立模型介绍与接入页（单价以控制台为准）。 |
-| **`✅ 已上线 1214`** | **AIHubMix、TeamoRouter、Runware 直连、Qveris** | `12-15 18:10` 新收录：`AIHubMix`（`$0.1617/$0.6468`）、`TeamoRouter`（官方价 85 折 + `:free`）、`Runware 直连`（恒定 `$52.80/1B` + `$2` 赠金）、`Qveris`（Credits 计价）。 |
-| **`✅ 已上线 1214`** | **Fireworks AI、Nous Portal、TokenRouter、AI/ML API、CoralBricks、SandBase** | `12-15 14:45` 复核新确认上线：`Fireworks` Ready、`Nous` `$0.08/$0.10`（与 `1017` 并存）、`TokenRouter` `$0.15/$0.60`、`CoralBricks` 全档位公告、`SandBase` `$0.30/$0.006/$1.20`、`AI/ML API` 标准+去审查版。 |
+| **`✅ 已上线 1214`** | **PPIO 派欧云、火山引擎方舟** | `PPIO` 已上线 `1214` 独立模型页；`12-16` 新确认 **火山引擎方舟** 上线 `deepseek-v4-1-flash-1214` 详情页（公开单价待核）。 |
+| **`✅ 已上线 1214`** | **OpenGateway UltraFast、OrcaRouter、Infron.ai、EmpirioLabs AI** | `12-16` 新确认：`OpenGateway UltraFast` 标为 `1214` 低延迟调优（`Eco` 仍锁 `1017`）；`OrcaRouter` `$0.15/M` 输入；`Infron.ai` 上线 `1214` 页；`EmpirioLabs` `$0.1125/$0.45`。 |
+| **`✅ 已上线 1214`** | **AIHubMix、TeamoRouter、Runware 直连、Qveris、Verda Inference、AnyRouter** | `AIHubMix`（`$0.1617/$0.6468`）、`TeamoRouter`（85 折）、`Runware 直连`（`$52.80/1B`）、`Qveris`（Credits）；`12-16` 新增 `Verda`（欧区 `$0.15/$0.006`）与 `AnyRouter`（BYOK/Infron/Qiniu 聚合）。 |
+| **`✅ 已上线 1214`** | **Fireworks AI、Nous Portal、TokenRouter、AI/ML API、CoralBricks、SandBase** | `Fireworks` Ready、`Nous` `$0.08/$0.10`（与 `1017` 并存）、`TokenRouter` `$0.15/$0.60`、`CoralBricks` 全档位公告、`SandBase` `$0.30/$0.006/$1.20`、`AI/ML API` 标准+去审查版。 |
 | **`✅ 已上线 1214`** | **Cloudflare Workers AI** | 独立 `1214` ID 已上线；`2026-12-28` 起旧 `1017` ID 将改由 `1214` 服务（未公布时刻）。 |
 | **`✅ 已上线 1214`** | **DreamTo** *(补充观察)* | `dreamto.ai/deepseek-v4-1-flash-1214` 已通过转接 DeepSeek 官方 API 提供 `1214`。 |
 | `✅ 已上线 1214` | **RouterPlus、LLM Gateway、EvoLink、Novita、NanoGPT** | 已见官方 `1214` 路线，部分与 `1017` 并存。 |
 | `✅ 已上线 1214` | **Together Serverless、Modal、Perplexity Orchestrator** | Together 直连 FP4；Modal 直连标准和 Fast 与网关报价分列；Perplexity `1214` 为独立付费 ID。 |
 | `✅ 已上线 1214` | **Fireworks Serverless、Inworld、Ollama Cloud** | 可用独立 `1214` ID；不代表原有别名或加速档同步迁移。 |
 | `✅ 已上线 1214` | **OpenCode Go / Console、OpenDesign 标准线、OpenKodo 套餐** | OpenCode Go 普通与 Fast、Console 四个入口均标 `1214`；OpenDesign Eco 未锁版；OpenKodo 新规两版共享额度。 |
-| `✅ 已上线 1214` | **腾讯云 TokenHub、阿里云百炼、百度千帆推理 API V2** | 腾讯托管与原厂直供分开计费；百炼已列按量与 Token Plan 双入口；千帆 12 月 15 日上新。 |
+| `✅ 已上线 1214` | **腾讯云 TokenHub、阿里云百炼、火山引擎方舟、百度千帆推理 API V2** | 腾讯托管与原厂直供分开计费；百炼已列按量与 Token Plan 双入口；方舟上线 `1214` 详情页；千帆确认 1M/RPM60 规格。 |
 | `📋 官方目录` | **Chutes、Concentrate.ai、AI 速汇、Kilo、DeepInfra、Command Code 普通版** | 官方目录明确列 `1214`（`Chutes` 目录价更新为 `$0.35/$0.049/$1.40`，在 OR 有 `1214` 路线）；直连未实测。 |
 | `🔍 未见公开声明` | **OpenDesign Eco、Command Code Fast / Ultrafast、CodingPass** | 见 §3.3。已有产品或报价不代表已确认底模为 `1214`。 |
-| **`📌 仍锁定 1017`** | LiteLLM 目录、OpenScale、OpenGateway、Engy / LLMTR、Straitly、50X AI、Morph 直连、Entrim、BazaarLink、UplinkSwitch、DeepRelay.ai、Fortytwo Network、Doubleword、APInex、Kado、ModelScope（`1017` API 页） | 仅列尚未确认 `1214` 的直连渠道；不据此推断同名网关路线或权重下载状态。 |
-| **`🔍 未见公开声明`** | OrcaRouter、Infron.ai、Helve、SrotGateway、packet.ai、Numes、火山引擎方舟、硅基流动、华为云 MaaS、模力方舟 | 暂未检索到 `1214` 上线或切换公告（部分非锁定 `flash` 端点若直转官方或已隐式跟随，但官方未发声明，不作猜测）。 |
+| **`📌 仍锁定 1017`** | LiteLLM 目录（注：已开始收录 Fireworks `1214` 路由）、OpenScale、OpenGateway (`Eco`)、Engy / LLMTR、Straitly、50X AI、Morph 直连、Entrim、BazaarLink、UplinkSwitch、DeepRelay.ai、Fortytwo Network、Doubleword、APInex、Kado、ModelScope（`1017` API 页） | 仅列尚未确认 `1214` 的直连渠道；不据此推断同名网关路线或权重下载状态。 |
+| **`🔍 未见公开声明`** | Helve、SrotGateway、packet.ai、Numes、硅基流动、华为云 MaaS、模力方舟 | 暂未检索到 `1214` 上线或切换公告（部分非锁定 `flash` 端点若直转官方或已隐式跟随，但官方未发声明，不作猜测）。 |
 
 ---
 
@@ -83,7 +84,10 @@
 | **Nous Portal** | `📋 官方目录` | `deepseek/deepseek-v4.1-flash-1214` | ✅ 独立条目 | 输入 / 输出 `$0.10 / $0.40` / 1M；缓存读价待核，不推断 `latest` 已切 | [模型目录](https://portal.nousresearch.com/models) |
 | **Kilo** | `📋 官方目录` | `deepseek/deepseek-v4.1-flash-1214` | — | 页面引用 OpenRouter 价格，输入 / 输出 `$0.10 / $0.40` / 1M；不将展示的 `$0.00` 视为缓存免费承诺 | [模型页](https://kilo.ai/models/deepseek-deepseek-v4-1-flash-1214) |
 | **DreamTo** *(补充观察)* | `✅ 已上线 1214` | 标注通过转接 DeepSeek 官方 API 提供 `deepseek-v4.1-flash-1214` | — | 补充观察节点 | [DreamTo 1214](https://www.dreamto.ai/deepseek-v4-1-flash-1214) |
-| **OrcaRouter / Infron.ai / Helve** | `🔍 未见公开声明` | 未检索到 `1214` 迁移公告（`OrcaRouter` `deepseek-v4.1-flash-free` 为非后缀路由，`Helve` 随 OR 透传） | — | 待各网关后续公告 | — |
+| **OrcaRouter** | `✅ 已上线 1214` | 同一 API Key 下独立可调用 `deepseek-v4.1-flash-1214`（1M 上下文） | ✅ | 输入 `$0.15/M`（另发量化 `GGUF` 与 `OrcaCyber` 衍生版） | [1214 对比](https://www.orcarouter.ai/zh-CN/compare/deepseek-v4.1-flash-vs-deepseek-v4.1-flash-1214) |
+| **Infron.ai** | `✅ 已上线 1214` | `deepseek/deepseek-v4.1-flash-1214` | ✅ | 已上线 `1214` 模型与报价页 | [Infron 1214](https://infron.ai/models/deepseek/deepseek-v4.1-flash-1214) |
+| **AnyRouter** | `✅ 已上线 1214` | `deepseek/deepseek-v4.1-flash-1214` | — | 支持路由至 DeepSeek BYOK、Infron、Qiniu 等上游（单价待核） | [AnyRouter 1214](https://anyrouter.dev/model/deepseek/deepseek-v4.1-flash-1214) |
+| **Helve** | `🔍 未见公开声明` | 未检索到 `1214` 迁移公告（`Helve` 随 OR 透传） | — | 待后续公告 | — |
 
 <details>
 <summary>📊 展开 12-16 1214 网关分上游报价（OpenRouter / Vercel）</summary>
@@ -195,6 +199,9 @@
 | **Together Serverless** | `✅ 已上线 1214` | `deepseek-ai/DeepSeek-V4.1-Flash-1214`（FP4），与 `1017` 标准档（FP8）并存 | `$0.24 / $0.0048 / $0.96` ≈ `$74.90/1B`，比 `1017` 标准档低 `20%`，量化不同 | [型号页](https://www.together.ai/models/deepseek-v4-1-flash-1214) · [目录](https://docs.together.ai/docs/serverless/models) |
 | **Modal** | `✅ 已上线 1214` | `deepseek-ai/DeepSeek-V4.1-Flash-1214`，另有 `-Fast` | 标准 `$0.25 / $0.005 / $1.00` ≈ `$78.03/1B`；Fast `$0.50 / $0.01 / $2.00` ≈ `$156.05/1B`；直连正文 ZDR 不外推网关 | [标准](https://modal.com/library/deepseek/deepseek-v4-1-flash-1214) · [Fast](https://modal.com/library/deepseek/deepseek-v4-1-flash-1214-fast) · [ZDR](https://modal.com/docs/guide/security#zero-data-retention-zdr) |
 | **Novita** | `✅ 已上线 1214` | `deepseek/deepseek-v4.1-flash-1214`（Novita 托管，FP8） | `$0.30 / $0.006 / $1.20` ≈ `$93.63/1B`；另有旧 `1017` | [发布公告](https://blogs.novita.ai/deepseek-v4-1-flash-1214-on-novita-ai/) · [模型页](https://novita.ai/models/model-detail/deepseek-deepseek-v4-1-flash-1214) |
+| **OpenGateway (`UltraFast`)** | `✅ 已上线 1214` | `deepseek/deepseek-v4.1-flash-ultrafast` 明确标为 `1214` 低延迟调优版（`Eco` 仍锁 `1017`） | `Eco` `$9.36/1B`；`UltraFast` 维持 `-30% / -50%` | [UltraFast](https://opengateway.ai/models/deepseek/deepseek-v4.1-flash-ultrafast) |
+| **EmpirioLabs AI** | `✅ 已上线 1214` | `deepseek-v4-1-flash-1214`（与 `1017` 并存） | 输入 `$0.1125` / 输出 `$0.450` / 1M + 隐式缓存读取 | [EmpirioLabs 1214](https://empiriolabs.ai/models/deepseek-v4-1-flash-1214) |
+| **Verda Inference** | `✅ 已上线 1214` | 欧洲节点 `1214`（1M 上下文） | 输入 `$0.15` / 缓存 `$0.006` / 1M（输出单价待核） | [Verda 1214](https://verda.com/blog/deepseek-v4-1-flash-1214) |
 | **Chutes** | `📋 官方目录` | 官方语言模型目录列 `DeepSeek V4.1 Flash-1214` 为 TEE；直连调用 ID 待核 | `$0.35 / $0.049 / $1.40` ≈ `$145.15/1B`（与当期 OR 折扣价不同）；TEE 不等于审计后 ZDR | [官方目录](https://chutes.ai/models/?type=language) |
 | **Fireworks AI** | `✅ 已上线 1214` | `accounts/fireworks/models/deepseek-v4p1-flash-1214`，直连 Serverless 标为 Ready | `$0.15 / $0.003 / $0.60` ≈ `$46.82/1B`；不代表旧 `1017` Flex / Ultra-fast 已切 | [官方模型页](https://fireworks.ai/models/deepseek-ai/deepseek-v4p1-flash-1214) |
 | **Inworld** | `✅ 已上线 1214` | `inworld/models/deepseek-v4.1-flash-1214`，上下文 `524.3K` / 最大输出 `131.1K` | `$0.30 / $0.006 / $1.20` ≈ `$93.63/1B`；不据此认定请求全部自托管 | [API 示例与价格](https://inworld.ai/models/inworld-models-deepseek-v4-1-flash-1214) |
@@ -231,7 +238,7 @@
 
 | 渠道 | 迁移状态 | 当前状态与说明 |
 | :--- | :---: | :--- |
-| **Perplexity Orchestrator** | `✅ 已上线 1214` | [独立付费 ID](https://docs.perplexity.ai/docs/orchestrator/models) `perplexity/deepseek-v4.1-flash-1214`：`$0.30 / $0.006 / $1.20` ≈ `$93.63/1B`，Tier 0，`262,144 / 65,536`。旧无后缀 ID 仍指旧版，限免标至 `12-15`，不套用到新版。 |
+| **Perplexity Orchestrator** | `✅ 已上线 1214` | [独立付费 ID](https://docs.perplexity.ai/docs/orchestrator/models) `perplexity/deepseek-v4.1-flash-1214`：`$0.30 / $0.006 / $1.20` ≈ `$93.63/1B`，Tier 0，`262,144 / 65,536`。旧无后缀 ID 限免已于 `12-15` 结束，不套用到新版。 |
 | **packet.ai** | `🔍 未见公开声明` | [计费文档](https://dash.packet.ai/docs/token-factory-billing)：北京时间 `12-16 08:00` 起 API / Playground 用量从钱包扣费，之前请求不追扣。[活动页](https://packet.ai/token-factory-free) NVFP4 标输入 / 输出 `$0.23 / $0.85`，未核缓存价、当前实扣和具体版本，不算每 1B。 |
 | **APInex** | `📌 仍锁定 1017` | 免费端点 `free/deepseek-v4.1-flash` 仍标明 `1017`（`15 RPM`），未见 `1214` 公告。 |
 | **Numes** | `🔍 未见公开声明` | 未见 `1214` 迁移公告（**SandBase** 已上线 `1214`，见 3.2）。 |
@@ -244,9 +251,10 @@
 | **PPIO 派欧云** | **`✅ 已上线 1214`** | 已上线 `deepseek/deepseek-v4.1-flash-1214` 独立模型介绍与接入页（单价以控制台为准）。[PPIO 1214](https://ppio.com/model/deepseek/deepseek-v4.1-flash-1214) |
 | **腾讯云 TokenHub** | `✅ 已上线 1214`<br>`🔄 别名已切` | [模型表](https://cloud.tencent.com/document/product/1823/130051)同时列原厂直供 `deepseek/deepseek-flash`（`1214`）和托管双版本。[通用 Token Plan 个人版 3 折](https://cloud.tencent.com/document/product/1823/140042)只覆盖托管 `1017`（至 `12-16 12:00`）与 `1214`（至 `12-31 12:00`），均为北京时间。[闲时 / 高峰](https://cloud.tencent.com/document/product/1823/133811) `1,872.6 / 3,745.2` 积分/1B；原厂直供仍为 `6,242 / 12,484`。 |
 | **阿里云百炼** | `✅ 已上线 1214` | `deepseek-v4.1-flash-1214` 与 `1017` 并存。[北京按量](https://help.aliyun.com/zh/model-studio/model-pricing) `1214` 闲时 `¥1 / ¥0.02 / ¥4`、忙时 `¥2 / ¥0.04 / ¥8`（[缓存读](https://help.aliyun.com/zh/model-studio/context-cache)按输入 2%）。[Token Plan 个人版、团队版](https://help.aliyun.com/zh/model-studio/token-plan-product-updates)另列限时夜间五折，不与按量价格叠算。 |
-| **百度千帆** | `✅ 已上线 1214` | [官方更新记录](https://cloud.baidu.com/doc/qianfan/s/Kmh4stnjp#2026%E5%B9%B412%E6%9C%88)列 12 月 15 日推理服务 API V2（文本生成）上新 `1214`；未给具体时刻与独立新单价页，不外推到 Token Plan。 |
+| **火山引擎方舟 (`Volcengine Ark`)** | **`✅ 已上线 1214`** | `12-15 / 12-16` 上线 [`deepseek-v4-1-flash-1214`](https://ark.volcengine.com/region:cn-beijing/model/detail?name=deepseek-v4-1-flash-1214) 详情页（公开单价待核）。 |
+| **百度千帆** | `✅ 已上线 1214` | [官方更新记录](https://cloud.baidu.com/doc/qianfan/s/Kmh4stnjp#2026%E5%B9%B412%E6%9C%88)确认 `deepseek-v4.1-flash-1214`（1M 上下文、`[1, 393216]` 输出、`RPM=60`、支持 `reasoning_effort=none`）；公开人民币单价暂未披露，不外推到 Token Plan。 |
 | **ModelScope 魔搭** | `🔍 权重已开源 / API 未切` | [`deepseek-ai/DeepSeek-V4.1-Flash-1214`](https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214) 已按 MIT 协议同步开源权重（4.4k 下载量）；但 `API-Inference` 托管页目前仅见 `1017`（`2 魔粒/次`），尚无切换 `1214` 公告。 |
-| **火山引擎方舟 / 硅基流动 / 华为云 MaaS / 模力方舟** | `🔍 未见公开声明` | 截至 `2026-12-15 15:25 UTC+8` 均未检索到 `1214` 上线或替换 `1017` 的官方公告。 |
+| **硅基流动 / 华为云 MaaS / 模力方舟** | `🔍 未见公开声明` | 截至 `2026-12-16 11:55 UTC+8` 均未检索到 `1214` 上线或替换 `1017` 的官方公告。 |
 
 ### 3.5 预告与非标准快照
 

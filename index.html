@@ -333,7 +333,7 @@
         <h1 class="brand-title">
           ⚡ ChainLLM · DeepSeek V4.1 Flash 1017 性价比雷达
           <span class="badge badge-blue">1M Context</span>
-          <span class="badge badge-green">核查更新 2026-12-16 10:13 UTC+8</span>
+          <span class="badge badge-green">核查更新 2026-12-16 11:55 UTC+8</span>
         </h1>
         <p class="brand-sub">
           以 <code>DeepSeek V4.1 Flash 1017</code> 为基准，原厂别名 <code>deepseek-flash</code> 已切至 1214。版本筛选按平台状态，具体报价以各行的模型与路由为准。
@@ -535,7 +535,8 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
-          <li><strong>2026-12-16 10:13 (UTC+8) · 1017 报价与 1214 迁移：</strong>复核 UnoRouter、NagaAI、MartLLM、Inference.net、OpenRouter 和 Vercel，更新 OpenCode、OpenKodo、百炼与腾讯云活动；移除旧限免和未复现的历史报价，补 Console Fast。<a href="https://github.com/jundestiny-bit/ChainLLM/blob/main/MIGRATION_1214.md">迁移页</a>另列 Together、Modal 直连及两家网关 1214 快照。</li>
+          <li><strong>2026-12-16 11:55 (UTC+8) · 12-16 迁移扩围与新站挖掘：</strong>在 10:13 全量复核基础上新增确认上线 1214：火山引擎方舟、OpenGateway UltraFast（Eco 仍锁 1017）、OrcaRouter（$0.15/M 输入）、Infron.ai、EmpirioLabs AI（$0.1125/$0.45）及百度千帆（1M/RPM60/reasoning_effort=none）；OR 1214:batch 新接入 Morph；另新增 Verda Inference 与 AnyRouter（详见 MIGRATION_1214.md）。</li>
+          <li><strong>2026-12-16 10:13 (UTC+8) · 1017 报价与 1214 复核：</strong>复核 UnoRouter、NagaAI、MartLLM、Inference.net、OpenRouter 和 Vercel，更新 OpenCode、OpenKodo、百炼与腾讯云活动；移除旧限免和未复现的历史报价，补 Console Fast。<a href="https://github.com/jundestiny-bit/ChainLLM/blob/main/MIGRATION_1214.md">迁移页</a>另列 Together、Modal 直连及两家网关 1214 快照。</li>
           <li><strong>2026-12-15 18:10 (UTC+8) · 新增 4 站 + OR :batch + Vercel 纠偏：</strong>新增 AIHubMix（1017 4 折 $19.35*/1B，支持 1214）、TeamoRouter（官方价 85 折 $39.79/$79.59/1B + :free 需 $5 起充）、Runware 直连（恒定 $52.80/1B + $2 赠金 + 企业 ZDR，远低于 Vercel 路由 $84.45）及 Qveris（1214 Credits 计价）；OpenRouter 新增 1214:batch（$16.46/1B）；Vercel 1214 详情页实标 DeepInfra 51% off 输入 $0.10/M（$26.48/1B）。</li>
           <li><strong>2026-12-15 15:25 (UTC+8) · 仓内交叉核对与视觉排版优化：</strong>同步更新腾讯云 TokenHub 1017 3 折已于 12:00 到期（恢复刊例价 6,242 / 12,484 积分/1B）与 MartLLM 12-14 回弹价（$13.57/1B）；为交互式比价表增加 1017 / 1214 版本状态徽标，并优化 MIGRATION_1214.md 与 README.md 表格分层排版。</li>
           <li><strong>2026-12-15 14:45 (UTC+8) · 1017→1214 迁移进度全网复核：</strong>新确认上线 1214：Fireworks AI、Nous Portal（$0.08/$0.10）、TokenRouter（$0.15/$0.60）、CoralBricks（全档位）、SandBase（$0.30/$0.006/$1.20）及 AI/ML API（含去审查版）；OpenRouter 新增 1214:free 页但 :tee 实查描述仍标 1017；Chutes 目录价更新为 $0.35/$0.049/$1.40；Together / Modal / OpenDesign Eco 仍待上线，NagaAI / OpenGateway / MartLLM / 国内四大云仍锁 1017 或未声明（详见 MIGRATION_1214.md）。</li>
@@ -3998,7 +3999,7 @@
         .map((item) => {
           const dsVer = (item.id.includes("ds-official") || item.id.includes("coralbricks") || item.id.startsWith("opencode-console-") || item.id === "opencode-flash-free")
             ? "switched"
-            : (item.isOpenRouter || /vercel|fireworks|nous|tokenrouter-com|aimlapi|sandbase|inference-net|nanogpt|routerplus|llmgateway|inworld|novita|cloudflare|tencent|ppio|aihubmix|teamorouter|runware-direct|^martllm$|^naga-min$|^unorouter-|^bailian-tokenplan$|^overseas-std$/.test(item.id))
+            : (item.isOpenRouter || /vercel|fireworks|nous|tokenrouter-com|aimlapi|sandbase|inference-net|nanogpt|routerplus|llmgateway|inworld|novita|cloudflare|tencent|ppio|aihubmix|teamorouter|runware-direct|og-ultrafast|orcarouter|infron|empiriolabs|volcengine|ark|^martllm$|^naga-min$|^unorouter-|^bailian-tokenplan$|^overseas-std$/.test(item.id))
               ? "dual"
               : "1017-only";
           return { ...item, _dsVer: dsVer, _calc: calculateProviderCost(item, state) };
