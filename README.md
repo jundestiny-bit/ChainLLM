@@ -35,10 +35,10 @@
 | :--- | :--- | :---: | :--- |
 | **极客个人 · 月耗 `< 1B ~ 4B`**<br>追求低单价，能接受小额实账验证 | **OpenGateway `Flash Eco`** *(≤256K)* / **NagaAI**<br>或 **MartLLM** / **SrotGateway** | **`$9.36 ~ $12.47`** | 按表中起价，比官方高峰（`$93.63`）省约 **87%–90%**。`NagaAI` 分项低价不一定同时可得；`MartLLM` 取型号页挂价；`Eco` 超 `256K` 按全单 2× 估算。 |
 | **稳定按量 · 固定 `1017` 版本**<br>重度工具调用 / 高输出比任务 | **OpenRouter → Relace** / **Sail Research**<br>或 **OpenScale 按量** | **`$17.73 ~ $23.81`** *(未计 OR 充值费)*<br>或 **`$20.27`** | `Relace` 输出仅 `$0.10/M`；`Sail` 缓存读降至 `$0.0003/M`，但本负载总价反升。`OpenScale` 支持固定 ID。 |
-| **重度单 Agent · 月耗 `≥ 4B`**<br>全天候挂机、长上下文连续调试 | **OpenScale Unlimited Lite** *(或 **CoralBricks**)* | **`$39.00 / 月`** *(或 **`$9.99/月`**)* | `OpenScale` 首周 `$8` 后 `$39/月`（无 5h/7d 限流，拐点 `1.92B`）；**CoralBricks** `12-14` 上线 `$9.99/月` 个人无限订阅（`91 tok/s`，未独立审计 ZDR）。 |
-| **国内直连 / 企业合规 / SLA**<br>需要人民币发票、免出海、大厂保障 | **DeepSeek 官方（闲时）** / **火山引擎方舟**<br>或 **硅基流动 / 腾讯云 TokenHub** | **`¥312.10`** *(闲时)*<br>火山经济档约 8 折 | 法定节假日与夜间/周末全天闲时（`¥1 / ¥0.02 / ¥4`）；`阿里云百炼` 22:00–08:00 限时 5 折 Credits；合资格新客首购见下表。 |
+| **重度单 Agent · 月耗 `≥ 4B`**<br>全天候挂机、长上下文连续调试 | **OpenScale Unlimited Lite** *(封顶对照)* | **`$39.00 / 月`** | `OpenScale` 首周 `$8` 后 `$39/月`（无 5h/7d 限流，拐点 `1.92B`）；其余海外/国内包月订阅详见 **[ai-subscription](https://github.com/jundestiny-bit/ai-subscription)**。 |
+| **国内直连 / 企业合规 / SLA**<br>需要人民币发票、免出海、大厂保障 | **DeepSeek 官方（闲时）** / **火山引擎方舟**<br>或 **硅基流动 / 腾讯云 TokenHub / PPIO** | **`¥312.10`** *(闲时)*<br>火山经济档约 8 折 | 法定节假日与夜间/周末全天闲时半价（`¥1 / ¥0.02 / ¥4`）；国内 `Token Plan` 套餐详见 **[ai-subscription](https://github.com/jundestiny-bit/ai-subscription)**。 |
 | **强隐私敏感源码（ZDR 刚需）**<br>禁止请求正文落盘或用于模型训练 | **OpenScale（开启账户 ZDR）** / **50X AI** *(谷)*<br>或 **Engy 直连** / **Straitly** / **Entrim** *(欧盟)* | **`$20.27 ~ $28.09`**<br>*(Entrim `$63.28`)* | `OpenScale` 开启 ZDR 后 Chat 不存正文；`50X AI`（谷 `$22.75`）承诺零留存；`Straitly` 默认开启 ZDR（`$5` 起充）；`Entrim` 欧盟默认内存 ZDR；**避开** `Chutes`（非 TEE）。 |
-| **零成本体验 / 低频备用兜底** | **OrcaRouter Free** *(1017·ZDR)* / **TokenRouter.com** *(1017·ZDR)*<br>或 **APInex** *(15 RPM)* / **SandBase** *(30 RPM)* / **Helve** | **`$0` / 体验额度** | `OrcaRouter Free` 与 `TokenRouter.com` 均支持 `1017` + **ZDR**；不再按 `Perplexity` / `packet.ai` 原限免价选型；`APInex` `15 RPM` / `SandBase` `30 RPM` 免绑卡；`Helve` 送 `$1`。 |
+| **零成本体验 / 低频备用兜底** | **OrcaRouter Free** *(ZDR)* / **TokenRouter.com** *(1017/1214·ZDR)*<br>或 **APInex** *(15 RPM)* / **SandBase** *(30 RPM)* / **Helve** | **`$0` / 体验额度** | `OrcaRouter Free`（10 RPM/50 RPD）与 `TokenRouter.com`（`1017-free` / `1214-free`）均支持 **ZDR**；`APInex` `15 RPM` / `SandBase` `30 RPM` 免绑卡；`Helve` 送 `$1`。 |
 
 ---
 
@@ -216,7 +216,7 @@
 | 🆕 **Qianwen AI Platform** *(`1017`)* | `$0.283` | `$0.00566` | `$1.131` | **`$88.27`** | **`12-14` 新增**：LiteLLM 目录 `qwen_ai_platform/deepseek-v4.1-flash-1017`（1M 上下文） | ⚠️ ZDR 待核 |
 
 <details>
-<summary><b>📂 展开 Tier 3 其余 30 个节点（第 11–40 名）</b></summary>
+<summary><b>📂 展开 Tier 3 其余 31 个节点（第 11–41 名）</b></summary>
 
 | 平台 / 路由节点 | 未命中输入 | 缓存读取 | 输出 | 1B 成本 | 时段 / 版本 / 费用规则 | ZDR 与数据处理状态 |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
@@ -476,6 +476,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-16 18:04** | 🎨 校准矩阵配图与折叠计数 | 同步清理 `README.md` 决策矩阵与 [decision-matrix.svg](./assets/decision-matrix.svg) 中已迁出的订阅残留（Card 2 收敛为 `OpenScale $39/月` + `ai-subscription` 跳转，Card 5 对齐国内按量直连，Card 6 补入 `TokenRouter 1214-free`）；修正 `Tier 3` 折叠标题计数（`30 → 31` 个节点）并同步 [cost-chart.svg](./assets/cost-chart.svg) 更新时间戳。 |
 | **2026-12-16 17:53** | ➕ 新增中转站与年末优惠 | ① **新增平台**：**Conifer**（`$93.63/1B`，明确列为 6 个 Zero Retention 零留存主机之一）与 **Netlify AI Gateway & Agent Runners**（`1214` 零配置接入）；② **既有网关扩围与优惠**：**Requesty** 上线 `1214` 多上游（含 `DeepInfra FP8` `$26.52/1B` + 5%、EU 零留存节点及 Free Tier `200 req/day`）；**TokenRouter** 新增 `1214-free`（`$0.00/1M`）与 `1017-free` 并列；**SandBase** 付费 `deepseek/deepseek-v4.1-flash` 维持 5 折（`$46.82/1B`）；**OrcaRouter Free** 明确 `$0` 账户限 `10 RPM / 50 RPD`。 |
 | **2026-12-16 12:45** | 📦 包月订阅统一迁移至 `ai-subscription` | 将海外与国内包月/Token Plan 订阅（OpenCode Go、OpenKodo、OpenDesign、UplinkSwitch 2× 月包、CoralBricks `$9.99/月`、DeepRelay.ai `$0.99/$4.99`、NanoGPT Pro、TokenRouter.io、Perch AI、Cindy.app 托管月付、DeepAI Pro 及国内 Token Plan 个人版/资源包）统一迁出至 **[ai-subscription](https://github.com/jundestiny-bit/ai-subscription)** 维护；`ChainLLM` 仅保留 **OpenScale Unlimited Lite (`$39.00/月`)** 作为 1B/2B/4B 封顶对照及按量/免费额度。 |
 | **2026-12-16 11:55** | 🔄 `12-16` 迁移扩围与新站挖掘 | 在 `10:13` 全量复核基础上新增确认 `1214`：**火山引擎方舟**、**OpenGateway UltraFast**（`Eco` 仍锁 `1017`）、**OrcaRouter**（`$0.15/M` 输入）、**Infron.ai**、**EmpirioLabs AI**（`$0.1125/$0.45`）及 **百度千帆**（公布 1M/RPM60/`reasoning_effort=none` 规格）；**OR `1214:batch`** 新接入 **Morph**；另挖掘 **Verda Inference**（欧区 `$0.15/$0.006`）与 **AnyRouter**（`1214` 聚合）。 |
