@@ -333,7 +333,7 @@
         <h1 class="brand-title">
           ⚡ ChainLLM · DeepSeek V4.1 Flash 1017 性价比雷达
           <span class="badge badge-blue">1M Context</span>
-          <span class="badge badge-green">核查更新 2026-12-16 11:55 UTC+8</span>
+          <span class="badge badge-green">核查更新 2026-12-16 17:53 UTC+8</span>
         </h1>
         <p class="brand-sub">
           以 <code>DeepSeek V4.1 Flash 1017</code> 为基准，原厂别名 <code>deepseek-flash</code> 已切至 1214。版本筛选按平台状态，具体报价以各行的模型与路由为准。
@@ -536,6 +536,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-16 17:53 (UTC+8) · 新增中转站与年末优惠：</strong>新增 Conifer（$93.63/1B，零留存主机）与 Netlify AI Gateway（1214 零配置）；Requesty 上线 1214 多上游（DeepInfra FP8 $26.52/1B + 5%、EU ZDR 节点及 Free Tier 200 次/天）；TokenRouter 新增 1214-free（$0.00/1M）；SandBase 付费维持 5 折（$46.82/1B）；OrcaRouter Free 明确 $0 账户限 10 RPM / 50 RPD。</li>
           <li><strong>2026-12-16 12:45 (UTC+8) · 包月订阅统一迁出至 ai-subscription：</strong>将海外与国内包月订阅（DeepRelay.ai 订阅包、百炼 Token Plan 等）统一迁至 <a href="https://github.com/jundestiny-bit/ai-subscription" target="_blank" rel="noopener noreferrer">ai-subscription</a> 维护；计算器仅保留 OpenScale Unlimited Lite（$39/月）作为 1B/2B/4B 封顶对照。</li>
           <li><strong>2026-12-16 11:55 (UTC+8) · 12-16 迁移扩围与新站挖掘：</strong>在 10:13 全量复核基础上新增确认上线 1214：火山引擎方舟、OpenGateway UltraFast（Eco 仍锁 1017）、OrcaRouter（$0.15/M 输入）、Infron.ai、EmpirioLabs AI（$0.1125/$0.45）及百度千帆（1M/RPM60/reasoning_effort=none）；OR 1214:batch 新接入 Morph；另新增 Verda Inference 与 AnyRouter（详见 MIGRATION_1214.md）。</li>
           <li><strong>2026-12-16 10:13 (UTC+8) · 1017 报价与 1214 复核：</strong>复核 UnoRouter、NagaAI、MartLLM、Inference.net、OpenRouter 和 Vercel，更新 OpenCode、OpenKodo、百炼与腾讯云活动；移除旧限免和未复现的历史报价，补 Console Fast。<a href="https://github.com/jundestiny-bit/ChainLLM/blob/main/MIGRATION_1214.md">迁移页</a>另列 Together、Modal 直连及两家网关 1214 快照。</li>
@@ -1485,7 +1486,26 @@
         zdr: "yes",
         zdrLabel: "✅ 企业档支持 ZDR",
         url: "https://requesty.ai/",
-        notes: "12-07新增：高峰+$5%约$98.31/1B（错峰减半$49.16）；BYOK免5%；企业托管支持ZDR"
+        notes: "12-16更新：新增1214多上游（DeepInfra FP8 $26.52/1B+5%等）及Free Tier 200次/天；高峰+$5%约$98.31/1B；企业托管支持ZDR"
+      },
+      {
+        id: "conifer-zdr",
+        faction: "海外零留存网关",
+        entity: "Conifer (conifer.build)",
+        supply: "6 个明确 Zero Retention 主机之一（1M / 384K）",
+        name: "Conifer (Zero Retention 零留存)",
+        category: "tier3",
+        currency: "USD",
+        input: 0.300,
+        cache: 0.006,
+        output: 1.200,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ 明确 Zero Retention",
+        url: "https://www.conifer.build/models/deepseek-v4.1-flash/",
+        notes: "12-16新增：明确列为6个零留存主机之一；未标明1214，充值门槛待核"
       },
       {
         id: "llmgateway",
@@ -3804,7 +3824,7 @@
         zdr: "caution",
         zdrLabel: "⚠️ 未见 ZDR 声明",
         url: "https://www.sandbase.ai/models/deepseek/deepseek-v4.1-flash-free",
-        notes: "12-14新增：deepseek/deepseek-v4.1-flash:free(非1017后缀)，1M上下文；付费$0.30/$1.00"
+        notes: "12-16更新：deepseek/deepseek-v4.1-flash:free(30 RPM，充$10升60 RPM)；付费deepseek-v4.1-flash仍显示5折($46.82/1B)"
       },
       {
         id: "freebuff-client",
@@ -3961,7 +3981,7 @@
         .map((item) => {
           const dsVer = (item.id.includes("ds-official") || item.id.includes("coralbricks") || item.id.startsWith("opencode-console-") || item.id === "opencode-flash-free")
             ? "switched"
-            : (item.isOpenRouter || /vercel|fireworks|nous|tokenrouter-com|aimlapi|sandbase|inference-net|nanogpt|routerplus|llmgateway|inworld|novita|cloudflare|tencent|ppio|aihubmix|teamorouter|runware-direct|og-ultrafast|orcarouter|infron|empiriolabs|volcengine|ark|^martllm$|^naga-min$|^unorouter-|^bailian-tokenplan$|^overseas-std$/.test(item.id))
+            : (item.isOpenRouter || /vercel|fireworks|nous|tokenrouter-com|aimlapi|sandbase|inference-net|nanogpt|routerplus|llmgateway|inworld|novita|cloudflare|tencent|ppio|aihubmix|teamorouter|runware-direct|og-ultrafast|orcarouter|infron|empiriolabs|volcengine|ark|requesty|^martllm$|^naga-min$|^unorouter-|^bailian-tokenplan$|^overseas-std$/.test(item.id))
               ? "dual"
               : "1017-only";
           return { ...item, _dsVer: dsVer, _calc: calculateProviderCost(item, state) };
