@@ -333,7 +333,7 @@
         <h1 class="brand-title">
           ⚡ ChainLLM · DeepSeek V4.1 Flash 1017 性价比雷达
           <span class="badge badge-blue">1M Context</span>
-          <span class="badge badge-green">核查更新 2026-12-16 17:53 UTC+8</span>
+          <span class="badge badge-green">增量核查 2026-12-17 09:22 UTC+8</span>
         </h1>
         <p class="brand-sub">
           以 <code>DeepSeek V4.1 Flash 1017</code> 为基准，原厂别名 <code>deepseek-flash</code> 已切至 1214。版本筛选按平台状态，具体报价以各行的模型与路由为准。
@@ -514,9 +514,9 @@
     <details>
       <summary>📌 OpenCode Go 与 OpenKodo（订阅额度，不计入榜单或计算器）</summary>
       <div style="margin-top:12px;font-size:0.88rem;">
-        <p><a href="https://models.opencode.ai/providers/opencode-go/">OpenCode Go 普通 / Fast</a> 均已切至 1214。<a href="https://opencode.ai/inference/go/v1/models">单用月额度（普通 / Fast）</a>：Go $100 / $20，Plus $200 / $80，Teams 每人 $105 / $25。<a href="https://opencode.ai/docs/console/go/#usage-limits">5 小时 / 周上限</a>为月额度的 20% / 50%，按比例共享、不相加。</p>
+        <p><a href="https://models.opencode.ai/providers/opencode-go/">OpenCode Go 普通 / Fast</a> 均已切至 1214。<a href="https://opencode.ai/inference/go/v1/models">单用月额度（普通 / Fast）</a>：Go $100 / $20，Plus $200 / $80，Teams 每人 $105 / $25。<a href="https://opencode.ai/docs/console/go/#usage-limits">5 小时 / 周上限</a>为月额度的 20% / 50%，按比例共享、不相加。<a href="https://opencode.ai/docs/console/go/">1214 零留存协议</a>按月续，本期至 2026-12-31。</p>
         <p>核对响应中的 <a href="https://opencode.ai/docs/console/api/inference#cost">usage.opencode.allowance</a>。<a href="https://models.opencode.ai/providers/opencode/">Console 目录</a>的普通、Free、Fast 与 Ultra Fast 均标为 1214，不能与 Go 订阅混算。</p>
-        <p><a href="https://openkodo.ai/announcements/plan-upgrade-2026-12">OpenKodo 1017 / 1214 新规</a>：月费 → 单用月上限为 Lite $4.99 → $60、Go $9.9 → $120、Pro $19.9 → $250。Go 的 5 小时 / 7 天上限从 $25 / $50 降至 $20 / $30，<a href="https://openkodo.ai/docs/billing#usage-allowance">多模型按比例共享</a>。未主动切换的老订阅自下次月度重置起生效。</p>
+        <p><a href="https://openkodo.ai/announcements/plan-upgrade-2026-12">OpenKodo 1017 / 1214 新规</a>：月费 → 单用月上限为 Lite $4.99 → $60、Go $9.9 → $120、Pro $19.9 → $250。Go 的 5 小时 / 7 天上限分别为 $18 / $36（15% / 30%），<a href="https://openkodo.ai/docs/billing#usage-allowance">多模型按比例共享</a>。未主动切换的老订阅自下次月度重置起生效。</p>
       </div>
     </details>
 
@@ -536,6 +536,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-17 09:22 (UTC+8) · 增量核查：</strong>修正 TokenRouter.com 1017 付费链接与估价，区分 1214 免费和付费，并将上游 ZDR 标为待确认。同步 Nous Portal 两版价格、OpenKodo 新规与 OpenCode Go 留存期限。</li>
           <li><strong>2026-12-16 17:53 (UTC+8) · 新增中转站与年末优惠：</strong>新增 Conifer（$93.63/1B，零留存主机）与 Netlify AI Gateway（1214 零配置）；Requesty 上线 1214 多上游（DeepInfra FP8 $26.52/1B + 5%、EU ZDR 节点及 Free Tier 200 次/天）；TokenRouter 新增 1214-free（$0.00/1M）；SandBase 付费维持 5 折（$46.82/1B）；OrcaRouter Free 明确 $0 账户限 10 RPM / 50 RPD。</li>
           <li><strong>2026-12-16 12:45 (UTC+8) · 包月订阅统一迁出至 ai-subscription：</strong>将海外与国内包月订阅（DeepRelay.ai 订阅包、百炼 Token Plan 等）统一迁至 <a href="https://github.com/jundestiny-bit/ai-subscription" target="_blank" rel="noopener noreferrer">ai-subscription</a> 维护；计算器仅保留 OpenScale Unlimited Lite（$39/月）作为 1B/2B/4B 封顶对照。</li>
           <li><strong>2026-12-16 11:55 (UTC+8) · 12-16 迁移扩围与新站挖掘：</strong>在 10:13 全量复核基础上新增确认上线 1214：火山引擎方舟、OpenGateway UltraFast（Eco 仍锁 1017）、OrcaRouter（$0.15/M 输入）、Infron.ai、EmpirioLabs AI（$0.1125/$0.45）及百度千帆（1M/RPM60/reasoning_effort=none）；OR 1214:batch 新接入 Morph；另新增 Verda Inference 与 AnyRouter（详见 MIGRATION_1214.md）。</li>
@@ -665,8 +666,8 @@
         unverified: true,
         zdr: "caution",
         zdrLabel: "⚠️ 标准未核实(另供TEE)",
-        url: "https://portal.nousresearch.com/models?onSale=1",
-        notes: "12-13复核稳定：80% off已结束，回调$0.14/$0.54（缓存*按9折估算）；同页新增非锁定Flash Latest($0.03/$0.26)；另有Batch $0.04/$0.15与TEE $0.30/$1.20"
+        url: "https://portal.nousresearch.com/models",
+        notes: "12-17：按 1017 报价测算，缓存读为估值；1214 独立报价 $0.03/$0.46 每 1M（输入/输出），不套用 1017 缓存价。"
       },
       {
         id: "relay-fast",
@@ -3751,8 +3752,8 @@
         id: "tokenrouter-com-free",
         faction: "海外自托管网关",
         entity: "TokenRouter (tokenrouter.com)",
-        supply: "自托管 1017 免费节点 (与 .io 不同实体)",
-        name: "TokenRouter.com (1017-free · ZDR)",
+        supply: "与 tokenrouter.io 不同；免费与付费使用不同 ID",
+        name: "TokenRouter.com (1017-free / 1214-free)",
         category: "free",
         currency: "USD",
         input: 0,
@@ -3762,29 +3763,29 @@
         isFlatMonthly: true,
         isOpenRouter: false,
         unverified: false,
-        zdr: "yes",
-        zdrLabel: "✅ Zero-Retention (ZDR)",
+        zdr: "caution",
+        zdrLabel: "⚠️ ZDR 须启用，上游另核",
         url: "https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017-free/",
-        notes: "12-14新增：锁定1017-free，$0免费+首页声明ZDR；付费5折$46.82/1B(Stripe 0手续费)"
+        notes: "1017-free 和 <a href=\"https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1214-free/\">1214-free</a> 的输入与输出均标 $0；支持 Chat 和 Responses。<a href=\"https://www.tokenrouter.com/docs/global-dpa/\">DPA §7</a>：不自动覆盖上游。"
       },
       {
         id: "tokenrouter-com-paid",
         faction: "海外自托管网关",
         entity: "TokenRouter (tokenrouter.com)",
-        supply: "50% off 付费路由 (Stripe 0 手续费)",
-        name: "TokenRouter.com (50% off · ZDR)",
+        supply: "1017 付费，缓存读价按输入价 2% 估算",
+        name: "TokenRouter.com (1017 付费)",
         category: "tier2",
         currency: "USD",
-        input: 0.150,
-        cache: 0.003,
-        output: 0.600,
+        input: 0.075,
+        cache: 0.0015,
+        output: 0.300,
         monthlyFee: 0,
         isOpenRouter: false,
-        unverified: false,
-        zdr: "yes",
-        zdrLabel: "✅ Zero-Retention (ZDR)",
-        url: "https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017-free/",
-        notes: "12-14新增：支持充8送2活动，与 tokenrouter.io 为不同实体"
+        unverified: true,
+        zdr: "caution",
+        zdrLabel: "⚠️ ZDR 须启用，上游另核",
+        url: "https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017/",
+        notes: "12-17：1017 缓存读未列价，可将命中率调至 0% 模拟全价。<a href=\"https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1214/\">1214 付费</a>另报 $0.15/$0.60 每 1M（输入/输出）。<a href=\"https://www.tokenrouter.com/docs/global-dpa/\">DPA §7</a>。"
       },
       {
         id: "apinex-free",
