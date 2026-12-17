@@ -51,7 +51,7 @@
     1B Tokens 重度 Agent 预计花费对比 (USD)
   </text>
   <text x="86" y="74" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="12.5">
-    DeepSeek V4.1 Flash 1017 / 1214 · 95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省
+    DeepSeek V4.1 Flash 1214/1017 · 95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省
   </text>
 
   <!-- Legend Pills -->
