@@ -5,7 +5,7 @@
 **官方 `1214` 发布动态、别名切换状态与第三方推理平台迁移进度雷达**
 
 [![Target](https://img.shields.io/badge/Migration-1017%20%E2%86%92%201214-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/updates/)
-[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--17%2009%3A22%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
+[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--17%2017%3A43%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
 [![Back](https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20%E8%BF%94%E5%9B%9E%E4%B8%BB%E6%A6%9C-ChainLLM%20README-0ea5e9?style=flat-square)](./README.md)
 [![Calculator](https://img.shields.io/badge/GitHub%20Pages-%E4%BA%A4%E4%BA%92%E5%BC%8F%E6%88%90%E6%9C%AC%E8%AE%A1%E7%AE%97%E5%99%A8-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 
@@ -14,7 +14,7 @@
 ---
 
 > [!IMPORTANT]
-> **追踪口径说明（本轮增量核查：`2026-12-17 09:22 UTC+8`，仅 Nous Portal、TokenRouter.com、OpenCode Go、OpenDesign、OpenKodo）**：
+> **追踪口径说明（OpenScale 增量核查：`2026-12-17 17:43 UTC+8`；上轮：`2026-12-17 09:22 UTC+8`，仅 Nous Portal、TokenRouter.com、OpenCode Go、OpenDesign、OpenKodo）**：
 > - `DeepSeek-V4.1-Flash-1214` 于 **`2026-12-14`** 正式发布，全网第三方生态正处于首批同步窗口期。
 > - **状态标签**：`✅ 已上线 1214`（已见明确模型 ID / 端点） · `🔄 别名已切`（`deepseek-flash` / `latest` 已指向 `1214`） · `📋 官方目录`（确认列名、未实测直连调用） · `⏳ 待上线`（官方预告、未确认可用） · `📌 仍锁定 1017`（官网锁定 `1017` 快照，未见 `1214` 公告） · `🔍 未见公开声明`（未检索到迁移公告或页面受限）。
 > - **统计边界**：目录与公开报价不代表账户实测；版本化 ID 也可能被平台重指向；以下不把 `1214` 衍生版（Uncensored / Abliterated / Silk / OrcaCyber）计作标准快照。
@@ -56,8 +56,9 @@
 | `✅ 已上线 1214` | **OpenCode Go / Console、OpenDesign 标准线、OpenKodo 套餐** | OpenCode Go 普通与 Fast、Console 四个入口均标 `1214`；OpenDesign Eco 未锁版；OpenKodo 新规两版共享额度。 |
 | `✅ 已上线 1214` | **腾讯云 TokenHub、阿里云百炼、火山引擎方舟、百度千帆推理 API V2** | 腾讯托管与原厂直供分开计费；百炼已列按量与 Token Plan 双入口；方舟上线 `1214` 详情页；千帆确认 1M/RPM60 规格。 |
 | `📋 官方目录` | **Chutes、Concentrate.ai、AI 速汇、Nous Portal、Kilo、DeepInfra、Command Code 普通版** | 官方目录明确列 `1214`（`Chutes` 目录价更新为 `$0.35/$0.049/$1.40`，在 OR 有 `1214` 路线）；直连未实测。 |
+| `🔄 标准档已切 1214` | **OpenScale** | Standard 与 Lite 使用滚动版；Fast 单独计费，目录仍标 `1017`，不可锁版。 |
 | `🔍 未见公开声明` | **OpenDesign Eco、Command Code Fast / Ultrafast、CodingPass** | 见 §3.3。已有产品或报价不代表已确认底模为 `1214`。 |
-| **`📌 仍锁定 1017`** | LiteLLM 目录（注：已开始收录 Fireworks `1214` 路由）、OpenScale、OpenGateway (`Eco`)、Engy / LLMTR、Straitly、50X AI、Morph 直连、Entrim、BazaarLink、UplinkSwitch、DeepRelay.ai、Fortytwo Network、Doubleword、APInex、Kado、ModelScope（`1017` API 页） | 仅列尚未确认 `1214` 的直连渠道；不据此推断同名网关路线或权重下载状态。 |
+| **`📌 仍锁定 1017`** | LiteLLM 目录（注：已开始收录 Fireworks `1214` 路由）、OpenGateway (`Eco`)、Engy / LLMTR、Straitly、50X AI、Morph 直连、Entrim、BazaarLink、UplinkSwitch、DeepRelay.ai、Fortytwo Network、Doubleword、APInex、Kado、ModelScope（`1017` API 页） | 仅列尚未确认 `1214` 的直连渠道；不据此推断同名网关路线或权重下载状态。 |
 | **`🔍 未见公开声明`** | Conifer、Helve、SrotGateway、packet.ai、Numes、硅基流动、华为云 MaaS、模力方舟 | 暂未检索到 `1214` 上线或切换公告（部分非锁定 `flash` 端点若直转官方或已隐式跟随，但官方未发声明，不作猜测）。 |
 
 ---
@@ -68,6 +69,7 @@
 
 | 平台 | 迁移状态 | 模型 ID / 路由细节 | 保留 `1017` | 单价与备注 | 来源 URL |
 | :--- | :---: | :--- | :---: | :--- | :--- |
+| **OpenScale** | `🔄 标准档已切 1214` | `deepseek/deepseek-v4.1-flash` 自动跟随新版。北京时间 `12-16 14:30` 起 `-0910`、`-1017` 转至该别名，旧 Fast 固定 ID 转至 `deepseek/deepseek-v4.1-flash:fast` | ❌ 不再保证锁版。`12-17 17:43` 公开目录 `hugging_face_id` 后缀：Standard `1214`，Fast `1017`，与版本表一致。旧 ID 在列不代表仍可锁版；未实测推理 | 输入/缓存读/输出 USD 每百万：Standard `$0.06/$0.003/$0.24`（`$20.27/1B`）；Fast `$0.28/$0.028/$1.10`，不含在 [Lite](https://openscale.so/unlimited) 内 | [公告](https://openscale.so/changelog) · [版本与价格](https://openscale.so/models/deepseek-v4.1-flash) · [公开目录](https://api.openscale.so/v1/models) |
 | **OpenRouter** | `✅ 已上线 1214`<br>`🔄 别名已切` | `deepseek/deepseek-v4.1-flash-1214`；[latest](https://openrouter.ai/~deepseek/deepseek-flash-latest) 与 [latest:tee](https://openrouter.ai/~deepseek/deepseek-flash-latest:tee) 目录均指 `1214`，历史用量含 `1017` | ✅ 独立快照 | 标准路由 **`$15.61 ~ $243.44/1B`**；`:free` 受限流，`:batch` 输入 / 输出 `$0.05 / $0.20`，旧缓存读价不作为当期保证 | [1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) · [1214:batch](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch) · [1214:free](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:free) |
 | **Vercel AI Gateway** | `✅ 已上线 1214` | 独立 `deepseek/deepseek-v4.1-flash-1214`，详情页列 12 家；Boundless `$0.10 / $0.002 / $0.29` ≈ `$25.71/1B` | ✅ 独立快照 | `1214` 逐上游 `Free Credit: No`，不套用 `$5` 通用赠额；留存按具体上游核对 | [上线说明](https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway) · [1214 模型页](https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1214) |
 | **B.AI** | `✅ 已上线 1214` | `deepseek-v4.1-flash-1214`；无后缀 `deepseek-v4.1-flash` 对应 `1017` | ✅ 两版并存 | 两版限时五折。按折扣覆盖输入 / 缓存读 / 输出估算，错峰 `$0.075 / $0.0015 / $0.30` 每 1M，约 `$23.41/1B`；高峰翻倍，约 `$46.82/1B`。Chat 按错峰计；不据价格推断 ZDR。 | [版本与标准价](https://docs.b.ai/zh-Hans/llmservice/models/deepseek-v4-1-flash/) · [限额与回原价规则](https://docs.b.ai/zh-Hans/llmservice/promotions-and-pricing-notices/) |
@@ -223,7 +225,7 @@
 
 > 截至 `2026-12-15 14:45 UTC+8`，Hugging Face 社区已发起 [InferenceSupport #14180](https://huggingface.co/spaces/huggingface/InferenceSupport/discussions/14180) 请求主流推理云接入 `1214`，以下仅保留当期记录，UnoRouter、NagaAI 和 MartLLM 的后续上线情况见 §3.1：
 
-- **📌 仍锁定 `1017`（未见 `1214` 迁移公告）**：**OpenScale**（`$20.27/1B` / `$39` 包月）、**OpenGateway**（Eco `$9.36` / UltraFast）、**Engy / LLMTR**（`$13.98`）、**Straitly**（`$28.09`）、**50X AI**（`$22.75 / $44.22`）、**Morph 直连**（`$58.24`）、**Entrim**（`$63.28`）、**BazaarLink**（`$64.65`）、**UplinkSwitch**（`$15.25*–$19.22*`）、**DeepRelay.ai**、**MartLLM**（`$13.57`）、**NagaAI**（`$6.38–$26.04`）、**UnoRouter**（`$3.71` / `:free`）、**Fortytwo Network**（`$93.63` / `:free`）、**Doubleword**（Batch `$31.15` / RT `$52.80`）。
+- **📌 仍锁定 `1017`（未见 `1214` 迁移公告）**：**OpenGateway**（Eco `$9.36` / UltraFast）、**Engy / LLMTR**（`$13.98`）、**Straitly**（`$28.09`）、**50X AI**（`$22.75 / $44.22`）、**Morph 直连**（`$58.24`）、**Entrim**（`$63.28`）、**BazaarLink**（`$64.65`）、**UplinkSwitch**（`$15.25*–$19.22*`）、**DeepRelay.ai**、**MartLLM**（`$13.57`）、**NagaAI**（`$6.38–$26.04`）、**UnoRouter**（`$3.71` / `:free`）、**Fortytwo Network**（`$93.63` / `:free`）、**Doubleword**（Batch `$31.15` / RT `$52.80`）。
 - **🔍 未见公开声明**：**SrotGateway**（`deepseek-v4.1-flash-fast`）。
 
 ### 3.3 订阅、钱包与临期渠道

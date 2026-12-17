@@ -17,7 +17,7 @@
 ---
 
 > [!IMPORTANT]
-> **核查口径与风险边界（主榜基线 `2026-12-16 17:53 UTC+8`；TokenRouter.com、Nous Portal 与迁移页增量核查至 `2026-12-17 09:22 UTC+8`）**：
+> **核查口径与风险边界（主榜基线 `2026-12-16 17:53 UTC+8`；TokenRouter.com、Nous Portal 与迁移页增量核查至 `2026-12-17 09:22 UTC+8`；OpenScale 复核至 `17:43 UTC+8`）**：
 > 1. **固定基准模型**：本文保留 **`DeepSeek V4.1 Flash 1017`** 的历史对照。[DeepSeek 官方 `deepseek-flash`](https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update) 已于 `2026-12-14` 切至 `1214`，下方原厂费率只作同价参照。复测 `1017` 应核对平台的版本与上游路由，不仅看响应体 `model` 或带版本号的 ID；见 [迁移追踪](./MIGRATION_1214.md)。
 > 2. **已核对 vs 待复核**：核心报价已覆盖 `2026-11-30 ~ 2026-12-14` 连续复核（涵盖 DeepSeek 官方国际/国内站、OpenGateway、SrotGateway、Nous Portal、MartLLM、NagaAI、50X AI、OpenScale、Infron.ai、DeepRelay.ai、Fortytwo Network、Perplexity、Numes、Cindy.app、Vercel AI Gateway、CoralBricks、LiteLLM 目录及海外一线标准对照组）。`12-12 ~ 12-16` 分批补核 OpenRouter、Together AI、Vercel AI Gateway、Fortytwo、OpenCode、LiteLLM/Bifrost 目录、RouterPlus、HIPS、Inworld 与 CoralBricks，均按公开报价，不代表实付。标 `*` 号代表**仅来自历史附件或第三方目录、尚未在当期官网结账页逐项复核**的价格。
 > 3. **统一算账公式**：重度 Coding Agent 负载按 **95% 输入 / 5% 输出、输入中 90% 命中缓存**测算，即每 **1B（10 亿）tokens** = `95M 未命中输入 + 855M 缓存读取 + 50M 输出`（缓存命中属于输入组成部分，不重复计入未命中输入）。
@@ -34,8 +34,8 @@
 | 你的画像与核心诉求 | 首选推荐方案 | 预计 1B 成本 | 关键原因与注意事项 |
 | :--- | :--- | :---: | :--- |
 | **极客个人 · 月耗 `< 1B ~ 4B`**<br>追求低单价，能接受小额实账验证 | **OpenGateway `Flash Eco`** *(≤256K)* / **NagaAI**<br>或 **MartLLM** / **SrotGateway** | **`$9.36 ~ $12.47`** | 按表中起价，比官方高峰（`$93.63`）省约 **87%–90%**。`NagaAI` 分项低价不一定同时可得；`MartLLM` 取型号页挂价；`Eco` 超 `256K` 按全单 2× 估算。 |
-| **稳定按量 · 固定 `1017` 版本**<br>重度工具调用 / 高输出比任务 | **OpenRouter → Relace** / **Sail Research**<br>或 **OpenScale 按量** | **`$17.73 ~ $23.81`** *(未计 OR 充值费)*<br>或 **`$20.27`** | `Relace` 输出仅 `$0.10/M`；`Sail` 缓存读降至 `$0.0003/M`，但本负载总价反升。`OpenScale` 支持固定 ID。 |
-| **重度单 Agent · 月耗 `≥ 4B`**<br>全天候挂机、长上下文连续调试 | **OpenScale Unlimited Lite** *(封顶对照)* | **`$39.00 / 月`** | `OpenScale` 首周 `$8` 后 `$39/月`（无 5h/7d 限流，拐点 `1.92B`）；其余海外/国内包月订阅详见 **[ai-subscription](https://github.com/jundestiny-bit/ai-subscription)**。 |
+| **稳定按量 · 分清版本**<br>重度工具调用 / 高输出比任务 | **OpenRouter → Relace** / **Sail Research**<br>或 **OpenScale 按量** | **`$17.73 ~ $23.81`** *(未计 OR 充值费)*<br>或 **`$20.27`** | `Relace` 输出仅 `$0.10/M`；`Sail` 缓存读降至 `$0.0003/M`，但本负载总价反升。OR 两条为 `1017`；`OpenScale` 标准档已滚动至 `1214`，不再锁版。 |
+| **重度个人使用 · 月耗 `≥ 4B`**<br>全天候挂机、长上下文连续调试 | **OpenScale Unlimited Lite** *(封顶对照)* | **`$29.00 / 月`** | `OpenScale` 首周 `$6` 后 `$29/月`（Standard，最多 2 个 Agent 同时运行；对自家按量拐点 `1.43B/月`）；其余海外/国内包月订阅详见 **[ai-subscription](https://github.com/jundestiny-bit/ai-subscription)**。 |
 | **国内直连 / 企业合规 / SLA**<br>需要人民币发票、免出海、大厂保障 | **DeepSeek 官方（闲时）** / **火山引擎方舟**<br>或 **硅基流动 / 腾讯云 TokenHub / PPIO** | **`¥312.10`** *(闲时)*<br>火山经济档约 8 折 | 法定节假日与夜间/周末全天闲时半价（`¥1 / ¥0.02 / ¥4`）；国内 `Token Plan` 套餐详见 **[ai-subscription](https://github.com/jundestiny-bit/ai-subscription)**。 |
 | **强隐私敏感源码（ZDR 刚需）**<br>禁止请求正文落盘或用于模型训练 | **OpenScale（开启账户 ZDR）** / **50X AI** *(谷)*<br>或 **Engy 直连** / **Straitly** / **Entrim** *(欧盟)* | **`$20.27 ~ $28.09`**<br>*(Entrim `$63.28`)* | `OpenScale` 开启 ZDR 后 Chat 不存正文；`50X AI`（谷 `$22.75`）承诺零留存；`Straitly` 默认开启 ZDR（`$5` 起充）；`Entrim` 欧盟默认内存 ZDR；**避开** `Chutes`（非 TEE）。 |
 | **零成本体验 / 低频备用兜底** | **OrcaRouter Free** *(ZDR)* / **TokenRouter.com** *(1017/1214)*<br>或 **APInex** *(15 RPM)* / **SandBase** *(30 RPM)* / **Helve** | **`$0` / 体验额度** | `OrcaRouter Free`（10 RPM/50 RPD）；`TokenRouter.com` 两版均有免费 ID，[ZDR 须启用且不自动覆盖上游](https://www.tokenrouter.com/docs/global-dpa/)；`APInex` `15 RPM` / `SandBase` `30 RPM` 免绑卡；`Helve` 送 `$1`。 |
@@ -58,11 +58,11 @@
 | 🔴 **MartLLM** *(型号页最低挂价)* | **`$11.24`** | **`$22.47`** | **`$44.94`** | **-88.0%** | `12-15` 型号页快照，未计充值费；卖家可变 |
 | 🆕 **SrotGateway** *(Fast · 卢比折算)* | **`$12.47`** | **`$24.94`** | **`$49.88`** | **-86.7%** | `₹50`（`~$0.54`）起充、验证送 `₹10`；端点为 `deepseek-v4.1-flash-fast`（非 `1017`） |
 | 🔴 **LLMTR → Engy** | **`$13.98`** | **`$27.96`** | **`$55.92`** | **-85.1%** | 固定 `engy/deepseek-v4.1-flash-1017-engy` |
-| **OpenScale 按量** | `$20.27` | `$40.53` | `$81.06` | -78.4% | 24h 恒定；不含银行卡充值费 |
+| **OpenScale 按量（滚动 1214）** | `$20.27` | `$40.53` | `$81.06` | -78.4% | 24h 恒定；不含银行卡充值费 |
 | **OpenRouter · Sail Research** | `$23.81` | `$47.61` | `$95.23` | -74.6% | `12-16` 两条标准路由同价，未计充值费 |
 | **OpenRouter · 百度千帆** | `$25.15` | `$50.30` | `$100.59` | -73.1% | [12-16 路由表](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)，未计充值费，非 ZDR |
 | **Command MOAT 全错峰** *(含 `$10` 月费)* | `$28.73` | `$47.45` | `$84.90` | -69.3% | 若 `$60/年` 摊销为 `$5/月`，每档减 `$5` |
-| 🔴 **OpenScale Unlimited Lite** | `$39.00` | `$39.00` | **`$39.00`** | **-58.3%** *(4B时-89.6%)* | **1.92B** 超自家按量；**4.17B** 超 `Eco ≤256K`；限单人单 Agent |
+| 🔴 **OpenScale Unlimited Lite** | `$29.00` | `$29.00` | **`$29.00`** | **-69.0%** *(4B时-92.3%)* | 续费月对自家按量约 **1.43B**、对 `Eco ≤256K` 约 **3.10B** 打平；仅比成本，版本不同 |
 | **DeepSeek 官方国际站（高峰 USD）** | `$93.63` | `$187.26` | `$374.52` | 基准线 | 官方错峰 USD 为 `$46.82` / `$93.63` / `$187.26` |
 
 > **补充对照：Sail Research 直连，不计入上榜节点。** 同一固定 `deepseek-ai/DeepSeek-V4.1-Flash-1017`，[官方单价](https://docs.sailresearch.com/pricing)如下（未命中输入 / 缓存读取 / 输出，USD/M）：
@@ -104,9 +104,9 @@
 | **OpenRouter · Tenstorrent** | `$0.051` | `$0.0021` | `$0.25` | **`$19.14`** *(+5.5% OR费)* | `✅ 1017+1214` · `12-10` 1017 专精硬件节点 | ⚠️ 具体节点待确认 |
 | 🆕 **AIHubMix** *(`aihubmix.com` · 1017 4 折)* | `$0.062` | `$0.00124*` | `$0.248` | **`$19.35*`** | `✅ 1017+1214` · **`12-15` 新增**：`1017` 限时 4 折（原 `$0.155/$0.62`）；缓存读未单独列示暂按 2% 估算；`1214` 为 `$0.1617/$0.6468` | ⚠️ ZDR 与充值手续费待核 |
 | **OpenRouter · Cohere** | `$0.045` | `$0.0025` | `$0.27` | **`$19.91`** *(+5.5% OR费)* | `✅ 1017+1214` · 12-10 官网路由快照；调用前复核分档、价格及回退 | ⚠️ 具体路由 ZDR 待核 |
-| 🔴 **OpenScale · Flash 1017 按量** | `$0.060` | `$0.003` | `$0.240` | **`$20.27`** | `📌 仅1017` · **24h 恒定同价**、零订阅；支持固定 ID `deepseek/deepseek-v4.1-flash-1017`；**坑：勿误选其 Fast 档（`$0.28/$1.10`）** | ✅ 可启用 `Private + ZDR`；默认 `Private` 的新适用账户调用正文加密保存 30 天，详见避坑说明 |
+| 🔴 **OpenScale · Flash Standard** | `$0.060` | `$0.003` | `$0.240` | **`$20.27`** | `🔄 已切1214` · [滚动 ID](https://openscale.so/models/deepseek-v4.1-flash) `deepseek/deepseek-v4.1-flash`；旧 `0910` / `1017` 均转接。`:fast` 独立计价，见[迁移表](./MIGRATION_1214.md) | ✅ 可启用 `Private + ZDR`；默认 `Private` 的新适用账户调用正文加密保存 30 天，详见避坑说明 |
 | 🆕 **OpenRouter · ModelRun (Modular)** | `$0.060` | `$0.001` | `$0.280` | **`$20.56`** *(未计充值费)* | `✅ 1017+1214` · `12-16` [OR 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)：标准路由，非 Batch。 | ⚠️ [供应商目录](https://openrouter.ai/providers)标零留存；按需强制 `provider.zdr: true` |
-| 🔴 **OpenScale · Unlimited Lite** | 包月 | 包月 | 包月 | **`$39.00 / 月`** | `📌 仅1017` · 官网首周 `$8`、7 天后 `$39/月`；**1 个个人自用 Agent**、无 token/5h/7d 限流；不可用于应用/共享 Key/Batch | ✅ 同 OpenScale（开启 `Private + ZDR` 时状态型功能及 Batch 不可用） |
+| 🔴 **OpenScale · Unlimited Lite** | 包月 | 包月 | 包月 | **`$29.00 / 月`** | `🔄 已切1214` · [首周 `$6`，之后 `$29/月`](https://openscale.so/unlimited)；个人自用、最多 2 个 Agent 同时运行，无 token / 5h / 周限额；只含 Standard，Fast 需按量 Key 另付 | ✅ 同 OpenScale；严格 ZDR 需保持两项存储例外关闭 |
 
 </details>
 
@@ -297,7 +297,7 @@
 ## 🇨🇳 国内渠道与海外免费额度
 
 > [!NOTE]
-> **包月 / Coding Plan / Token Plan 订阅迁移公告**：所有海外与国内包月订阅服务已统一迁移至 **[ai-subscription](https://github.com/jundestiny-bit/ai-subscription)** 维护更新；本仓库仅保留 **OpenScale Unlimited Lite（`$39.00/月`）** 作为 1B/2B/4B 按量封顶对照，以及各平台**按量计费与 `$0` 免费额度**。
+> **包月 / Coding Plan / Token Plan 订阅迁移公告**：所有海外与国内包月订阅服务已统一迁移至 **[ai-subscription](https://github.com/jundestiny-bit/ai-subscription)** 维护更新；本仓库仅保留 **OpenScale Unlimited Lite（`$29.00/月`）** 作为 1B/2B/4B 按量封顶对照，以及各平台**按量计费与 `$0` 免费额度**。
 
 ### 🇨🇳 国内人民币按量与免费体验
 
@@ -365,7 +365,7 @@
 | **华为云 MaaS** | 国内云大厂 | 华为云计算技术有限公司 | 华为昇腾云算力底座；Token Plan 仅限个人 AI 开发工具调用 |
 | **硅基流动 SiliconFlow** | 国内独立算力云 | 北京硅基流动科技有限公司 *(国际站 SG)* | 自研推理引擎 + 多云异构算力；国内个人免签约，国际站标准缓存最低 |
 | **PPIO 派欧云 / 模力方舟** | 国内算力云/广场 | 上海派欧云计算有限公司 / 模力方舟*(Gitee/七牛生态)* | 分布式边缘/中心算力池；主打 Token Plan 资源包折算（5–7 折） |
-| **OpenScale** | 纯海外（印尼/新加坡） | **AFG Ventura Teknologi Pte Ltd** *(新加坡，创始人 Gery Nugraha, YC S22)* | 自营/GCP 托管精选开源节点；支持 `$39` 单 Agent 包月与账户级 ZDR |
+| **OpenScale** | 纯海外（印尼/新加坡） | **AFG Ventura Teknologi Pte Ltd** *(新加坡，创始人 Gery Nugraha, YC S22)* | 自营/GCP 托管精选开源节点；支持 `$29` 个人双并发 包月与账户级 ZDR |
 | **OpenGateway** | 纯海外（韩国首尔） | **Sionic AI, Inc.** *(韩国，CEO Koh Seok-hyun)* | Sionic 自托管韩国推理内核加速；主打数据不出海至原厂与 Eco 1 折 |
 | **Nous Portal** | 海外开源科研 | **Nous Research, Inc.** *(美国特拉华州 / NYC)* | 自建推理集群；知名开源微调科研团队，`80% off` 促销已结束，现为标准/Batch/TEE 多档 |
 | **SrotGateway** | 印度低价网关 | **ChromByte** *(印度新德里)* | 原生 INR（`₹`）计价、Razorpay 全球卡/UPI 收款；`₹50` 起充、验证送 `₹10`，默认 `60 RPM / 10 并发` |
@@ -423,7 +423,7 @@
 3. **警惕“超低输入 + 天价缓存/输出”节点（典型：`Wafer`）**：
    `Wafer` 输入仅 `$0.036/M`，但缓存高达 `$0.010/M`、输出高达 `$0.500/M`。在多轮 Agent 场景（90% 缓存命中）下，其 1B 成本高达 **`$36.97`**（接近 OpenScale 的 1.8 倍）。此类节点仅适用于**零缓存、极短输出的分类/摘要批处理**。
 4. **验证端到端 ZDR（Zero Data Retention）**：
-   * `OpenScale`：[官方 Data Policy](https://openscale.so/docs/data-retention)：`12-07` 起新建账户或此后选择默认 `Private` 的账户，调用正文加密留存 30 天；**管理员主动开启 `Private + ZDR`**后才不保存正文并清除既有存储，状态型 Responses / Conversations / Batch 不可用。
+   * `OpenScale`：[官方 Data Policy](https://openscale.so/docs/data-retention)：`12-07` 起新建账户或此后选择默认 `Private` 的账户，调用正文加密留存 30 天；**管理员主动开启 `Private + ZDR`**后才不保存正文并清除既有存储，默认关闭状态型 Responses 和 Batch。若单独开启相应例外，Responses 保存 30 天、会话保留至删除，Batch 文件、批次和结果保存 30 天。请求元数据仍保留 30 天。
    * `Command MOAT`：请求头传入 `x-cmd-zdr: 1` 或环境变量 `CMD_ZDR=1` 强制开启；无 ZDR 上游直接报错，绝不静默降级。
    * `Chutes` 明确标注其 `1017` 节点**非 TEE**；`百度千帆` 节点属于**非 ZDR**。
 5. **OpenRouter 白名单限制路由，不锁定价格**：
@@ -458,15 +458,15 @@
 ---
 
 <details>
-<summary><b>📌 附表：DeepSeek V4.1 Flash 1017 vs GLM-5.3 Flash（MOAT 3 折）编程场景路由对照</b></summary>
+<summary><b>📌 附表：DeepSeek V4.1 Flash vs GLM-5.3 Flash（MOAT 3 折）编程场景路由对照</b></summary>
 
 虽然本仓库主聚焦 **DeepSeek V4.1 Flash 1017**，但实际本地多模型路由器（Router）中常需与 **Command MOAT 3 折的 `GLM-5.3 Flash`（24h 恒定 `$0.045 / $0.009 / $0.15`，不含 `$5~$10/月` 会费）** 分流配合：
 
-| 对比维度 | **OpenScale · DeepSeek V4.1 Flash 1017** | **Command MOAT · GLM-5.3 Flash（3 折）** | 路由边界结论 |
+| 对比维度 | **OpenScale · DeepSeek V4.1 Flash Standard（当前 1214）** | **Command MOAT · GLM-5.3 Flash（3 折）** | 路由边界结论 |
 | :--- | :---: | :---: | :--- |
 | **单价（输入/缓存/输出）** | `$0.060` / **`$0.003`** / `$0.240` | **`$0.045`** / `$0.009` / **`$0.150`** *(+会费)* | 按 `95%` 输入 / 输入缓存 `90%` / `5%` 输出，纯按量分别 **`$20.265` / `$19.470` 每 1B**；不计会费时，输入缓存命中约 **`93.98%`** 打平 |
-| **核心优势基准** | **SkillsBench 69.8%** · **Vibe Code Bench 67.4%** · **Code Migration 58.9%** | **Terminal-Bench 4.0 37.4%** · **LiveCodeBench 80.5%** · 原生 UI 截图转代码 | 复杂多技能编排、跨文件重构、算法推理走 **DS 4.1 Flash**；前端 UI 与短链路 CLI 执行可走 **GLM-5.3 Flash** |
-| **超长上下文与可控思考** | [固定 1017](https://openscale.so/docs/models)：`1,048,568` 上下文 / `384,000` 最大输出；[Chat Completions](https://openscale.so/docs/chat-completions) `reasoning_effort` 为 `low` / `high`（默认）/ `max`，`none` 关思考 | [Command Code 型号页](https://commandcode.ai/models/glm-5-3-flash)标称 `1.05M` 上下文 | 标称窗口不等于长上下文实测召回；按同任务、同输出预算复测，不据此认定稳定性高低 |
+| **核心优势基准** | 历史 `1017`（不代表 `1214`）：**SkillsBench 69.8%** · **Vibe Code Bench 67.4%** · **Code Migration 58.9%** | **Terminal-Bench 4.0 37.4%** · **LiveCodeBench 80.5%** · 原生 UI 截图转代码 | 复杂多技能编排、跨文件重构、算法推理走 **DS 4.1 Flash**；前端 UI 与短链路 CLI 执行可走 **GLM-5.3 Flash** |
+| **超长上下文与可控思考** | [滚动 Standard](https://openscale.so/models/deepseek-v4.1-flash)：`1,048,568` 上下文 / `384,000` 最大输出；[Chat Completions](https://openscale.so/docs/chat-completions) `reasoning_effort` 为 `low` / `high`（默认）/ `max`，`none` 关思考 | [Command Code 型号页](https://commandcode.ai/models/glm-5-3-flash)标称 `1.05M` 上下文 | 标称窗口不等于长上下文实测召回；按同任务、同输出预算复测，不据此认定稳定性高低 |
 
 </details>
 
@@ -476,6 +476,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-17 17:43** | OpenScale 版本与费用 | Standard 滚动至 `1214`；旧固定 ID 已转接。Fast 目录仍标 `1017`，不是锁版。Lite 首周 `$6` 后每月 `$29`，同步选择图、成本图和计算器；早期记录保留原口径。 |
 | **2026-12-17 09:22** | 🔄 区分两版付费与免费入口 | TokenRouter.com `1017` 付费链接和计算器改用对应型号页，缓存价为估算；免费与付费均不预设上游 ZDR。统一 Nous Portal 的 `1214` 目录价；[迁移页](./MIGRATION_1214.md)同步 OpenKodo、OpenCode Go 与 OpenDesign 的额度或留存条件。 |
 | **2026-12-16 22:17** | 🔄 `1214` 版本与计费 | [迁移追踪](./MIGRATION_1214.md) 补充 B.AI 双版本限时五折及原价回退、Ollama CLI 与云 API 的不同写法、Vercel Token Pass 的别名切换和用尽额度后的扣费规则。`1017` 主榜及成本公式不变。 |
 | **2026-12-16 18:04** | 🎨 校准矩阵配图与折叠计数 | 同步清理 `README.md` 决策矩阵与 [decision-matrix.svg](./assets/decision-matrix.svg) 中已迁出的订阅残留（Card 2 收敛为 `OpenScale $39/月` + `ai-subscription` 跳转，Card 5 对齐国内按量直连，Card 6 补入 `TokenRouter 1214-free`）；修正 `Tier 3` 折叠标题计数（`30 → 31` 个节点）并同步 [cost-chart.svg](./assets/cost-chart.svg) 更新时间戳。 |
@@ -540,7 +541,7 @@
 
 - **DeepSeek 官方**：[模型与价格](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/)
 - **OpenCode / Fireworks 高速路线**：[Console 模型价格](https://opencode.ai/docs/console/models/#pricing) · [OpenCode Ultra Fast 固定底模元数据](https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode/models/deepseek-v4.1-flash-ultra-fast.toml) · [Fireworks 直连 GA](https://fireworks.ai/blog/ultra-fast-now-generally-available)
-- **OpenScale**：[定价](https://openscale.so/pricing) · [固定版本模型](https://openscale.so/docs/models) · [Unlimited](https://openscale.so/unlimited) · [数据留存](https://openscale.so/docs/data-retention) · [Batch](https://openscale.so/docs/batch)
+- **OpenScale**：[定价](https://openscale.so/pricing) · [版本表](https://openscale.so/models/deepseek-v4.1-flash) · [迁移公告](https://openscale.so/changelog) · [Unlimited](https://openscale.so/unlimited) · [数据留存](https://openscale.so/docs/data-retention) · [Batch](https://openscale.so/docs/batch)
 - **OpenGateway**：[活动页](https://opengateway.ai/promo) · [UltraFast 模型页](https://opengateway.ai/models/deepseek/deepseek-v4.1-flash-ultrafast) · [UltraFast 计费](https://opengateway.ai/docs/gateway/ultrafast) · [隐私政策](https://opengateway.ai/legal/privacy-policy)
 - **Command Code MOAT**：[MOAT 文档](https://commandcode.ai/docs/moat) · [会员价格](https://commandcode.ai/moat) · [ZDR 说明](https://commandcode.ai/docs/resources/zdr)
 - **OpenRouter**：[1017 节点实时价格](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) · [平台费率](https://openrouter.ai/pricing) · [Provider 路由控制](https://learn.openrouter.ai/courses/control-routing/provider-selection)
