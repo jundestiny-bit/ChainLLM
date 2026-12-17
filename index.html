@@ -333,7 +333,7 @@
         <h1 class="brand-title">
           ⚡ ChainLLM · DeepSeek V4.1 Flash 1017 性价比雷达
           <span class="badge badge-blue">1M Context</span>
-          <span class="badge badge-green">OpenScale 核查 2026-12-17 17:43 UTC+8</span>
+          <span class="badge badge-green">核查更新 2026-12-17 18:20 UTC+8</span>
         </h1>
         <p class="brand-sub">
           以 <code>DeepSeek V4.1 Flash 1017</code> 为基准，原厂别名 <code>deepseek-flash</code> 已切至 1214。版本筛选按平台状态，具体报价以各行的模型与路由为准。
@@ -536,6 +536,7 @@
       <summary>📝 数据变更日志 (Changelog)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-17 18:20 (UTC+8) · 支付扫描 + 新增 MixRoute / RouterPlex：</strong>新增 MixRoute（$93.63/1B，$5 免卡试用，支持 USDT/USDC/BTC/ETH + 卡，$10 起 0% 费永久有效）与 RouterPlex（1214/1017 双版，$109.18/1B，$1 免卡试用，NOWPayments 200+ 加密 $15 起 / 卡 $5 起 0% 费永久有效）；README Tier 1–3 新增「💳 支付与门槛」列并同步核查 Requesty（5% 费、1 年到期）及现有站点支付方式、最低充值与有效期。</li>
           <li><strong>2026-12-17 17:43 (UTC+8) · OpenScale：</strong><a href="https://openscale.so/changelog">旧固定 ID 转接</a>，Standard 现为滚动 1214，Fast 目录仍标 1017；Lite 首周 $6 后 $29/月，最多 2 个 Agent 同时运行。</li>
           <li><strong>2026-12-17 09:22 (UTC+8) · 增量核查：</strong>修正 TokenRouter.com 1017 付费链接与估价，区分 1214 免费和付费，并将上游 ZDR 标为待确认。同步 Nous Portal 两版价格、OpenKodo 新规与 OpenCode Go 留存期限。</li>
           <li><strong>2026-12-16 17:53 (UTC+8) · 新增中转站与年末优惠：</strong>新增 Conifer（$93.63/1B，零留存主机）与 Netlify AI Gateway（1214 零配置）；Requesty 上线 1214 多上游（DeepInfra FP8 $26.52/1B + 5%、EU ZDR 节点及 Free Tier 200 次/天）；TokenRouter 新增 1214-free（$0.00/1M）；SandBase 付费维持 5 折（$46.82/1B）；OrcaRouter Free 明确 $0 账户限 10 RPM / 50 RPD。</li>
@@ -1488,7 +1489,45 @@
         zdr: "yes",
         zdrLabel: "✅ 企业档支持 ZDR",
         url: "https://requesty.ai/",
-        notes: "12-16更新：新增1214多上游（DeepInfra FP8 $26.52/1B+5%等）及Free Tier 200次/天；高峰+$5%约$98.31/1B；企业托管支持ZDR"
+        notes: "12-17更新：国际卡自动充值·5%费·1年到期(加密/国内待核)；新增1214多上游及Free Tier 200次/天；企业托管支持ZDR"
+      },
+      {
+        id: "mixroute",
+        faction: "海外零留存网关",
+        entity: "MixRoute AI Pte. Ltd. (新加坡 UEN 202503882R)",
+        supply: "0% 加价聚合路由（支持 1017 与 1214 别名）",
+        name: "MixRoute (加密/卡 · 永久有效)",
+        category: "tier3",
+        currency: "USD",
+        input: 0.300,
+        cache: 0.006,
+        output: 1.200,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ 默认零留存",
+        url: "https://mixroute.ai/",
+        notes: "12-17新增：免卡送$5(50 RPM)；USDT(6链)/USDC/PYUSD/BTC/ETH + 国际卡，$10起充，0%费，余额永久有效"
+      },
+      {
+        id: "routerplex",
+        faction: "海外零留存网关",
+        entity: "RouterPlex (OpenAI / Anthropic 双协议)",
+        supply: "NOWPayments 200+ 加密 + 卡 0% 费（显式 1214/1017）",
+        name: "RouterPlex (加密/卡 · 永久有效)",
+        category: "tier3",
+        currency: "USD",
+        input: 0.180,
+        cache: 0.065,
+        output: 0.730,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ 默认不存正文",
+        url: "https://routerplex.com/",
+        notes: "12-17新增：验证邮箱送$1；NOWPayments 200+加密($15起)/卡($5起)，0%费，永久有效；注：缓存读$0.065/M偏高"
       },
       {
         id: "conifer-zdr",
@@ -3983,7 +4022,7 @@
         .map((item) => {
           const dsVer = (item.id.startsWith("openscale-") || item.id.includes("ds-official") || item.id.includes("coralbricks") || item.id.startsWith("opencode-console-") || item.id === "opencode-flash-free")
             ? "switched"
-            : (item.isOpenRouter || /vercel|fireworks|nous|tokenrouter-com|aimlapi|sandbase|inference-net|nanogpt|routerplus|llmgateway|inworld|novita|cloudflare|tencent|ppio|aihubmix|teamorouter|runware-direct|og-ultrafast|orcarouter|infron|empiriolabs|volcengine|ark|requesty|^martllm$|^naga-min$|^unorouter-|^bailian-tokenplan$|^overseas-std$/.test(item.id))
+            : (item.isOpenRouter || /vercel|fireworks|nous|tokenrouter-com|aimlapi|sandbase|inference-net|nanogpt|routerplus|llmgateway|inworld|novita|cloudflare|tencent|ppio|aihubmix|teamorouter|runware-direct|og-ultrafast|orcarouter|infron|empiriolabs|volcengine|ark|requesty|mixroute|routerplex|^martllm$|^naga-min$|^unorouter-|^bailian-tokenplan$|^overseas-std$/.test(item.id))
               ? "dual"
               : "1017-only";
           return { ...item, _dsVer: dsVer, _calc: calculateProviderCost(item, state) };

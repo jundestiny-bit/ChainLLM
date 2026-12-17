@@ -5,7 +5,7 @@
 **官方 `1214` 发布动态、别名切换状态与第三方推理平台迁移进度雷达**
 
 [![Target](https://img.shields.io/badge/Migration-1017%20%E2%86%92%201214-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/updates/)
-[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--17%2017%3A43%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
+[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--17%2018%3A20%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
 [![Back](https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20%E8%BF%94%E5%9B%9E%E4%B8%BB%E6%A6%9C-ChainLLM%20README-0ea5e9?style=flat-square)](./README.md)
 [![Calculator](https://img.shields.io/badge/GitHub%20Pages-%E4%BA%A4%E4%BA%92%E5%BC%8F%E6%88%90%E6%9C%AC%E8%AE%A1%E7%AE%97%E5%99%A8-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 
@@ -14,7 +14,7 @@
 ---
 
 > [!IMPORTANT]
-> **追踪口径说明（OpenScale 增量核查：`2026-12-17 17:43 UTC+8`；上轮：`2026-12-17 09:22 UTC+8`，仅 Nous Portal、TokenRouter.com、OpenCode Go、OpenDesign、OpenKodo）**：
+> **追踪口径说明（截至 `2026-12-17 18:20 UTC+8`；含 `17:43` OpenScale 与 `09:22` Nous/TokenRouter 增量复核）**：
 > - `DeepSeek-V4.1-Flash-1214` 于 **`2026-12-14`** 正式发布，全网第三方生态正处于首批同步窗口期。
 > - **状态标签**：`✅ 已上线 1214`（已见明确模型 ID / 端点） · `🔄 别名已切`（`deepseek-flash` / `latest` 已指向 `1214`） · `📋 官方目录`（确认列名、未实测直连调用） · `⏳ 待上线`（官方预告、未确认可用） · `📌 仍锁定 1017`（官网锁定 `1017` 快照，未见 `1214` 公告） · `🔍 未见公开声明`（未检索到迁移公告或页面受限）。
 > - **统计边界**：目录与公开报价不代表账户实测；版本化 ID 也可能被平台重指向；以下不把 `1214` 衍生版（Uncensored / Abliterated / Silk / OrcaCyber）计作标准快照。
@@ -45,7 +45,7 @@
 | `✅ 已上线 1214` | **B.AI** | 无后缀仍为 `1017`，需显式指定 `1214`。两版限时五折，优惠不足时可能整笔按原价计费。 |
 | **`✅ 已上线 1214`** | **UnoRouter、MartLLM、NagaAI** | 各有独立 `1214` 型号页；按页面低价分别约 **`$3.71 / $6.31 / $7.80`** 每 1B，非稳定成交价或 ZDR 保证。 |
 | **`✅ 已上线 1214`** | **PPIO 派欧云、火山引擎方舟** | `PPIO` 已上线 `1214` 独立模型页；`12-16` 新确认 **火山引擎方舟** 上线 `deepseek-v4-1-flash-1214` 详情页（公开单价待核）。 |
-| **`✅ 已上线 1214`** | **OpenGateway UltraFast、OrcaRouter、Infron.ai、EmpirioLabs AI、Requesty、Netlify AI Gateway** | `OpenGateway UltraFast` 标为 `1214`（`Eco` 锁 `1017`）；`OrcaRouter` `$0.15/M`；`Infron` 上线 `1214`；`EmpirioLabs` `$0.1125/$0.45`；`Requesty` 上线多上游 `1214` + 200 次/天免费档；`Netlify` 零配置接入 `1214`。 |
+| **`✅ 已上线 1214`** | **OpenGateway UltraFast、OrcaRouter、Infron.ai、EmpirioLabs AI、Requesty、Netlify AI Gateway、MixRoute、RouterPlex** | `OpenGateway UltraFast` 标为 `1214`；`OrcaRouter` `$0.15/M`；`Infron`/`EmpirioLabs`/`Requesty`/`Netlify` 上线 `1214`；`12-17` 新增 **MixRoute**（`$5` 试用/加密+卡永久有效）与 **RouterPlex**（`1214/1017` 双版/NOWPayments 200+ 加密永久有效）。 |
 | **`✅ 已上线 1214`** | **AIHubMix、TeamoRouter、Runware 直连、Qveris、Verda Inference、AnyRouter** | `AIHubMix`（`$0.1617/$0.6468`）、`TeamoRouter`（85 折）、`Runware 直连`（`$52.80/1B`）、`Qveris`（Credits）；`12-16` 新增 `Verda`（欧区 `$0.15/$0.006`）与 `AnyRouter`（BYOK/Infron/Qiniu 聚合）。 |
 | **`✅ 已上线 1214`** | **Fireworks AI、TokenRouter、AI/ML API、CoralBricks、SandBase** | `Fireworks` Ready、`TokenRouter.com` 免费与付费 ID 分开，付费 `$0.15/$0.60`、`CoralBricks` 全档位公告、`SandBase` `$0.30/$0.006/$1.20`、`AI/ML API` 标准+去审查版。 |
 | **`✅ 已上线 1214`** | **Cloudflare Workers AI** | 独立 `1214` ID 已上线；`2026-12-28` 起旧 `1017` ID 将改由 `1214` 服务（未公布时刻）。 |
@@ -91,7 +91,9 @@
 | **OrcaRouter** | `✅ 已上线 1214` | 同一 API Key 下独立可调用 `deepseek-v4.1-flash-1214`（1M 上下文） | ✅ | 输入 `$0.15/M`（另发量化 `GGUF` 与 `OrcaCyber` 衍生版） | [1214 对比](https://www.orcarouter.ai/zh-CN/compare/deepseek-v4.1-flash-vs-deepseek-v4.1-flash-1214) |
 | **Infron.ai** | `✅ 已上线 1214` | `deepseek/deepseek-v4.1-flash-1214` | ✅ | 已上线 `1214` 模型与报价页 | [Infron 1214](https://infron.ai/models/deepseek/deepseek-v4.1-flash-1214) |
 | **AnyRouter** | `✅ 已上线 1214` | `deepseek/deepseek-v4.1-flash-1214` | — | 支持路由至 DeepSeek BYOK、Infron、Qiniu 等上游（单价待核） | [AnyRouter 1214](https://anyrouter.dev/model/deepseek/deepseek-v4.1-flash-1214) |
-| **Requesty** | `✅ 已上线 1214` | `deepseek/deepseek-v4.1-flash-1214`（含 `DeepInfra FP8` / `Doubleword` / `Parasail` / `Fireworks` / EU `Melious` / `Lyceum` / `TensorX`） | ✅ | 原价 `+5%` 服务费（`DeepInfra` `$0.098/$0.00294/$0.294` +5%）；无最低消费，Free Tier 免卡 `200 次/天`；主流节点标 `Zero retention` | [Requesty 1214](https://www.requesty.ai/model/deepseek/deepseek-v4.1-flash-1214) |
+| **Requesty** | `✅ 已上线 1214` | `deepseek/deepseek-v4.1-flash-1214`（含 `DeepInfra FP8` / `Doubleword` / `Parasail` / `Fireworks` / EU `Melious` / `Lyceum` / `TensorX`） | ✅ | 原价 `+5%` 服务费（`DeepInfra` `$0.098/$0.00294/$0.294` +5%）；Free Tier 免卡 `200 次/天`；国际卡（**1 年到期**），加密支付待核 | [Requesty 1214](https://www.requesty.ai/model/deepseek/deepseek-v4.1-flash-1214) |
+| **MixRoute** | `✅ 已上线 1214` | `deepseek-v4.1-flash` / `1017`（已发 `1214` 博客，模型页标 `1017`/别名） | ✅ | `$0.30 / $0.006 / $1.20` = **`$93.63/1B`**；免卡送 `$5`；默认零留存；**USDT(6链)/USDC/PYUSD/BTC/ETH + 卡**（`$10`起，0%费，**永久有效**） | [MixRoute](https://mixroute.ai/) |
+| **RouterPlex** | `✅ 已上线 1214` | `deepseek-v4.1-flash`（`1214`）与 `deepseek-v4.1-flash-1017` 双版本锁定 | ✅ | `$0.18 / $0.065 / $0.73` = **`$109.18/1B`**；免卡送 `$1`；默认不存正文；**NOWPayments 200+加密(`$15`起) + 卡(`$5`起)**（0%费，**永久有效**） | [RouterPlex](https://routerplex.com/) |
 | **Netlify AI Gateway** | `✅ 已上线 1214` | `deepseek/deepseek-v4.1-flash-1214`（Functions / Edge 零配置 `@openrouter/sdk` 调用） | — | `12-14` 上线；具体加价与免费额度未在更新日志展开 | [Netlify 1214](https://www.netlify.com/changelog/deepseek-v4-1-flash-1214-ai-gateway-agent-runners/) |
 | **Conifer** | `🔍 未标明 1214` | `deepseek-v4.1-flash`（`1M / 384K`） | — | `$0.30 / $0.006 / $1.20` ≈ `$93.63/1B`；明确列为 6 个 Zero Retention 主机之一 | [Conifer 模型页](https://www.conifer.build/models/deepseek-v4.1-flash/) · [ZDR 文档](https://www.conifer.build/docs/gateway/data/) |
 | **Helve** | `🔍 未见公开声明` | 未检索到 `1214` 迁移公告（`Helve` 随 OR 透传） | — | 待后续公告 | — |
