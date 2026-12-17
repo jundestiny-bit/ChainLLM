@@ -119,7 +119,7 @@
     <rect x="316" y="18" width="92" height="22" rx="11" fill="#500724" stroke="#f472b6" stroke-width="0.9" />
     <text x="362" y="33" fill="#fbcfe8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$0 免费额度</text>
     <text x="16" y="68" fill="#f472b6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：OrcaRouter Free / TokenRouter / Helve</text>
-    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• OrcaRouter &amp; TokenRouter(.com) 均支持 1017/1214 ZDR 免费</text>
+    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• TokenRouter.com 两版均有免费入口；上游 ZDR 另核</text>
     <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• APInex 15 RPM / SandBase 30 RPM</text>
   </g>
 </svg>
