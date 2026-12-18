@@ -5,7 +5,7 @@
 **官方 `1214` 发布动态、别名切换状态与第三方推理平台迁移进度雷达**
 
 [![Target](https://img.shields.io/badge/Migration-1017%20%E2%86%92%201214-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/updates/)
-[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--17%2018%3A20%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
+[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--18%2010%3A10%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
 [![Back](https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20%E8%BF%94%E5%9B%9E%E4%B8%BB%E6%A6%9C-ChainLLM%20README-0ea5e9?style=flat-square)](./README.md)
 [![Calculator](https://img.shields.io/badge/GitHub%20Pages-%E4%BA%A4%E4%BA%92%E5%BC%8F%E6%88%90%E6%9C%AC%E8%AE%A1%E7%AE%97%E5%99%A8-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 
@@ -14,7 +14,7 @@
 ---
 
 > [!IMPORTANT]
-> **追踪口径说明（截至 `2026-12-17 18:20 UTC+8`；含 `17:43` OpenScale 与 `09:22` Nous/TokenRouter 增量复核）**：
+> **追踪口径说明（截至 `2026-12-18 10:10 UTC+8`）**：
 > - `DeepSeek-V4.1-Flash-1214` 于 **`2026-12-14`** 正式发布，全网第三方生态正处于首批同步窗口期。
 > - **状态标签**：`✅ 已上线 1214`（已见明确模型 ID / 端点） · `🔄 别名已切`（`deepseek-flash` / `latest` 已指向 `1214`） · `📋 官方目录`（确认列名、未实测直连调用） · `⏳ 待上线`（官方预告、未确认可用） · `📌 仍锁定 1017`（官网锁定 `1017` 快照，未见 `1214` 公告） · `🔍 未见公开声明`（未检索到迁移公告或页面受限）。
 > - **统计边界**：目录与公开报价不代表账户实测；版本化 ID 也可能被平台重指向；以下不把 `1214` 衍生版（Uncensored / Abliterated / Silk / OrcaCyber）计作标准快照。
@@ -82,13 +82,13 @@
 | **RouterPlus** | `✅ 已上线 1214` | `deepseek/deepseek-v4.1-flash-1214` | ✅ 独立快照 | 五个上游：Novita、Inference.net、Chutes、Bitdeer、Boundless；不等于各上游直连 | [模型页](https://routerplus.com/models/deepseek/deepseek-v4-1-flash-1214/) |
 | **LLM Gateway** | `✅ 已上线 1214` | `deepseek/deepseek-v4.1-flash-1214`，已列 DeepSeek 上游 | — | 高峰 `$0.30 / $0.006 / $1.20` / 1M | [官方路由](https://llmgateway.io/models/deepseek-v4.1-flash-1214/deepseek) |
 | **EvoLink** | `✅ 已上线 1214` | `deepseek-v4.1-flash-1214`；旧 Flash 别名仍走 `1017` | ✅ 旧别名 | `$0.295 / $0.0059 / $1.177` / 1M，约 `$91.92/1B`，未计额外费用 | [模型页](https://evolink.ai/zh/deepseek-v4-1-flash-1214) · [更新日志](https://evolink.ai/zh/changelog) |
-| **Concentrate.ai** | `📋 官方目录` | 目录列 Relace、Crusoe、Cloudflare、DeepSeek | ✅ 独立条目 | 目录价有舍入，不折算 1B | [官方目录](https://concentrate.ai/models/deepseek-v4-1-flash-1214) |
+| **Concentrate.ai** | `✅ 已上线 1214` | `deepseek-v4-1-flash-1214`（7 家上游：Relace `$0.07/$0.30`、Fireworks `$0.15/$0.60`、Crusoe `$0.29/$1.20`、Novita/Baseten/Cloudflare `$0.30/$1.20`，6 家支持 ZDR） | ✅ `1017` 5 折 | `0` token 加价/`0` 平台费/`0` 卡费；SOC 2 Type II + HIPAA，key 级强制 ZDR | [1214](https://concentrate.ai/models/deepseek-v4-1-flash-1214) |
 | **AI 速汇** | `📋 官方目录` | 供应商目录把 `deepseek-flash` 列为 `1214` | — | 不是原厂端点；无账户调用核验 | [官方目录](https://www.aisuhui.com/en/models/) |
 | **NanoGPT** | `✅ 已上线 1214` | `deepseek/deepseek-v4.1-flash-1214` | — | 自动路由 `$0.30 / $0.006 / $1.20` / 1M，约 `$93.63/1B`；不外推到订阅额度 | [API 示例与价格](https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214) |
 | **Nous Portal** | `📋 官方目录` | `deepseek/deepseek-v4.1-flash-1214` | ✅ 独立条目 | `12-17` 输入 / 输出 `$0.03 / $0.46` 每 1M；与 `1017`、无后缀版分别列价。未列缓存读价，不折算 1B | [模型目录](https://portal.nousresearch.com/models) |
 | **Kilo** | `📋 官方目录` | `deepseek/deepseek-v4.1-flash-1214` | — | 页面引用 OpenRouter 价格，输入 / 输出 `$0.10 / $0.40` / 1M；不将展示的 `$0.00` 视为缓存免费承诺 | [模型页](https://kilo.ai/models/deepseek-deepseek-v4-1-flash-1214) |
 | **DreamTo** *(补充观察)* | `✅ 已上线 1214` | 标注通过转接 DeepSeek 官方 API 提供 `deepseek-v4.1-flash-1214` | — | 补充观察节点 | [DreamTo 1214](https://www.dreamto.ai/deepseek-v4-1-flash-1214) |
-| **OrcaRouter** | `✅ 已上线 1214` | 同一 API Key 下独立可调用 `deepseek-v4.1-flash-1214`（1M 上下文） | ✅ | 输入 `$0.15/M`（另发量化 `GGUF` 与 `OrcaCyber` 衍生版） | [1214 对比](https://www.orcarouter.ai/zh-CN/compare/deepseek-v4.1-flash-vs-deepseek-v4.1-flash-1214) |
+| **OrcaRouter** | `✅ 已上线 1214` | 同一 API Key 下独立可调用 `deepseek-v4.1-flash-1214`（1M 上下文） | ✅ | `$0.15 / — / $0.60`（0% 加价，`224 tok/s`；衍生 `OrcaCyber 1214` `$1.60/$3.20`） | [1214 对比](https://www.orcarouter.ai/zh-CN/compare/deepseek-v4.1-flash-vs-deepseek-v4.1-flash-1214) |
 | **Infron.ai** | `✅ 已上线 1214` | `deepseek/deepseek-v4.1-flash-1214` | ✅ | 已上线 `1214` 模型与报价页 | [Infron 1214](https://infron.ai/models/deepseek/deepseek-v4.1-flash-1214) |
 | **AnyRouter** | `✅ 已上线 1214` | `deepseek/deepseek-v4.1-flash-1214` | — | 支持路由至 DeepSeek BYOK、Infron、Qiniu 等上游（单价待核） | [AnyRouter 1214](https://anyrouter.dev/model/deepseek/deepseek-v4.1-flash-1214) |
 | **Requesty** | `✅ 已上线 1214` | `deepseek/deepseek-v4.1-flash-1214`（含 `DeepInfra FP8` / `Doubleword` / `Parasail` / `Fireworks` / EU `Melious` / `Lyceum` / `TensorX`） | ✅ | 原价 `+5%` 服务费（`DeepInfra` `$0.098/$0.00294/$0.294` +5%）；Free Tier 免卡 `200 次/天`；国际卡（**1 年到期**），加密支付待核 | [Requesty 1214](https://www.requesty.ai/model/deepseek/deepseek-v4.1-flash-1214) |
@@ -121,7 +121,7 @@ Strict 对请求和故障回退均只允许已独立审计的供应商；Standar
 | **OpenRouter · Tenstorrent** | `$0.050` | `$0.001` | `$0.200` | **`$15.61`** | — |
 | **OpenRouter · Relace** | `$0.080` | `$0.006` | `$0.100` | **`$17.73`** | — |
 | **OpenRouter · Pearl Research** | `$0.050` | `$0.003` | `$0.300` | **`$22.32`** | — |
-| **OpenRouter · ModelRun (Modular)** | `$0.062` | `$0.001` | `$0.320` | **`$22.75`** | — |
+| **OpenRouter · ModelRun (Modular)** | `$0.035` | `$0.001` | `$0.220` | **`$15.18`** | `runmodelrun.com` 301→`modular.com`，无公开直连自助定价页 |
 | **OpenRouter · Fireworks Spot、StepFun** | `$0.075` | `$0.0015` | `$0.300` | **`$23.41`** | 同名有两档；StepFun 75% off |
 | **Vercel · Pareto Inference** | `$0.080` | `$0.0015` | `$0.300` | **`$23.88`** | 页面低价档，另有分档 |
 | **Vercel · Boundless** | `$0.100` | `$0.002` | `$0.290` | **`$25.71`** | 勿套用到 1017 |
@@ -281,4 +281,4 @@ Strict 对请求和故障回退均只允许已独立审计的供应商；Standar
 ### 3.5 预告与非标准快照
 
 - **预告转正**：Together Serverless、Modal 原 `Coming soon` 已有正式型号页和报价，见 §3.2。原 `1017` 对照另列。
-- **非标准版**：[OrcaRouter OrcaCyber](https://www.orcarouter.ai/models/orca/orcacyber-flash-1214)、[OrcaRouter Abliterated GGUF](https://huggingface.co/orcarouter/DeepSeek-V4.1-Flash-1214-abliterated-GGUF)、[Infron 的 Silk 路线](https://app.infron.ai/provider/silk-compute)、[AI/ML API Uncensored](https://huggingface.co/aimlapi/DeepSeek-V4.1-Flash-1214-Uncensored)、[Oathbreaker Abliterated](https://oathbreaker.ai/models/deepseek-v4-1-flash-1214-abliterated)（含 `oathbreaker-deepseek-v4.1-flash-1214`）均属 `1214` 衍生，不能代替标准 `1214`，也不能证明普通或免费别名已切。
+- **不适用说明**：**Meta Direct API**（`api.llama.com` 已于 `2026-07-06` 关闭，当前 API 仅提供 `Muse Ember 1.1`）**不包含 DeepSeek V4.1 Flash**。[OrcaRouter OrcaCyber](https://www.orcarouter.ai/models/orca/orcacyber-flash-1214)、[OrcaRouter Abliterated GGUF](https://huggingface.co/orcarouter/DeepSeek-V4.1-Flash-1214-abliterated-GGUF)、[Infron 的 Silk 路线](https://app.infron.ai/provider/silk-compute)、[AI/ML API Uncensored](https://huggingface.co/aimlapi/DeepSeek-V4.1-Flash-1214-Uncensored)、[Oathbreaker Abliterated](https://oathbreaker.ai/models/deepseek-v4-1-flash-1214-abliterated)（含 `oathbreaker-deepseek-v4.1-flash-1214`）均属 `1214` 衍生，不能代替标准 `1214`，也不能证明普通或免费别名已切。
