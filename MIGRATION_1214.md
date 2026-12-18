@@ -100,6 +100,17 @@
 
 > **B.AI 预算边界**：北京时间周一至周五（不含中国法定节假日）`09:00–12:00`、`14:00–18:00` 为高峰。若适用的共享或个人优惠额度不足，整笔请求按常规价计，错峰 / 高峰约 `$46.82 / $93.63` 每 1B。公告未列这两版的具体限额或截止日，批量运行前先核对折扣。
 
+<a id="vercel-strict-1214"></a>
+
+**12-18 增量：Vercel Strict 下的 1214 是哪些价？** [审计名单与覆盖范围](https://vercel.com/docs/ai-gateway/security-and-compliance/audited-zdr)列出 Modal 与 Baseten；两者也在 [1214 供应商报价](https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1214#providers-and-pricing)中。两张表的交集是公开候选，不代表任意项目均能调用。
+
+| Vercel 上游 | 未命中 / 缓存读 / 输出（USD/M） | 预计 USD/1B（本仓负载） |
+| :--- | :--- | ---: |
+| Modal | $0.25 / $0.005 / $1.00 | $78.03 |
+| Baseten | $0.30 / $0.007 / $1.20 | $94.49 |
+
+Strict 对请求和故障回退均只允许已独立审计的供应商；Standard 还可允许部分未独立审计的厂商。团队实际启用的策略与模型可用性需按同一团队密钥复核；公开表价不含可能的策略费用，不等于个人账单。上游直连、OpenRouter 同名路线与 BYOK 不因此取得相同审计覆盖。以下历史表保留原日期。
+
 <details>
 <summary>📊 展开 12-16 1214 网关分上游报价（OpenRouter / Vercel）</summary>
 

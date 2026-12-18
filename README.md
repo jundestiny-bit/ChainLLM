@@ -6,7 +6,7 @@
 
 [![Model](https://img.shields.io/badge/Target%20Model-DeepSeek%20V4.1%20Flash%201214%2F1017-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/)
 [![Context](https://img.shields.io/badge/Context%20Window-1M%20Tokens-0ea5e9?style=flat-square)](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)
-[![Verified](https://img.shields.io/badge/Partial%20Update-2026--12--17-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜top-10--完整折叠)
+[![Verified](https://img.shields.io/badge/Partial%20Update-2026--12--18-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜top-10--完整折叠)
 [![Live Demo](https://img.shields.io/badge/GitHub%20Pages-交互式成本计算器-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 [![License](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](https://github.com/jundestiny-bit/ChainLLM)
 
@@ -17,7 +17,7 @@
 ---
 
 > [!IMPORTANT]
-> **核查口径与风险边界（全仓更新至 `2026-12-17 18:20 UTC+8`；含 `17:43` OpenScale 与 `09:22` Nous/TokenRouter 增量复核）**：
+> **核查口径与风险边界（`12-18` 增量：Vercel 1214 审计路由与 Mistral 对照；全表基线 `2026-12-17 18:20 UTC+8`；含 `17:43` OpenScale 与 `09:22` Nous/TokenRouter 增量复核）**：
 > 1. **双版本基准（`1214/1017`）**：本文以 **`DeepSeek V4.1 Flash 1214/1017`** 为核心对照（[DeepSeek 官方 `deepseek-flash`](https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update) 已于 `2026-12-14` 切至 `1214`，定价与 `1017` 同价）。各平台具体支持的 `1214` / `1017` 版本与路由状态见各行标签及 [迁移追踪](./MIGRATION_1214.md)。
 > 2. **已核对 vs 待复核**：核心报价已覆盖 `2026-11-30 ~ 2026-12-14` 连续复核（涵盖 DeepSeek 官方国际/国内站、OpenGateway、SrotGateway、Nous Portal、MartLLM、NagaAI、50X AI、OpenScale、Infron.ai、DeepRelay.ai、Fortytwo Network、Perplexity、Numes、Cindy.app、Vercel AI Gateway、CoralBricks、LiteLLM 目录及海外一线标准对照组）。`12-12 ~ 12-16` 分批补核 OpenRouter、Together AI、Vercel AI Gateway、Fortytwo、OpenCode、LiteLLM/Bifrost 目录、RouterPlus、HIPS、Inworld 与 CoralBricks，均按公开报价，不代表实付。标 `*` 号代表**仅来自历史附件或第三方目录、尚未在当期官网结账页逐项复核**的价格。
 > 3. **统一算账公式**：重度 Coding Agent 负载按 **95% 输入 / 5% 输出、输入中 90% 命中缓存**测算，即每 **1B（10 亿）tokens** = `95M 未命中输入 + 855M 缓存读取 + 50M 输出`（缓存命中属于输入组成部分，不重复计入未命中输入）。
@@ -480,6 +480,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-18** | 1214 审计路由与跨模型成本 | [Vercel Strict 候选](./MIGRATION_1214.md#vercel-strict-1214)：Modal 约 $78.03/1B，Baseten 约 $94.49/1B，非账户可用性确认。[Mistral 5 Preview](./MISTRAL_5_PREVIEW.md) 另列直连、OpenRouter 促销及缓存未命中成本，不加入 DeepSeek 排名。 |
 | **2026-12-17 18:20** | 💳 新增支付列 + 收录 MixRoute / RouterPlex | ① **新增平台**：**MixRoute**（`$93.63/1B`，`$5` 免卡试用，支持 USDT/USDC/BTC/ETH + 国际卡，`$10` 起 0% 费永久有效）与 **RouterPlex**（`1214/1017` 双版本，`$109.18/1B`，`$1` 免卡试用，NOWPayments 200+ 加密 `$15` 起 / 卡 `$5` 起 0% 费永久有效）；② **全表支付扫描**：在 `Tier 1–3` 主表新增 **`💳 支付与门槛`** 列，并在国内表/海外免费表与 `index.html` 同步标注加密货币、国际卡、银联/微信/支付宝、最低充值、手续费及余额有效期（Requesty 明确 `5%` 费与 `1 年到期`）。 |
 | **2026-12-17 17:43** | OpenScale 版本与费用 | Standard 滚动至 `1214`；旧固定 ID 已转接。Fast 目录仍标 `1017`，不是锁版。Lite 首周 `$6` 后每月 `$29`，同步选择图、成本图和计算器；早期记录保留原口径。 |
 | **2026-12-17 09:22** | 🔄 区分两版付费与免费入口 | TokenRouter.com `1017` 付费链接和计算器改用对应型号页，缓存价为估算；免费与付费均不预设上游 ZDR。统一 Nous Portal 的 `1214` 目录价；[迁移页](./MIGRATION_1214.md)同步 OpenKodo、OpenCode Go 与 OpenDesign 的额度或留存条件。 |
