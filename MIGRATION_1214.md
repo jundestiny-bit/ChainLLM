@@ -250,7 +250,7 @@ Strict 对请求和故障回退均只允许已独立审计的供应商；Standar
 
 | 渠道 | 迁移状态 | 当前状态与说明 |
 | :--- | :---: | :--- |
-| **Vercel Token Pass** | `🔄 别名已切` | [12-15 公告](https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass)：Pass 内 `deepseek/deepseek-v4.1-flash` 从 `1017` 切到 `1214`，也可用 `-1214`。付费 Pro 团队加购 `$30/月`，精选模型共享 `$150/月`。按[订阅规则](https://vercel.com/docs/ai-gateway/token-pass)，额度用尽后专用密钥返回 `403`，普通密钥 / OIDC 回退至 AI Gateway 余额；不要把 Pass 的 ZDR 承诺套到回退路由。 |
+| **Vercel Token Pass** | `✅ 1214 标准版` | Hobby / Pro 团队可单买 `$5/月`。完整账期只用 Flash 是 **`$50/月、$10/固定 5 小时`** 的标价用量，不是 `$100/月`。Plus `$20/月` 对应 `$100` Flash、无 5 小时限额。Fast 不含；专用密钥不转按量。[算例、密钥与例外](#vercel-pass-1214) |
 | **OpenCode Go · 普通 / Fast** | `✅ 已上线 1214`<br>`🔄 别名已切` | [普通](https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode-go/models/deepseek-v4.1-flash.toml) / [Fast](https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode-go/models/deepseek-v4.1-flash-fast.toml) 错峰每 1B 分别计 `$46.82 / $93.63`，周一至周五北京时间 `09–12、14–18` 高峰翻倍。[单用月额度](https://opencode.ai/inference/go/v1/models)（普通 / Fast）：Go `$100 / $20`、Plus `$200 / $80`、Teams 每人 `$105 / $25`；[共享比例](https://opencode.ai/docs/console/go/#usage-limits)，不是两笔余额。[留存表](https://opencode.ai/docs/console/go/)明确列 `1214` 为 0 天，协议按月续，本期至 `2026-12-31`。 |
 | **OpenCode Console / Free** | `✅ 已上线 1214`<br>`🔄 别名已切` | [目录](https://models.opencode.ai/providers/opencode/)四个入口均标 `1214`。[按量](https://opencode.ai/docs/console/models/#pricing)普通（优惠 `60% off`）/ Fast / Ultra Fast 每 1B 约 `$37.45 / $187.26 / $374.52`，不含充值费；`-free` 限时且限 OpenCode 客户端，`200K / 32K` 上下文 / 输出。 |
 | **OpenDesign** | `✅ 已上线 1214` | [标准 `deepseek-v4.1-flash-1214`](https://go.open-design.ai/models/deepseek-v4-1-flash-1214/) API 两折展示价 `$0.06 / $0.0012 / $0.24`，约 `$18.73/1B`，非实付价。[套餐表](https://open-design.ai/zh/pricing/)的 Go / Go Plus 月度等值为 `$140 / $190`，不是额外赠金。[Eco](https://go.open-design.ai/models/deepseek-v4-1-flash-eco/) 另有无版本号 ID 和自动切换，不判定锁定 `1214`。 |
@@ -258,6 +258,15 @@ Strict 对请求和故障回退均只允许已独立审计的供应商；Standar
 | **Perch AI** | `✅ 已上线 1214` | [官方文档](https://www.perchai.app/docs/plans/unlimited-deepseek)确认 Unlimited DeepSeek 付费通行证提供 `1214`；不外推免费档或独立 API。 |
 | **Command Code** | `📋 官方目录` | [1214](https://commandcode.ai/models/deepseek-v4-1-flash-1214) 与 [latest](https://commandcode.ai/models/deepseek-v4-1-flash) 都给 `deepseek/deepseek-v4.1-flash`，非固定版 ID；非会员错峰 / 高峰约 `$46.82 / $93.63` 每 1B。未据此判定 Fast 或 Ultrafast 已切。 |
 | **CodingPass** | `🔍 未见公开声明` | [额度表](https://codingpass.ai/usage-limits) 仍标 `1017`，不把评测或接入教程视作套餐切换公告。 |
+
+<a id="vercel-pass-1214"></a>
+
+**Vercel Token Pass：把订阅额度换算成 Flash tokens（2026-12-19 局部复核）**
+
+- [官方倍率表及标价](https://vercel.com/docs/ai-gateway/token-pass#plans-and-multipliers)：各精选模型消耗**同一团队额度**，不是每个模型各有一份。只用 `deepseek/deepseek-v4.1-flash-1214` 时，$5 档完整账期覆盖 $50 标价用量；5 小时窗口从首笔合资格请求开始，固定窗口限 20%，即 $10。首期费用和月额度均按本账期剩余天数折算，未用余额不结转。
+- 按本文 1B 工作负载（95M 未命中输入、855M 缓存读取、50M 输出），Flash 标价为 `95×0.15 + 855×0.003 + 50×0.60 = $46.815/1B`。完整月 $50 理论覆盖 **约 1.07B**，单个 $10 窗口约 **214M**；若缓存零命中，标价升至 `950×0.15 + 50×0.60 = $172.50/1B`，月额度仅覆盖 **约 290M**。这不是固定 token 包、并发保障或按量榜单报价。
+- [密钥与路由规则](https://vercel.com/docs/ai-gateway/token-pass/models-and-routing#token-pass-api-keys)：Pass 专用密钥不回退至收费路由；5 小时额度耗尽返回 `429`，月额度耗尽返回 `403`。普通密钥 / OIDC 遇限额或服务错误可回退并扣 AI Gateway 余额。Fast 模式不在 Pass 内；Pass 当前经 Wafer 提供，其 ZDR 承诺不自动延伸到回退端点，也不等同于本页的 Strict 审计候选。
+- [旧档变更](https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens)：旧方案停止新购，现有订户上线时保留原档。[$10 节日组合](https://vercel.com/docs/plans/pro-plan/holiday-bundle)是另一个订阅选择：符合资格者首月 Pro＋Pass 共 $10，两项都保留则后续 $25/月，另计适用税费及额外使用；单买 Hobby Pass 不必升级 Pro。
 
 #### 3.3.2 临期与免费渠道
 
