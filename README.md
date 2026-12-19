@@ -6,7 +6,7 @@
 
 [![Model](https://img.shields.io/badge/Target%20Model-DeepSeek%20V4.1%20Flash%201214%2F1017-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/)
 [![Context](https://img.shields.io/badge/Context%20Window-1M%20Tokens-0ea5e9?style=flat-square)](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)
-[![Verified](https://img.shields.io/badge/Partial%20Update-2026--12--18-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜top-10--完整折叠)
+[![Verified](https://img.shields.io/badge/Partial%20Update-2026--12--19-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜top-10--完整折叠)
 [![Live Demo](https://img.shields.io/badge/GitHub%20Pages-交互式成本计算器-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 [![License](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](https://github.com/jundestiny-bit/ChainLLM)
 
@@ -18,6 +18,8 @@
 
 > [!IMPORTANT]
 > **核查口径与风险边界（全仓更新至 `2026-12-18 14:20 UTC+8`；含 `12-18` 午后复核：Eco/Engy/Doubleword/Srot 新 1214 端点、AIHubMix 1214 限时 7 折、Oathbreaker 1214 限免）**：
+> **12-19 局部核价（不代表全榜重核）**：[Vercel $5 Pass 的 Flash 实际额度、可用 token 与扣费边界](./MIGRATION_1214.md#vercel-pass-1214)；[Gemini Helium 按路由另表对照](./GEMINI_HELIUM.md)，不纳入 DeepSeek 排名。
+>
 > 1. **双版本基准（`1214/1017`）**：本文以 **`DeepSeek V4.1 Flash 1214/1017`** 为核心对照（[DeepSeek 官方 `deepseek-flash`](https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update) 已于 `2026-12-14` 切至 `1214`，定价与 `1017` 同价）。各平台具体支持的 `1214` / `1017` 版本与路由状态见各行标签及 [迁移追踪](./MIGRATION_1214.md)。
 > 2. **已核对 vs 待复核**：核心报价已覆盖 `2026-11-30 ~ 2026-12-14` 连续复核（涵盖 DeepSeek 官方国际/国内站、OpenGateway、SrotGateway、Nous Portal、MartLLM、NagaAI、50X AI、OpenScale、Infron.ai、DeepRelay.ai、Fortytwo Network、Perplexity、Numes、Cindy.app、Vercel AI Gateway、CoralBricks、LiteLLM 目录及海外一线标准对照组）。`12-12 ~ 12-16` 分批补核 OpenRouter、Together AI、Vercel AI Gateway、Fortytwo、OpenCode、LiteLLM/Bifrost 目录、RouterPlus、HIPS、Inworld 与 CoralBricks，均按公开报价，不代表实付。标 `*` 号代表**仅来自历史附件或第三方目录、尚未在当期官网结账页逐项复核**的价格。
 > 3. **统一算账公式**：重度 Coding Agent 负载按 **95% 输入 / 5% 输出、输入中 90% 命中缓存**测算，即每 **1B（10 亿）tokens** = `95M 未命中输入 + 855M 缓存读取 + 50M 输出`（缓存命中属于输入组成部分，不重复计入未命中输入）。
@@ -483,6 +485,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-19** | Flash 订阅与 Helium 按量分列 | $5 Pass 全月只用 Flash 1214 对应 $50 标价，单窗 $10；Helium 标准与可选 Flex 单列，不把 Flex 起价当默认价。 |
 | **2026-12-18 14:20** | 🔄 午后复核：`1214` 迁移扩围 + 限时活动 | ① **新确认/补录 `1214`**：**OpenGateway Eco** 官网标 `(1214)` 且维持 `$9.36/1B`；**Engy 直连**上线 `1214`（`$22.83/1B` 同价）；**Doubleword 直连**上线 `1214`（RT `$52.80` / Async `$43.95`）；**SrotGateway** 新增 `1214` 端点（`$0.0699/$0.0038/$0.237` = `$21.74/1B`）；**LiteLLM 目录**已收录 `1214-fast`（Baseten `$156.05/1B`）；**Nous Portal** `1214` 调至 `$0.13/$0.62` 并上线 `TEE` `$0.60/$1.45`；**OpenRouter** `1214:batch` 输出降至 `$0.15` 并确认 `:tee`；② **价格/活动**：**NagaAI** `1214` 分项最低价升至 `$11.75/1B`；**AIHubMix** `1214` 限时 7 折 `$0.0485/$0.194`（约 `$15.14*/1B`）；**UnoRouter** `1214:free` 页显示付费起价 `$0.018/M` 输入；**Oathbreaker** `1214` Builder/Operator 会员限免至 `12-25`；**RouterPlex** `1214` 去审查版限时 29% off；**华为云 MaaS 国际站** `11-03` 已发 `1017` 停服通知（国内站影响待核）；③ **新站点**：本轮未发现未收录新站点。 |
 | **2026-12-18 10:10** | ➕ 补充 Concentrate / ModelRun / Meta 核查 + OR `1214` 刷新 | ① **3 家定向核查**：**Concentrate.ai** 补入 `Tier 2`（`1017` 5 折 `$0.15/$0.60`，`1214` 7 上游中 6 家 ZDR、Relace `$0.07/$0.30` 起、SOC 2 + HIPAA、0 加价/0 平台费/0 卡费）；**ModelRun (Modular)** 确认 `runmodelrun.com` 重定向至 `modular.com`（无公开自助直连价），OR `1214` 路由降至 `$0.035/$0.001/$0.220`（**`$15.18/1B`**）；**Meta Direct API** 明确**不含 DeepSeek V4.1 Flash**（`api.llama.com` 已关闭，现仅 `Muse Ember 1.1`）；② **OR `1214` 刷新**：`Fireworks Spot Flex` `$18.56/1B`、`Sail` `$24.06/1B`、`Inferact` `$33.93/1B`；`Dec 20` 计划维护 60 分钟；**硅基流动**已在魔搭发布 `1214` 昇腾量化权重。 |
 | **2026-12-18** | 1214 审计路由与跨模型成本 | [Vercel Strict 候选](./MIGRATION_1214.md#vercel-strict-1214)：Modal 约 $78.03/1B，Baseten 约 $94.49/1B，非账户可用性确认。[Mistral 5 Preview](./MISTRAL_5_PREVIEW.md) 另列直连、OpenRouter 促销及缓存未命中成本，不加入 DeepSeek 排名。 |
