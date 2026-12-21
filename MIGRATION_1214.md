@@ -5,7 +5,7 @@
 **官方 `1214` 发布动态、别名切换状态与第三方推理平台迁移进度雷达**
 
 [![Target](https://img.shields.io/badge/Migration-1017%20%E2%86%92%201214-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/updates/)
-[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--21%2009%3A42%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
+[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--21%2012%3A42%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
 [![Back](https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20%E8%BF%94%E5%9B%9E%E4%B8%BB%E6%A6%9C-ChainLLM%20README-0ea5e9?style=flat-square)](./README.md)
 [![Calculator](https://img.shields.io/badge/GitHub%20Pages-%E4%BA%A4%E4%BA%92%E5%BC%8F%E6%88%90%E6%9C%AC%E8%AE%A1%E7%AE%97%E5%99%A8-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 
@@ -14,7 +14,7 @@
 ---
 
 > [!IMPORTANT]
-> **追踪口径说明（截至 `2026-12-21 09:42 UTC+8`）**：
+> **追踪口径说明（截至 `2026-12-21 12:42 UTC+8`）**：
 > - `DeepSeek-V4.1-Flash-1214` 于 **`2026-12-14`** 正式发布，全网第三方生态正处于首批同步窗口期。
 > - **状态标签**：`✅ 已上线 1214`（已见明确模型 ID / 端点） · `🔄 别名已切`（`deepseek-flash` / `latest` 已指向 `1214`） · `📋 官方目录`（确认列名、未实测直连调用） · `⏳ 待上线`（官方预告、未确认可用） · `📌 仍锁定 1017`（官网锁定 `1017` 快照，未见 `1214` 公告） · `🔍 未见公开声明`（未检索到迁移公告或页面受限）。
 > - **统计边界**：目录与公开报价不代表账户实测；版本化 ID 也可能被平台重指向；以下不把 `1214` 衍生版（Uncensored / Abliterated / Silk / OrcaCyber）计作标准快照。
@@ -58,7 +58,7 @@
 | **`✅ 已上线 1214` · `🔄 别名已切`** | **硅基流动（SiliconFlow）** | `12-18` 官宣上线 `DeepSeek-V4.1-Flash（1214）`，原 `1017` 直接升级且调用不变；同步登录 OpenRouter `1214`（Provisional `$23.41/1B`）。 |
 | `📋 官方目录` | **Chutes、AI 速汇、Nous Portal、Kilo、DeepInfra、Command Code 普通版** | 官方目录明确列 `1214`（`Chutes` 目录价更新为 `$0.35/$0.049/$1.40`，在 OR 有 `1214` 路线）；直连未实测。 |
 | `🔄 标准档已切 1214` | **OpenScale** | Standard 与 Lite 使用滚动版；Fast 单独计费，目录仍标 `1017`，不可锁版。 |
-| `🔍 未见公开声明` | **OpenDesign Eco、Command Code Fast / Ultrafast、CodingPass** | 见 §3.3。已有产品或报价不代表已确认底模为 `1214`。 |
+| `🔍 未见公开声明` | **OpenDesign Eco、Command Code Fast / Ultrafast** | 见 §3.3。已有产品或报价不代表已确认底模为 `1214`。 |
 | **`📌 仍锁定 1017`** | LLMTR（Engy 路由需显式指定 `1017` 别名）、50X AI、Entrim、UplinkSwitch、Fortytwo Network、APInex、Kado、ModelScope（`1017` API 页） | 仅列尚未确认 `1214` 的直连渠道；`Straitly`、`Morph 直连`、`BazaarLink` 已确认上线 `1214` 移入上方；不据此推断同名网关路线或权重下载状态。 |
 | **`🔍 未见公开声明`** | Conifer、Helve、packet.ai、Numes、华为云 MaaS、模力方舟 | 暂未检索到 `1214` 上线或切换公告（`硅基流动` 已上线 `1214` 移入上方；`华为云 MaaS` 国际站另见 §3.4 停服通知）。 |
 
@@ -264,7 +264,7 @@ Strict 对请求和故障回退均只允许已独立审计的供应商；Standar
 | **OpenKodo** | `✅ 已上线 1214` | [新规](https://openkodo.ai/announcements/plan-upgrade-2026-12)明确列 `1017` 与 `1214`：Lite `$4.99 → $60`、Go `$9.9 → $120`、Pro `$19.9 → $250`（月费 → 单用月上限）。Go 两版共享 `$120`，`5h / 7d` 上限分别为 `$18 / $36`（15% / 30%）；[旧订阅](https://openkodo.ai/docs/billing#usage-allowance)不主动切换时，下一次月度重置起默认生效。[隐私表](https://openkodo.ai/docs/privacy)列两版平台和上游均为 0 天、不训练，非独立审计。 |
 | **Perch AI** | `✅ 已上线 1214` | [官方文档](https://www.perchai.app/docs/plans/unlimited-deepseek)确认 Unlimited DeepSeek 付费通行证提供 `1214`；不外推免费档或独立 API。 |
 | **Command Code** | `📋 官方目录` | [1214](https://commandcode.ai/models/deepseek-v4-1-flash-1214) 与 [latest](https://commandcode.ai/models/deepseek-v4-1-flash) 都给 `deepseek/deepseek-v4.1-flash`，非固定版 ID；非会员错峰 / 高峰约 `$46.82 / $93.63` 每 1B。未据此判定 Fast 或 Ultrafast 已切。 |
-| **CodingPass** | `🔍 未见公开声明` | [额度表](https://codingpass.ai/usage-limits) 仍标 `1017`，不把评测或接入教程视作套餐切换公告。 |
+| **CodingPass** | `✅ 已上线 1214` | [官方 Changelog](https://codingpass.ai/changelog)（`2026-12-12`）明确：`deepseek-v4.1-flash` 在 Go / Plus / Pro / Team 均运行最新 `1214` checkpoint；客户端无需改动。额度页仍显示 `1017` 标签，计划上限、账期与实际扣费口径待独立核对，不能用旧标签否定已确认的版本迁移。 |
 
 <a id="vercel-pass-1214"></a>
 
