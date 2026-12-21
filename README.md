@@ -17,11 +17,7 @@
 ---
 
 > [!IMPORTANT]
-<<<<<<< HEAD
-> **核查口径与风险边界（全仓更新至 `2026-12-21 12:42 UTC+8`；含 Straitly/Morph/BazaarLink 上线 `1214`、CodingPass 计划迁移核实、OpenGateway 周末窗口切换及 TokenRouter 赠券排除核实）**：
-=======
-> **核查口径与风险边界（全仓更新至 `2026-12-21 19:15 UTC+8`；新增 You.com Inference Router 与 xPrivo 圣诞 `-57%`，核实 Requesty BYOK 5%、CommandCode Session-Id 及 Perch 含 Starter）**：
->>>>>>> 26f3c2a (docs: 2026-12-21 19:15 verify report, add You.com Inference Router ($37.45/1B) & xPrivo -57%)
+> **核查口径与风险边界（全仓更新至 `2026-12-21 19:15 UTC+8`；新增 You.com Inference Router 与 xPrivo 圣诞 `-57%`，核实 Requesty BYOK 5%、CommandCode Session-Id、Perch 含 Starter 及 CodingPass `1214` 迁移）**：
 > **12-19 局部核价（不代表全榜重核）**：[Vercel $5 Pass 的 Flash 实际额度、可用 token 与扣费边界](./MIGRATION_1214.md#vercel-pass-1214)；[Gemini Helium 按路由另表对照](./GEMINI_HELIUM.md)，不纳入 DeepSeek 排名。
 >
 > 1. **双版本基准（`1214/1017`）**：本文以 **`DeepSeek V4.1 Flash 1214/1017`** 为核心对照（[DeepSeek 官方 `deepseek-flash`](https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update) 已于 `2026-12-14` 切至 `1214`，定价与 `1017` 同价）。各平台具体支持的 `1214` / `1017` 版本与路由状态见各行标签及 [迁移追踪](./MIGRATION_1214.md)。
