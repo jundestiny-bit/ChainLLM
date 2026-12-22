@@ -5,7 +5,7 @@
 **官方 `1214` 发布动态、别名切换状态与第三方推理平台迁移进度雷达**
 
 [![Target](https://img.shields.io/badge/Migration-1017%20%E2%86%92%201214-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/updates/)
-[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--21%2019%3A15%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
+[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--22%2018%3A25%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
 [![Back](https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20%E8%BF%94%E5%9B%9E%E4%B8%BB%E6%A6%9C-ChainLLM%20README-0ea5e9?style=flat-square)](./README.md)
 [![Calculator](https://img.shields.io/badge/GitHub%20Pages-%E4%BA%A4%E4%BA%92%E5%BC%8F%E6%88%90%E6%9C%AC%E8%AE%A1%E7%AE%97%E5%99%A8-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 
@@ -14,7 +14,7 @@
 ---
 
 > [!IMPORTANT]
-> **追踪口径说明（截至 `2026-12-21 19:15 UTC+8`）**：
+> **追踪口径说明（局部复核至 `2026-12-22 18:25 UTC+8`）**：
 > - `DeepSeek-V4.1-Flash-1214` 于 **`2026-12-14`** 正式发布，全网第三方生态正处于首批同步窗口期。
 > - **状态标签**：`✅ 已上线 1214`（已见明确模型 ID / 端点） · `🔄 别名已切`（`deepseek-flash` / `latest` 已指向 `1214`） · `📋 官方目录`（确认列名、未实测直连调用） · `⏳ 待上线`（官方预告、未确认可用） · `📌 仍锁定 1017`（官网锁定 `1017` 快照，未见 `1214` 公告） · `🔍 未见公开声明`（未检索到迁移公告或页面受限）。
 > - **统计边界**：目录与公开报价不代表账户实测；版本化 ID 也可能被平台重指向；以下不把 `1214` 衍生版（Uncensored / Abliterated / Silk / OrcaCyber）计作标准快照。
@@ -265,8 +265,8 @@ Strict 对请求和故障回退均只允许已独立审计的供应商；Standar
 | **OpenDesign** | `✅ 已上线 1214` | [标准 `deepseek-v4.1-flash-1214`](https://go.open-design.ai/models/deepseek-v4-1-flash-1214/) API 两折展示价 `$0.06 / $0.0012 / $0.24`，约 `$18.73/1B`，非实付价。[套餐表](https://open-design.ai/zh/pricing/)的 Go / Go Plus 月度等值为 `$140 / $190`，不是额外赠金。[Eco](https://go.open-design.ai/models/deepseek-v4-1-flash-eco/) 另有无版本号 ID 和自动切换，不判定锁定 `1214`。 |
 | **OpenKodo** | `✅ 已上线 1214` | [新规](https://openkodo.ai/announcements/plan-upgrade-2026-12)明确列 `1017` 与 `1214`：Lite `$4.99 → $60`、Go `$9.9 → $120`、Pro `$19.9 → $250`（月费 → 单用月上限）。Go 两版共享 `$120`，`5h / 7d` 上限分别为 `$18 / $36`（15% / 30%）；[旧订阅](https://openkodo.ai/docs/billing#usage-allowance)不主动切换时，下一次月度重置起默认生效。[隐私表](https://openkodo.ai/docs/privacy)列两版平台和上游均为 0 天、不训练，非独立审计。 |
 | **Perch AI** | `✅ 已上线 1214` | [官方文档](https://www.perchai.app/docs/plans/unlimited-deepseek)确认 `1214` 免费不限量至 **`2026-12-21 23:59 ET`（北京 `12-22 12:59`）**；`12-19` 官方公告原文写明 `"on every plan ... and that includes Starter"`，**包含 Starter 免费档**（纠偏外部附件所谓仅 Pro/Ultra 说法）。 |
-| **Command Code** | `📋 官方目录` | [1214](https://commandcode.ai/models/deepseek-v4-1-flash-1214) 与 [latest](https://commandcode.ai/models/deepseek-v4-1-flash) 都给 `deepseek/deepseek-v4.1-flash`；**`2026-12-23 00:00 UTC` 起** `GOAT/Pro/Max` 调 Provider API **强制必传 `CommandCode-Session-Id`**（否则 HTTP 400 不计费）；`crux-alpha:free` 限免至 **`12-22 00:00 UTC`**。 |
-| **CodingPass** | `✅ 已上线 1214` | [官方 Changelog](https://codingpass.ai/changelog)（`2026-12-12`）明确：`deepseek-v4.1-flash` 在 Go / Plus / Pro / Team 均运行最新 `1214` checkpoint；客户端无需改动。额度页仍显示 `1017` 标签，计划上限、账期与实际扣费口径待独立核对，不能用旧标签否定已确认的版本迁移。 |
+| **Command Code** | `📋 官方目录` | [1214](https://commandcode.ai/models/deepseek-v4-1-flash-1214) 与 [latest](https://commandcode.ai/models/deepseek-v4-1-flash) 都给 `deepseek/deepseek-v4.1-flash`（滚动别名，不是固定快照）；[MOAT](https://commandcode.ai/docs/moat#session-id) 建议会话内复用 Session ID，不强制；仅 [Provider API](https://commandcode.ai/docs/provider#session-id) 的 GOAT/Pro/Max 文本请求自 `12-23 00:00 UTC`（北京时间 08:00）起缺少会话 ID 将返回 `400 session_id_required`，不计费；图像生成及 Decision 模型豁免；`crux-alpha:free` 限免至 **`12-22 00:00 UTC`**。 |
+| **CodingPass** | `🔄 别名已切` | [官方公告](https://codingpass.ai/changelog)发布于 `12-18`（`12-12` 为 Astra 公告）：Go / Plus / Pro / Team 保持使用 `deepseek-v4.1-flash`，官方确认该滚动别名当时已指向 `1214`，未披露精确切换时刻或固定快照 ID。[额度表](https://codingpass.ai/usage-limits)现列 `1214`；Go 的该模型上限为月 `$40` / 周 `$30` / 5 小时 `$6.66`，计入共享池，不是额外赠额。旧 `1017` 实测不作 `1214` 基准；未实测个人账单。 |
 
 <a id="vercel-pass-1214"></a>
 
