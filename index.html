@@ -333,7 +333,7 @@
         <h1 class="brand-title">
           ⚡ ChainLLM · DeepSeek V4.1 Flash 1214/1017 性价比雷达
           <span class="badge badge-blue">1M Context</span>
-          <span class="badge badge-green">局部核查 2026-12-22 18:25 UTC+8</span>
+          <span class="badge badge-green">核查更新 2026-12-22 19:12 UTC+8</span>
         </h1>
         <p class="brand-sub">
           以 <code>DeepSeek V4.1 Flash 1214/1017</code> 为核心对照，原厂别名 <code>deepseek-flash</code> 已切至 1214。支持按版本筛选，具体报价以各行的模型与路由为准。
@@ -536,6 +536,7 @@
       <summary>📝 数据变更日志 (Changelog · 近 10 天 / 历史折叠)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-22 19:12 (UTC+8) · FenrirOne $8/1B 年末礼 + 7 家 1214 确认 + 到期清理：</strong>新增 <strong>FenrirOne Year-End Holiday Gift</strong>（1214 统一 $0.008/$0.008/$0.008 = $8.00/1B，ZDR，$1 解锁永久有效，延长至 2026-12-31）；Perch AI 1214 限免不限量与 CommandCode crux-alpha:free 均于今日到期，CommandCode-Session-Id 明日 12-23 00:00 UTC 强制生效；OpenRouter 1214:batch 页内冲突已消除（统一 $0.045/$0.196，Sail 缓存免费 $12.25/1B）；Entrim（Beta $53.28/1B，旧 1017 已 Deprecated）、LLMTR（动态别名切 1214，Engy 仍锁 1017）、模力方舟、ModelScope、UplinkSwitch、Numes（1214-abliterated $46.55/1B）、APInex 均新确认 1214。</li>
           <li><strong>2026-12-22 18:25 (UTC+8) · 会话 ID 与滚动版本：</strong>Command Code MOAT 建议发送会话 ID，但不强制；GOAT/Pro/Max Provider API 另有规则。CodingPass 12-18 确认滚动别名升级 1214，额度表已同步；不重算历史排名。</li>
           <li><strong>2026-12-21 19:15 (UTC+8) · 新增 You.com Router / xPrivo + 附件核实纠偏：</strong>补入 <strong>You.com Inference Router</strong>（12-18 上线 1214，限时 60% off $0.12/$0.0024/$0.48 = $37.45/1B，100% 美国托管+全链路 ZDR+0% 平台费+99.9% SLA，需工作邮箱送最高 $250）；README 观察表补入 <strong>xPrivo API</strong>（圣诞 -57% off 1214，12-18~12-26 CET，EU/GDPR/ZDR，分项单价待核）。核实附件：Requesty 官方博客<strong>确认 BYOK 同收固定 5% 费</strong>；OpenRouter 1214:batch 页内冲突（卡片表 $0.045/$0.10 vs 正文 $0.045/$0.191）；CommandCode 12-23 00:00 UTC 起强制 CommandCode-Session-Id、crux-alpha:free 至 12-22 00:00 UTC；<strong>Perch AI 纠偏</strong>：12-21 23:59 ET 前免费不限量包含 Starter；Ollama Cloud 实证 :cloud 仍指 1017，须用 :1214-cloud；UplinkSwitch 区分按量 $3 起充与 Plus $10/月；Freebuff 新版隐私政策 12-26 生效；Gemini 4 缓存写入 2027-01-12 起收 1.25×（见 GEMINI_HELIUM.md）。</li>
           <li><strong>2026-12-21 09:42 (UTC+8) · 全仓巡检：Straitly/Morph/BazaarLink 上线 1214 + 活动/避坑核实：</strong>Straitly（官网列 deepseek-v4.1-flash-1214）、Morph 直连（morph-dsv41flash-1214 $58.24/1B + 1214-abliterated $114.15/1B，latest 已切）与 BazaarLink（上线 1214 Abliterated Fast $0.24/$0.90）均新确认上线 1214；OpenGateway UltraFast 已于 12-21 09:00 UTC+8 由周末 -70% 切回 -30%（$65.54/1B），并确认 autoroute；OfoxAI（NICE TALK PTE. LTD.）周末 5 折窗口已结束；TokenRouter 年末 Top up 8 get 2 free（至 12-31 PT）赠券明确排除全部 DS Flash；AIHubMix 1214 明确 Pareto 错峰 $13.18/1B / 高峰 $26.38/1B（70% off 至 Dec 30）；OpenRouter 1214 主卡标价变为 $0.034/$0.60，:batch 降至 $0.045/$0.10。本轮未发现全新未收录低价按量站。</li>
@@ -1083,7 +1084,7 @@
         zdr: "yes",
         zdrLabel: "✅ 支持 CMD_ZDR=1 强制",
         url: "https://commandcode.ai/moat",
-        notes: "1214 型号页用 latest 别名；含月费 $10（年付 $60）；MOAT 建议但不强制会话 ID；仅 GOAT/Pro/Max Provider API 文本请求自 12-23 00:00 UTC 起缺少会话 ID 返回 400、不计费（图像生成与 Decision 除外）；crux-alpha:free 至 12-22 00:00 UTC"
+        notes: "1214 型号页用 latest 别名；含月费 $10（年付 $60）；MOAT 建议但不强制会话 ID；仅 GOAT/Pro/Max Provider API 文本请求自 12-23 00:00 UTC 起缺少会话 ID 返回 400、不计费（图像与 Decision 除外）；crux-alpha:free 已于 12-22 到期"
       },
       {
         id: "moat-peak",
@@ -1267,14 +1268,33 @@
         currency: "USD",
         input: 0.200,
         cache: 0.005,
-        output: 0.800,
+        output: 0.600,
         monthlyFee: 0,
         isOpenRouter: false,
         unverified: false,
         zdr: "yes",
         zdrLabel: "✅ 默认内存 ZDR + GDPR",
-        url: "https://entrim.ai/",
-        notes: "12-07新增：欧盟自建硬件直营1017(1M)；Batch/折扣低至$0.138/$0.552；可签DPA"
+        url: "https://entrim.ai/ai-models/deepseek/deepseek-v4-1-flash-1214-api/",
+        notes: "12-22更新：上线1214 Beta($0.20/$0.005/$0.60=$53.28/1B)与1214 Uncensored($87.05/1B)，旧1017已标Deprecated；欧盟自建可签DPA"
+      },
+      {
+        id: "fenrirone-holiday",
+        faction: "海外低价促销网关",
+        entity: "FenrirOne (app.fenrirone.ai)",
+        supply: "年末特惠统一价（延长至 2026-12-31，常态 $46.82/1B）",
+        name: "FenrirOne · Year-End Holiday (1214 至 12-31)",
+        category: "tier1",
+        currency: "USD",
+        input: 0.008,
+        cache: 0.008,
+        output: 0.008,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: false,
+        zdr: "yes",
+        zdrLabel: "✅ ZDR（不存不训）",
+        url: "https://app.fenrirone.ai/gift",
+        notes: "12-22新增：deepseek-v4.1-flash-eoy-holiday 统一$0.008/1M($8.00/1B)，无订阅，$1起充解锁永久有效，延长至2026-12-31"
       },
       {
         id: "chutes",
@@ -1770,7 +1790,7 @@
         zdr: "yes",
         zdrLabel: "✅ 支持 zdr:true 过滤",
         url: "https://numes.ai/",
-        notes: ":free 免费档无容量直返503绝不回退扣费；按量撮合充值收约5%"
+        notes: "12-22更新：目录上线1214-abliterated($0.11/$0.02/$0.38=$46.55/1B)；标准版仍锁1017($40.20/1B)；:free无容量直返503绝不回退扣费"
       },
       {
         id: "cindy-app",
@@ -4073,7 +4093,7 @@
         .map((item) => {
           const dsVer = (item.id.startsWith("openscale-") || item.id.includes("ds-official") || item.id.includes("coralbricks") || item.id.startsWith("opencode-console-") || item.id === "opencode-flash-free")
             ? "switched"
-            : (item.isOpenRouter || /vercel|fireworks|nous|tokenrouter-com|aimlapi|sandbase|inference-net|nanogpt|routerplus|llmgateway|inworld|novita|cloudflare|tencent|ppio|aihubmix|teamorouter|runware-direct|og-ultrafast|orcarouter|infron|empiriolabs|volcengine|ark|requesty|mixroute|routerplex|concentrate|you-inference-router|deeprelay-payg|ofoxai|siliconflow|baseten|straitly|^morph$|bazaarlink|^martllm$|^naga-min$|^unorouter-|^bailian-tokenplan$|^overseas-std$/.test(item.id))
+            : (item.isOpenRouter || /vercel|fireworks|nous|tokenrouter-com|aimlapi|sandbase|inference-net|nanogpt|routerplus|llmgateway|inworld|novita|cloudflare|tencent|ppio|aihubmix|teamorouter|runware-direct|og-ultrafast|orcarouter|infron|empiriolabs|volcengine|ark|requesty|mixroute|routerplex|concentrate|you-inference-router|fenrirone-holiday|entrim|numes-free|apinex-free|deeprelay-payg|ofoxai|siliconflow|baseten|straitly|^morph$|bazaarlink|^martllm$|^naga-min$|^unorouter-|^bailian-tokenplan$|^overseas-std$/.test(item.id))
               ? "dual"
               : "1017-only";
           return { ...item, _dsVer: dsVer, _calc: calculateProviderCost(item, state) };
