@@ -5,7 +5,7 @@
 **官方 `1214` 发布动态、别名切换状态与第三方推理平台迁移进度雷达**
 
 [![Target](https://img.shields.io/badge/Migration-1017%20%E2%86%92%201214-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/updates/)
-[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--23%2011%3A13%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
+[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--23%2018%3A36%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
 [![Back](https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20%E8%BF%94%E5%9B%9E%E4%B8%BB%E6%A6%9C-ChainLLM%20README-0ea5e9?style=flat-square)](./README.md)
 [![Calculator](https://img.shields.io/badge/GitHub%20Pages-%E4%BA%A4%E4%BA%92%E5%BC%8F%E6%88%90%E6%9C%AC%E8%AE%A1%E7%AE%97%E5%99%A8-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 
@@ -14,7 +14,7 @@
 ---
 
 > [!IMPORTANT]
-> **追踪口径说明（截至 `2026-12-23 11:13 UTC+8`）**：
+> **追踪口径说明（截至 `2026-12-23 18:36 UTC+8`）**：
 > - `DeepSeek-V4.1-Flash-1214` 于 **`2026-12-14`** 正式发布，全网第三方生态正处于首批同步窗口期。
 > - **状态标签**：`✅ 已上线 1214`（已见明确模型 ID / 端点） · `🔄 别名已切`（`deepseek-flash` / `latest` 已指向 `1214`） · `📋 官方目录`（确认列名、未实测直连调用） · `⏳ 待上线`（官方预告、未确认可用） · `📌 仍锁定 1017`（官网锁定 `1017` 快照，未见 `1214` 公告） · `🔍 未见公开声明`（未检索到迁移公告或页面受限）。
 > - **统计边界**：目录与公开报价不代表账户实测；版本化 ID 也可能被平台重指向；以下不把 `1214` 衍生版（Uncensored / Abliterated / Silk / OrcaCyber）计作标准快照。
@@ -60,7 +60,7 @@
 | `🔄 标准档已切 1214` | **OpenScale** | Standard 与 Lite 使用滚动版；Fast 单独计费，目录仍标 `1017`，不可锁版。 |
 | `🔍 未见公开声明` | **OpenDesign Eco、Command Code Fast / Ultrafast** | 见 §3.3。已有产品或报价不代表已确认底模为 `1214`。 |
 | **`📌 仍锁定 1017`** | LLMTR（Engy 路由需显式指定 `1017` 别名）、50X AI、Entrim、UplinkSwitch、Fortytwo Network、APInex、Kado、ModelScope（`1017` API 页） | 仅列尚未确认 `1214` 的直连渠道；`Straitly`、`Morph 直连`、`BazaarLink` 已确认上线 `1214` 移入上方；不据此推断同名网关路线或权重下载状态。 |
-| **`🔍 未见公开声明`** | Conifer、Helve、packet.ai、Numes、华为云 MaaS、模力方舟 | 暂未检索到 `1214` 上线或切换公告（`硅基流动` 已上线 `1214` 移入上方；`华为云 MaaS` 国际站另见 §3.4 停服通知）。 |
+| **`🔍 未见公开声明`** | Conifer、Helve、packet.ai | 暂未检索到 `1214` 上线或切换公告（`硅基流动` 与 `华为云 MaaS` 已上线 `1214` 移入上方；`华为云 MaaS` 国际站另见 §3.4 停服通知）。 |
 
 ---
 
@@ -244,7 +244,7 @@ Strict 对请求和故障回退均只允许已独立审计的供应商；Standar
 | **BazaarLink** | `✅ 已上线 1214` *(衍生)* | `DeepSeek V4.1 Flash 1214 Abliterated Fast` | 去审查版 `$0.24 / — / $0.90`（缓存读待核）；标准 `1214` 是否同步待核 | [BazaarLink](https://bazaarlink.ai/) |
 | **You.com Inference Router** | `✅ 已上线 1214` | `12-18` 上线（1M ctx，文本+图像）；多上游故障切换（Direct/Parasail/Meta/Inception/Alibaba US/Wafer） | 限时 **60% off**：**`$0.12 / $0.0024 / $0.48`（`$37.45/1B`）**；100% US 托管、全链路 ZDR、0% 平台费、99.9% SLA；需工作邮箱（送最高 `$250`） | [Inference Router](https://you.com/product/inference-router) |
 | **xPrivo API** | `✅ 已上线 1214` | 圣诞活动页（`2026-12-18 ~ 12-26 CET`） | 标称 **`-57% off`**（精确 USD/EUR 分项单价、主体及 Base URL 待核）；欧盟托管/GDPR/宣称 ZDR | [xPrivo 圣诞活动](https://www.xprivo.com/christmas-2026/api) |
-| **SayGM** | `✅ 已上线 1214` | `T34 Corporation FZCO`（迪拜），Intel TDX 网关硬件证明 | 博客 `12-22` `$0.0927/待核/$0.3708`（约 **`$28.93*/1B`**）；Sealed TEE `$0.35/$1.40`；Stripe/USDC `0%` 费，新号送 `$1` | [SayGM Blog](https://saygm.com/blog/deepseek-pricing) |
+| **SayGM** | `✅ 已上线 1214` | `T34 Corporation FZCO`（迪拜），Intel TDX 网关硬件证明，Base `api.saygm.com/v1` | `12-23` 晚补全精确单价 **`$0.1545/$0.00309/$0.618`（`$48.22/1B`）**（23 家上游，Sealed TEE `$0.35/$1.40`）；Stripe/USDC `0%` 费 | [SayGM 1214](https://saygm.com/models/deepseek-v4.1-flash-1214) |
 | **FlexAI** | `✅ 已上线 1214` | `flexai/deepseek-v4.1-flash-1214` | 官网 `$0.088 / 待核 / $0.698`（Models.dev `$0.0854 / $0.6771`） | [FlexAI 1214](https://flex.ai/models/deepseek-v4-1-flash-1214) |
 | **CanopyWave** | `✅ 已上线 1214` | `canopywave/deepseek-v4.1-flash-1214` | `$0.30 / $0.006 / $1.20` = **`$93.63/1B`** | [LLM Gateway](https://llmgateway.io/models/deepseek-v4.1-flash-1214) |
 | **AI/ML API** | `✅ 已上线 1214` | `1214` 标准路由（`api.aimlapi.com/v1/chat/completions`） | 另有去审查版 `Uncensored` | [AI/ML API 对比](https://aimlapi.com/blog/deepseek-v4-1-flash-1214-vs-gemini-4-neon-vs-gpt-6-2-sol) |
@@ -303,7 +303,7 @@ Strict 对请求和故障回退均只允许已独立审计的供应商；Standar
 | **硅基流动 (`SiliconFlow`)** | **`✅ 已上线 1214` · `🔄 别名已切`** | `12-18` 官宣上线 **`DeepSeek-V4.1-Flash（1214）`**，原 `1017` 直接升级至 `1214`、API 调用方式不变；同步登录 OpenRouter `1214`（Provisional `$0.075/$0.0015/$0.300` = **`$23.41/1B`**）。[模型页](https://cloud.siliconflow.cn/open/models) |
 | **国家超算互联网 (`SCNet MaaS`)** | **`✅ 已上线 1214`** | 新增 **`DeepSeek-V4.1-Flash-261214`**；年末至 `2026-12-31` 新客 **`¥0.10` 抢 `1亿 Tokens` 量包**（原价 `¥23`），Token Plan 最低 `¥27/月`。 [SCNet 特惠页](https://www.scnet.cn/home/subject/maas/index.html) |
 | **模力方舟 (`MoArk`)** | **`✅ 已上线 1214`** | `12-22` 确认 Serverless API 已挂 `DeepSeek-V4.1-Flash-1214`（`¥1` 起 / `¥4` 起，缓存读待核）。[MoArk](https://moark.com) |
-| **华为云 MaaS** | `📌 仍锁定 1017` | 中国站 `12-18` 回复“适配 `1214` 中”，国内无 `1017` 停服公告（仅国际站 HK 公告提及）。 |
+| **华为云 MaaS** | **`✅ 已上线 1214`** | `12-22` 官方模型列表已正式收录 **`deepseek-v4.1-flash-1214`**（支持深度思考开关、Function Call、前缀缓存与续写）。[官方列表](https://support.huaweicloud.com/model-list-maas/model_list_0001.html) |
 
 ### 3.5 预告与非标准快照
 
