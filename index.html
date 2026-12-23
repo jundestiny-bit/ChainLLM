@@ -333,7 +333,7 @@
         <h1 class="brand-title">
           ⚡ ChainLLM · DeepSeek V4.1 Flash 1214/1017 性价比雷达
           <span class="badge badge-blue">1M Context</span>
-          <span class="badge badge-green">核查更新 2026-12-22 19:12 UTC+8</span>
+          <span class="badge badge-green">核查更新 2026-12-23 11:13 UTC+8</span>
         </h1>
         <p class="brand-sub">
           以 <code>DeepSeek V4.1 Flash 1214/1017</code> 为核心对照，原厂别名 <code>deepseek-flash</code> 已切至 1214。支持按版本筛选，具体报价以各行的模型与路由为准。
@@ -536,6 +536,7 @@
       <summary>📝 数据变更日志 (Changelog · 近 10 天 / 历史折叠)</summary>
       <div style="margin-top:12px;font-size:0.86rem;">
         <ul>
+          <li><strong>2026-12-23 11:13 (UTC+8) · 新增 SayGM/CanopyWave + FlexAI/Databricks/W&amp;B 1214 + UltraFast 警示：</strong>补入 <strong>SayGM</strong>（1214，博客 $0.0927/待核/$0.3708 ≈ $28.93*/1B，Intel TDX 网关 + USDC + 0% 费 + 送 $1）；目录发现 CanopyWave（$93.63/1B）、Kyma API（$0.27/$0.81）；<strong>OpenGateway UltraFast</strong> 官网基准疑上调至 $0.60/$0.012/$2.40（-40% $112.36/1B / 13:00 KST 后 -60% $74.90/1B，待复核）；CommandCode-Session-Id 按期于 12-23 00:00 UTC 生效；FenrirOne 截止 12-31 23:59 UTC+7；Oathbreaker 限免至 12-25 13:00 UTC+8；FlexAI、Databricks（$78.00/1B，-31.7%）、W&amp;B（$46.82/1B）、Crusoe（$93.54/1B）确认 1214，EmpirioLabs 补全缓存读（$35.11/1B）。</li>
           <li><strong>2026-12-22 19:12 (UTC+8) · FenrirOne $8/1B 年末礼 + 7 家 1214 确认 + 到期清理：</strong>新增 <strong>FenrirOne Year-End Holiday Gift</strong>（1214 统一 $0.008/$0.008/$0.008 = $8.00/1B，ZDR，$1 解锁永久有效，延长至 2026-12-31）；Perch AI 1214 限免不限量与 CommandCode crux-alpha:free 均于今日到期，CommandCode-Session-Id 明日 12-23 00:00 UTC 强制生效；OpenRouter 1214:batch 页内冲突已消除（统一 $0.045/$0.196，Sail 缓存免费 $12.25/1B）；Entrim（Beta $53.28/1B，旧 1017 已 Deprecated）、LLMTR（动态别名切 1214，Engy 仍锁 1017）、模力方舟、ModelScope、UplinkSwitch、Numes（1214-abliterated $46.55/1B）、APInex 均新确认 1214。</li>
           <li><strong>2026-12-22 18:25 (UTC+8) · 会话 ID 与滚动版本：</strong>Command Code MOAT 建议发送会话 ID，但不强制；GOAT/Pro/Max Provider API 另有规则。CodingPass 12-18 确认滚动别名升级 1214，额度表已同步；不重算历史排名。</li>
           <li><strong>2026-12-21 19:15 (UTC+8) · 新增 You.com Router / xPrivo + 附件核实纠偏：</strong>补入 <strong>You.com Inference Router</strong>（12-18 上线 1214，限时 60% off $0.12/$0.0024/$0.48 = $37.45/1B，100% 美国托管+全链路 ZDR+0% 平台费+99.9% SLA，需工作邮箱送最高 $250）；README 观察表补入 <strong>xPrivo API</strong>（圣诞 -57% off 1214，12-18~12-26 CET，EU/GDPR/ZDR，分项单价待核）。核实附件：Requesty 官方博客<strong>确认 BYOK 同收固定 5% 费</strong>；OpenRouter 1214:batch 页内冲突（卡片表 $0.045/$0.10 vs 正文 $0.045/$0.191）；CommandCode 12-23 00:00 UTC 起强制 CommandCode-Session-Id、crux-alpha:free 至 12-22 00:00 UTC；<strong>Perch AI 纠偏</strong>：12-21 23:59 ET 前免费不限量包含 Starter；Ollama Cloud 实证 :cloud 仍指 1017，须用 :1214-cloud；UplinkSwitch 区分按量 $3 起充与 Plus $10/月；Freebuff 新版隐私政策 12-26 生效；Gemini 4 缓存写入 2027-01-12 起收 1.25×（见 GEMINI_HELIUM.md）。</li>
@@ -1064,7 +1065,7 @@
         zdr: "yes",
         zdrLabel: "🇰🇷 自托管不存正文(称)",
         url: "https://opengateway.ai/models/deepseek/deepseek-v4.1-flash-ultrafast",
-        notes: "12-21更新：已于12-21 09:00 UTC+8由周末-70%切回-30%($65.54/1B)，19:00 KST后-50%($46.82/1B)；>256K三项全2×；确认提供autoroute"
+        notes: "12-23警示：官网基准疑上调至$0.60/$0.012/$2.40(-40% $112.36/1B、13:00 KST后-60% $74.90/1B，>256K 2×，待复核)；确认提供autoroute"
       },
       {
         id: "moat-offpeak",
@@ -1293,8 +1294,27 @@
         unverified: false,
         zdr: "yes",
         zdrLabel: "✅ ZDR（不存不训）",
-        url: "https://app.fenrirone.ai/gift",
-        notes: "12-22新增：deepseek-v4.1-flash-eoy-holiday 统一$0.008/1M($8.00/1B)，无订阅，$1起充解锁永久有效，延长至2026-12-31"
+        url: "https://www.fenrirone.ai/gift",
+        notes: "12-23核实：deepseek-v4.1-flash-eoy-holiday 统一$0.008/1M($8.00/1B)，无订阅，$1起充解锁永久有效，截止2026-12-31 23:59 UTC+7(北京2027-01-01 00:59)"
+      },
+      {
+        id: "saygm-1214",
+        faction: "海外硬件证明网关",
+        entity: "T34 Corporation FZCO (迪拜 · saygm.com)",
+        supply: "Intel TDX 网关硬件证明 · Stripe/USDC 0% 充值费",
+        name: "SayGM (1214 · Intel TDX)",
+        category: "tier2",
+        currency: "USD",
+        input: 0.0927,
+        cache: 0.001854,
+        output: 0.3708,
+        monthlyFee: 0,
+        isOpenRouter: false,
+        unverified: true,
+        zdr: "yes",
+        zdrLabel: "✅ Intel TDX 网关（-tee 密封）",
+        url: "https://saygm.com/blog/deepseek-pricing",
+        notes: "12-23新增：博客全天最低$0.0927/$0.3708(缓存按2%估=$28.93*/1B)；模型页$0.15/$0.62，Sealed TEE $0.35/$1.40；新号送$1"
       },
       {
         id: "chutes",
@@ -4093,7 +4113,7 @@
         .map((item) => {
           const dsVer = (item.id.startsWith("openscale-") || item.id.includes("ds-official") || item.id.includes("coralbricks") || item.id.startsWith("opencode-console-") || item.id === "opencode-flash-free")
             ? "switched"
-            : (item.isOpenRouter || /vercel|fireworks|nous|tokenrouter-com|aimlapi|sandbase|inference-net|nanogpt|routerplus|llmgateway|inworld|novita|cloudflare|tencent|ppio|aihubmix|teamorouter|runware-direct|og-ultrafast|orcarouter|infron|empiriolabs|volcengine|ark|requesty|mixroute|routerplex|concentrate|you-inference-router|fenrirone-holiday|entrim|numes-free|apinex-free|deeprelay-payg|ofoxai|siliconflow|baseten|straitly|^morph$|bazaarlink|^martllm$|^naga-min$|^unorouter-|^bailian-tokenplan$|^overseas-std$/.test(item.id))
+            : (item.isOpenRouter || /vercel|fireworks|nous|tokenrouter-com|aimlapi|sandbase|inference-net|nanogpt|routerplus|llmgateway|inworld|novita|cloudflare|tencent|ppio|aihubmix|teamorouter|runware-direct|og-ultrafast|orcarouter|infron|empiriolabs|volcengine|ark|requesty|mixroute|routerplex|concentrate|you-inference-router|fenrirone-holiday|saygm-1214|flexai|entrim|numes-free|apinex-free|deeprelay-payg|ofoxai|siliconflow|baseten|straitly|^morph$|bazaarlink|^martllm$|^naga-min$|^unorouter-|^bailian-tokenplan$|^overseas-std$/.test(item.id))
               ? "dual"
               : "1017-only";
           return { ...item, _dsVer: dsVer, _calc: calculateProviderCost(item, state) };

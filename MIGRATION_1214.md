@@ -5,7 +5,7 @@
 **官方 `1214` 发布动态、别名切换状态与第三方推理平台迁移进度雷达**
 
 [![Target](https://img.shields.io/badge/Migration-1017%20%E2%86%92%201214-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/updates/)
-[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--22%2019%3A12%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
+[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--23%2011%3A13%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
 [![Back](https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20%E8%BF%94%E5%9B%9E%E4%B8%BB%E6%A6%9C-ChainLLM%20README-0ea5e9?style=flat-square)](./README.md)
 [![Calculator](https://img.shields.io/badge/GitHub%20Pages-%E4%BA%A4%E4%BA%92%E5%BC%8F%E6%88%90%E6%9C%AC%E8%AE%A1%E7%AE%97%E5%99%A8-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 
@@ -14,7 +14,7 @@
 ---
 
 > [!IMPORTANT]
-> **追踪口径说明（截至 `2026-12-22 19:12 UTC+8`）**：
+> **追踪口径说明（截至 `2026-12-23 11:13 UTC+8`）**：
 > - `DeepSeek-V4.1-Flash-1214` 于 **`2026-12-14`** 正式发布，全网第三方生态正处于首批同步窗口期。
 > - **状态标签**：`✅ 已上线 1214`（已见明确模型 ID / 端点） · `🔄 别名已切`（`deepseek-flash` / `latest` 已指向 `1214`） · `📋 官方目录`（确认列名、未实测直连调用） · `⏳ 待上线`（官方预告、未确认可用） · `📌 仍锁定 1017`（官网锁定 `1017` 快照，未见 `1214` 公告） · `🔍 未见公开声明`（未检索到迁移公告或页面受限）。
 > - **统计边界**：目录与公开报价不代表账户实测；版本化 ID 也可能被平台重指向；以下不把 `1214` 衍生版（Uncensored / Abliterated / Silk / OrcaCyber）计作标准快照。
@@ -49,7 +49,7 @@
 | **`✅ 已上线 1214`** | **AIHubMix、TeamoRouter、Runware 直连、Qveris、Verda Inference、AnyRouter、Morph 直连、BazaarLink** | `AIHubMix` `1214` 70% off 至 `Dec 30 21:00 GMT-8`（默认 `$15.13/1B`，`Pareto` 错峰 **`$13.18/1B`**）；**Morph 直连** 上线 `morph-dsv41flash-1214`（`$58.24/1B`）+ `abliterated`（`$114.15/1B`）且 `latest` 已切；**BazaarLink** 上线 `1214 Abliterated Fast`（`$0.24/$0.90`）。 |
 | **`✅ 已上线 1214`** | **Fireworks AI、TokenRouter、AI/ML API、CoralBricks、SandBase、Concentrate.ai、Baseten、You.com Inference Router、xPrivo API** | `12-21 19:15` 新增 **You.com Inference Router**（`1214` 限时 60% off **`$37.45/1B`**，100% US+ZDR+0% 平台费+99.9% SLA）与 **xPrivo API**（圣诞 `-57%` `12-18~12-26 CET`，EU/GDPR/ZDR，分项单价待核）；`TokenRouter` 赠券排除 DS Flash。 |
 | **`✅ 已上线 1214`** | **Cloudflare Workers AI** | 独立 `1214` ID 已上线；`2026-12-28` 起旧 `1017` ID 将改由 `1214` 服务（未公布时刻）。 |
-| **`✅ 已上线 1214`** | **FenrirOne (假日礼)、Sail Research / Pareto / Relace / Wafer 直连、Entrim、LLMTR (动态)、模力方舟 (MoArk)、Numes (去审查)、APInex** | `12-22` 新增：**FenrirOne** 年末特惠 **`$0.008/$0.008/$0.008` = `$8.00/1B`**（ZDR，`$1` 解锁至 `12-31`）；**Entrim** `1214` Beta **`$53.28/1B`**（旧 `1017` 已标 `Deprecated`）；**LLMTR** 动态别名切 `1214`（Engy 仍锁 `1017`）；**Numes** `1214-abliterated` `$46.55/1B`；**APInex** / **模力方舟** 上线 `1214`。 |
+| **`✅ 已上线 1214`** | **FenrirOne (假日礼)、Sail Research / Pareto / Relace / Wafer 直连、Entrim、LLMTR (动态)、模力方舟 (MoArk)、Numes (去审查)、APInex、SayGM、FlexAI、CanopyWave、Databricks、Weights & Biases** | `12-23` 新增：**SayGM**（Intel TDX 网关 + USDC，`$28.93*/1B`）、**FlexAI**（`$0.088/待核/$0.698`）、**CanopyWave**（`$93.63/1B`）、**Databricks**（**`$78.00/1B`**，`-31.7%`）、**W&B**（`$46.82/1B`）、**Crusoe**（目录 `$93.54/1B`）；**EmpirioLabs** 补全缓存读 **`$35.11/1B`**；**FenrirOne** `$8/1B` 至 `12-31 23:59 UTC+7`。 |
 | `✅ 已上线 1214` | **RouterPlus、LLM Gateway、EvoLink、Novita、NanoGPT** | 已见官方 `1214` 路线，部分与 `1017` 并存。 |
 | `✅ 已上线 1214` | **Together Serverless、Modal、Perplexity Orchestrator** | Together 直连 FP4；Modal 直连标准和 Fast 与网关报价分列；Perplexity `1214` 为独立付费 ID。 |
 | `✅ 已上线 1214` | **Fireworks Serverless、Inworld、Ollama Cloud** | 可用独立 `1214` ID；Ollama 的 `:cloud` 与 `:1017-cloud` 目录摘要相同，勿凭通用标签认定已切版。 |
@@ -71,7 +71,7 @@
 | 平台 | 迁移状态 | 模型 ID / 路由细节 | 保留 `1017` | 单价与备注 | 来源 URL |
 | :--- | :---: | :--- | :---: | :--- | :--- |
 | **OpenScale** | `🔄 标准档已切 1214` | `deepseek/deepseek-v4.1-flash` 自动跟随新版。北京时间 `12-16 14:30` 起 `-0910`、`-1017` 转至该别名，旧 Fast 固定 ID 转至 `deepseek/deepseek-v4.1-flash:fast` | ❌ 不再保证锁版。`12-17 17:43` 公开目录 `hugging_face_id` 后缀：Standard `1214`，Fast `1017`，与版本表一致。旧 ID 在列不代表仍可锁版；未实测推理 | 输入/缓存读/输出 USD 每百万：Standard `$0.06/$0.003/$0.24`（`$20.27/1B`）；Fast `$0.28/$0.028/$1.10`，不含在 [Lite](https://openscale.so/unlimited) 内 | [公告](https://openscale.so/changelog) · [版本与价格](https://openscale.so/models/deepseek-v4.1-flash) · [公开目录](https://api.openscale.so/v1/models) |
-| **OpenRouter** | `✅ 已上线 1214`<br>`🔄 别名已切` | `deepseek/deepseek-v4.1-flash-1214`；[latest](https://openrouter.ai/~deepseek/deepseek-flash-latest) 与 [latest:tee](https://openrouter.ai/~deepseek/deepseek-flash-latest:tee) 目录均指 `1214`，历史用量含 `1017` | ✅ 独立快照 | `12-22` 复核：`:batch` **冲突已消除**（统一 `$0.045/$0.196`，Morph `$15.79/1B` / Sail 缓存免费 **`$12.25/1B`**）；标准最低 `ModelRun` **`$15.18`** > `Hyperbolic` **`$16.39`** > `Together Spot` **`$18.73`** > `Relace Prime` **`$18.87`** > `Sail` **`$21.06`** > `Cloudflare` **`$22.21`** | [1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) · [1214:batch](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch) · [Status](https://status.openrouter.ai/incidents/lrkj1G0wmMoe) |
+| **OpenRouter** | `✅ 已上线 1214`<br>`🔄 别名已切` | `deepseek/deepseek-v4.1-flash-1214`；[latest](https://openrouter.ai/~deepseek/deepseek-flash-latest) 与 [latest:tee](https://openrouter.ai/~deepseek/deepseek-flash-latest:tee) 目录均指 `1214`，历史用量含 `1017` | ✅ 独立快照 | `12-23` 复核：`:batch` 页头 `$0.045/$0.147`（动态均值），表内维持 `Morph` `$0.045/$0.196`、`Sail` **`$12.25/1B`**（缓存免费）；标准最低 `ModelRun` **`$15.18`** > `Hyperbolic` **`$16.39`** > `Together Spot` **`$18.73`** > `Relace Prime` **`$18.87`** > `Sail` **`$21.06`** | [1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) · [1214:batch](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch) · [Status](https://status.openrouter.ai/incidents/lrkj1G0wmMoe) |
 | **Vercel AI Gateway** | `✅ 已上线 1214` | 独立 `deepseek/deepseek-v4.1-flash-1214`，详情页列 12 家；Boundless `$0.10 / $0.002 / $0.29` ≈ `$25.71/1B` | ✅ 独立快照 | `1214` 逐上游 `Free Credit: No`，不套用 `$5` 通用赠额；留存按具体上游核对 | [上线说明](https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway) · [1214 模型页](https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1214) |
 | **B.AI** | `✅ 已上线 1214` | `deepseek-v4.1-flash-1214`；无后缀 `deepseek-v4.1-flash` 对应 `1017` | ✅ 两版并存 | 两版限时五折。按折扣覆盖输入 / 缓存读 / 输出估算，错峰 `$0.075 / $0.0015 / $0.30` 每 1M，约 `$23.41/1B`；高峰翻倍，约 `$46.82/1B`。Chat 按错峰计；不据价格推断 ZDR。 | [版本与标准价](https://docs.b.ai/zh-Hans/llmservice/models/deepseek-v4-1-flash/) · [限额与回原价规则](https://docs.b.ai/zh-Hans/llmservice/promotions-and-pricing-notices/) |
 | **UnoRouter** | `✅ 已上线 1214` | `deepseek-v4.1-flash-1214`，另有 `:free` | ✅ 独立快照 | 同一供应组 `$0.010 / $0.0003 / $0.050` ≈ `$3.71/1B`，不保证可用；`12-18` 复核 `:free` 页说明付费使用起价 `$0.018/M` 输入（完整分项待核）；部分上游可留存或训练 | [付费](https://unorouter.com/en/models/deepseek/deepseek-v4.1-flash-1214) · [免费](https://unorouter.com/en/models/deepseek/deepseek-v4.1-flash-1214:free) |
@@ -244,6 +244,9 @@ Strict 对请求和故障回退均只允许已独立审计的供应商；Standar
 | **BazaarLink** | `✅ 已上线 1214` *(衍生)* | `DeepSeek V4.1 Flash 1214 Abliterated Fast` | 去审查版 `$0.24 / — / $0.90`（缓存读待核）；标准 `1214` 是否同步待核 | [BazaarLink](https://bazaarlink.ai/) |
 | **You.com Inference Router** | `✅ 已上线 1214` | `12-18` 上线（1M ctx，文本+图像）；多上游故障切换（Direct/Parasail/Meta/Inception/Alibaba US/Wafer） | 限时 **60% off**：**`$0.12 / $0.0024 / $0.48`（`$37.45/1B`）**；100% US 托管、全链路 ZDR、0% 平台费、99.9% SLA；需工作邮箱（送最高 `$250`） | [Inference Router](https://you.com/product/inference-router) |
 | **xPrivo API** | `✅ 已上线 1214` | 圣诞活动页（`2026-12-18 ~ 12-26 CET`） | 标称 **`-57% off`**（精确 USD/EUR 分项单价、主体及 Base URL 待核）；欧盟托管/GDPR/宣称 ZDR | [xPrivo 圣诞活动](https://www.xprivo.com/christmas-2026/api) |
+| **SayGM** | `✅ 已上线 1214` | `T34 Corporation FZCO`（迪拜），Intel TDX 网关硬件证明 | 博客 `12-22` `$0.0927/待核/$0.3708`（约 **`$28.93*/1B`**）；Sealed TEE `$0.35/$1.40`；Stripe/USDC `0%` 费，新号送 `$1` | [SayGM Blog](https://saygm.com/blog/deepseek-pricing) |
+| **FlexAI** | `✅ 已上线 1214` | `flexai/deepseek-v4.1-flash-1214` | 官网 `$0.088 / 待核 / $0.698`（Models.dev `$0.0854 / $0.6771`） | [FlexAI 1214](https://flex.ai/models/deepseek-v4-1-flash-1214) |
+| **CanopyWave** | `✅ 已上线 1214` | `canopywave/deepseek-v4.1-flash-1214` | `$0.30 / $0.006 / $1.20` = **`$93.63/1B`** | [LLM Gateway](https://llmgateway.io/models/deepseek-v4.1-flash-1214) |
 | **AI/ML API** | `✅ 已上线 1214` | `1214` 标准路由（`api.aimlapi.com/v1/chat/completions`） | 另有去审查版 `Uncensored` | [AI/ML API 对比](https://aimlapi.com/blog/deepseek-v4-1-flash-1214-vs-gemini-4-neon-vs-gpt-6-2-sol) |
 | **Runware 直连** | `✅ 已上线 1214` | `deepseek:v4.1@flash-1214` 与 `1017` 并存 | 恒定 `$0.15 / $0.01 / $0.60` = **`$52.80/1B`**；新客送 `$2`；企业级支持 ZDR | [DeepSeek 系列](https://runware.ai/collections/family-deepseek) · [ZDR 文档](https://runware.ai/docs/models-api/zero-data-retention) |
 | **Qveris** | `✅ 已上线 1214` | `deepseek-v4.1-flash-1214`（1M 上下文） | `78.75 / 315 Credits per 1M`（现金汇率与缓存读价待核） | [Qveris 1214](https://qveris.ai/models/deepseek-v4.1-flash-1214) |
