@@ -7,7 +7,6 @@
 ### [✨ 独立模型专榜：GLM 5.4 性价比雷达（ZDR · 去审查版 · 1B/2B/4B 成本） →](./GLM_5_4.md)
 
 [![Model](https://img.shields.io/badge/Target%20Model-DeepSeek%20V4.1%20Flash%201214%2F1017-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/)
-[![GLM 5.4](https://img.shields.io/badge/NEW%20Model-GLM%205.4%20%E6%80%A7%E4%BB%B7%E6%AF%94%E9%9B%B7%E8%BE%BE-7c3aed?style=flat-square)](./GLM_5_4.md)
 [![Context](https://img.shields.io/badge/Context%20Window-1M%20Tokens-0ea5e9?style=flat-square)](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)
 [![Verified](https://img.shields.io/badge/Partial%20Update-2026--12--24%20晚-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜top-10--完整折叠)
 [![Live Demo](https://img.shields.io/badge/GitHub%20Pages-交互式成本计算器-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
