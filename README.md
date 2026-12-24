@@ -6,7 +6,7 @@
 
 [![Model](https://img.shields.io/badge/Target%20Model-DeepSeek%20V4.1%20Flash%201214%2F1017-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/)
 [![Context](https://img.shields.io/badge/Context%20Window-1M%20Tokens-0ea5e9?style=flat-square)](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)
-[![Verified](https://img.shields.io/badge/Partial%20Update-2026--12--24-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜top-10--完整折叠)
+[![Verified](https://img.shields.io/badge/Partial%20Update-2026--12--24%20晚-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜top-10--完整折叠)
 [![Live Demo](https://img.shields.io/badge/GitHub%20Pages-交互式成本计算器-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 [![License](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](https://github.com/jundestiny-bit/ChainLLM)
 
@@ -17,7 +17,7 @@
 ---
 
 > [!IMPORTANT]
-> **核查口径与风险边界（全仓更新至 `2026-12-24 09:47 UTC+8`；AIHubMix `1214` 7 折延至 `2027-01-07`，新增 LLM Gateway HeimdaLLM 与 Fortytwo Laser Blue，OR `:batch` Morph 降至 `$13.04/1B`）**：
+> **核查口径与风险边界（全仓更新至 `2026-12-24 17:33 UTC+8`；OR `:batch` Morph 降至 `$8.52/1B`、`:tee` 新增 `Confidential AI $76.75/1B`，新增 `PrivateByte` 标准版 `$36.08/1B` 与 `BazaarLink 1214 $13.53/1B`）**：
 > **12-24 局部核价（不代表全榜重核）**：[1214 新增直连与加速路由、华为云中国站忙闲时段](./MIGRATION_1214.md)：Fireworks Flex Spot `$18.5625/1B`，Flex `$37.125/1B`，Vercel Ultrafast 原始目录 `$117.0375/1B`；华为云 1214 闲时 `¥312.10/1B`。公开报价非实付，原榜单与历史对照不重排。
 > **12-19 局部核价（不代表全榜重核）**：[Vercel $5 Pass 的 Flash 实际额度、可用 token 与扣费边界](./MIGRATION_1214.md#vercel-pass-1214)；[Gemini Helium 按路由另表对照](./GEMINI_HELIUM.md)，不纳入 DeepSeek 排名。
 >
@@ -130,10 +130,11 @@
 | **TokenRouter.com** *([1017 付费](https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017/))* | `$0.075` / `$0.0015*` / `$0.300` | **`$23.41*`** | `✅ 1017+1214` · [1214 付费](https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1214/) `$0.15/$0.003/$0.60`（`$46.81/1B`）；⚠️ **`Top up 8 get 2 free`（至 `12-31 PT`）赠券明确排除全部 DS Flash** | ⚠️ [ZDR 须启用，上游另核](https://www.tokenrouter.com/docs/global-dpa/) | 💳 国际卡/PayPal(CNY站微信/支付宝`¥10`起) · 0%费 · **永久有效** |
 
 <details>
-<summary><b>📂 展开 Tier 2 其余 70 个节点（第 11–80 名）</b></summary>
+<summary><b>📂 展开 Tier 2 其余 71 个节点（第 11–81 名）</b></summary>
 
 | 平台 / 路由节点 | 输入 / 缓存读 / 输出 | 1B 成本 | 时段 / 版本 / 费用规则 | ZDR 与数据处理状态 | 💳 支付与门槛 |
 | :--- | :---: | :---: | :--- | :--- | :--- |
+| 🆕 **PrivateByte** *(`privatebyte.com` · 免 KYC)* | `$0.040` / `$0.005` / `$0.560` *(1214)* | **`$36.08`** *(1017 `$28.43`)* | `✅ 1017+1214` · **`12-24` 晚补入标准版**：`1017` `$0.07/$0.005/$0.35`；支持每 Key USD 硬上限 | ✅ **宣称 ZDR · 免 KYC** | 🪙 **USDT/BTC/ETH** · 💳 卡/PayPal |
 | 🆕 **SayGM** *(`saygm.com` · Intel TDX)* | `$0.1545` / `$0.00309` / `$0.618` | **`$48.22`** *(取整 `$47.82`)* | `✅ 1214` · **`12-23` 晚补全实价**（较晨估上浮 `+66.7%`，23 家上游；Base `https://api.saygm.com/v1`）；Sealed TEE `$0.35/$1.40`；新号送 **`$1`** | ✅ **Intel TDX 硬件证明网关**（`-tee` 端到端密封） | 💳 Stripe卡 · 🪙 **USDC** · **`0%`充值费** · 无订阅 |
 | 🔴 **OpenRouter · Sail Research** | `$0.090` / `$0.0003` / `$0.300` | **`$23.81`** *(未计充值费)* | `✅ 1017+1214` · `12-16` [OR 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)：两条同名标准报价；缓存读已降，输入和输出上调。 | ⚠️ 节点 ZDR 待确认 | 💳 国际卡(5.5%/最低$0.80) · 🪙 USDC(5%) · 支付宝*(传) · `$5`起充 · 条款365天(实际常不清零) |
 | 🆕 **Vercel AI Gateway · Pareto Inference** | `$0.080` / `$0.0015` / `$0.300` | **`$23.88`** | **`12-13` 新增**：[Vercel 1017 路由](https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1017)；须用付费额度 | ⚠️ ZDR 依上游条款 | 💳 国际卡 / 企业开票 · 0% 平台费 · **1 年到期** |
@@ -176,7 +177,7 @@
 | 🆕 **Vercel AI Gateway · Novita (51% off)** | `$0.150` / `$0.0029` / `$0.590` | **`$46.23`** | **`12-13` 新增**：锁定 `1017`（fp8），不支持免费额度 | ⚠️ ZDR 依上游条款 | 💳 国际卡 / 企业开票 · 0% 平台费 · **1 年到期** |
 | **OpenRouter · Pareto Inference** | `$0.150` / `$0.003` / `$0.600` | **`$46.82`** *(未计充值费)* | `✅ 1017+1214` · `12-16` [OR 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)：标准路由显示价，不等于全天实扣。 | ⚠️ 具体节点待确认 | 💳 国际卡(5.5%/最低$0.80) · 🪙 USDC(5%) · 支付宝*(传) · `$5`起充 · 条款365天(实际常不清零) |
 | 🆕 **Concentrate.ai** *(`1017` 5折 / `1214` 6上游)* | `$0.150` / `待核` / `$0.600` | **`$44.25+`** *(缓存待核)* | `✅ 1017+1214` · **`12-20` 复核**：`1017` 5 折 `$0.15/$0.60`；`1214` 调整为 6 家上游（移除 Baseten），**Relace FP4 降至 `$0.06/$0.00/$0.26`（`$18.70/1B`）**；0 加价/0 平台费/0 卡费 | ✅ **org/team/key 级强制 ZDR + SOC 2 Type II + HIPAA**（1/6 可签 BAA） | `0%` 卡费/平台费 · 币种/最低/有效期待核 |
-| **OpenGateway · UltraFast** *(-70% 窗口 / -40% 常规)* | `$0.180` / `$0.360` / `$0.0036` / `$0.0072` / `$0.720` / `$1.440` | **`$56.18`** / `$112.36` | `✅ 1017+1214` · `12-24` 模型页基准 **`$0.60/$0.012/$2.40`**，现切 **`-70% NOW`（`$56.18/1B`）**、`Dec 24 10:00 KST` 后转 `-40%`（`$112.36/1B`）；Promo 页仍未加载，以控制台实扣为准 | 🇰🇷 自托管政策同 Eco | 待核（需登录控制台或未公开披露） |
+| **OpenGateway · UltraFast** *(-60% / -40% 分时)* | `$0.240` / `$0.360` / `$0.0048` / `$0.0072` / `$0.960` / `$1.440` | **`$74.90`** / `$112.36` | `✅ 1017+1214` · `12-24` 晚：基准 **`$0.60/$0.012/$2.40`**，`15:00 KST`（北京 `14:00`）后已切 **`-40%`（`$112.36/1B`）**（`>256K` 2×）；Promo 页暂未同步，以实扣为准 | 🇰🇷 自托管政策同 Eco | 待核（需登录控制台或未公开披露） |
 | 🆕 **OpenRouter · Fireworks Flex** | `$0.150` / `$0.003` / `$0.600` | **`$46.82`** *(未计充值费)* | [OR 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)：用 `service_tier` 选 Flex，区别于 Fireworks Spot Flex（`$23.41/1B`） | ⚠️ 节点 ZDR 待核 | 💳 国际卡(5.5%/最低$0.80) · 🪙 USDC(5%) · 支付宝*(传) · `$5`起充 · 条款365天(实际常不清零) |
 | 🆕 **APIMaster** *(`apimaster.ai` · $1起充)* | `$0.1575` / `$0.003*` / `$0.630` | **`$49.03*`** | **`12-12` 新增**：`deepseek-flash` 无月费 `$1` 起充（卡/PayPal/USDT/epay）；另含 MiniMax M4 4.5 折 | ⚠️ 隐私政策称不长期留存正文、不训练，端到端 ZDR 未独立审计 | 待核（需登录控制台或未公开披露） |
 | 🆕 **Vercel AI Gateway · Inference.net** | `$0.090` / `$0.007` / `$0.700` | **`≈$49.54`** | `✅ 1017+1214` · `12-16` [Vercel 1017](https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1017)：262K 上下文、131K 输出，非直连，不适用 `$5` 赠额。 | ❌ 页面标示非 ZDR | 💳 国际卡 / 企业开票 · 0% 平台费 · **1 年到期** |
@@ -200,7 +201,7 @@
 | 🆕 **LLM Gateway · Sciforium** *(`1017`)* | `$0.200` / `$0.004` / `$0.800` | **`$62.42`** | **`12-14` 新增**：`api.llmgateway.io/v1`；另上线 **DevPass** 2× 月包（`Lite $29→$58` / `Pro $79→$158` / `Max $179→$358`） | ✅ 声明不训练、不留存正文 | 待核（需登录控制台或未公开披露） |
 | 🆕 **OpenRouter · Together Spot** | `$0.200` / `$0.004` / `$0.800` | **`$62.42`** *(未计充值费)* | [OR 1017 路由](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)：`Provisional`，需隐私设置允许；与直连分账 | ⚠️ 具体路由 ZDR 待核 | 💳 国际卡(5.5%/最低$0.80) · 🪙 USDC(5%) · 支付宝*(传) · `$5`起充 · 条款365天(实际常不清零) |
 | 🆕 **Entrim** *(`entrim.ai` · 欧盟自建)* | `$0.200` / `$0.005` / `$0.600` *(1214)* | **`$53.28`** *(1017 `$63.28`)* | `✅ 已切1214` · **`12-22` 确认上线 `1214` Beta**（**旧 `1017` 与 `1017 Unc` 已标 `Deprecated`**）；`1214 Uncensored` `$87.05/1B` | ✅ **默认内存 ZDR + 欧盟 GDPR / 可签 DPA**（不存储、不训练） | 待核（需登录控制台或未公开披露） |
-| 🆕 **BazaarLink** *(`bazaarlink.ai` · 东京/ZDR)* | `$0.200` / `$0.030` / `$0.400` | **`$64.65`** | `✅ 1017+1214` *(上线 `1214 Abliterated Fast` `$0.24/$0.90`)* · `1017` 付费 Flash（含 `0731free` 免卡免费层及 `1017-abliterated`）；支持卡/PayPal/加密 | ✅ **支持 `ZDR Key Mode`** + 东京等区域节点避开大陆中转；普通成功请求不存正文 | 💳 国际卡 · 加密/国内支付待核 · **永久有效** |
+| 🆕 **BazaarLink** *(`bazaarlink.ai` · 东京/ZDR)* | `$0.200` / `$0.030` / `$0.400` *(1017)* | **`$64.65`** *(1214 `$13.53`起)* | `✅ 1017+1214` · `12-24` 补全 `1214` 标准市场（14 上游）：起价 **`$0.05/$0.0015/$0.15` = `$13.53/1B`**（Live `$15.46/1B` / US 锁价 `$94.49/1B`）；`0%` 充值费至 `12/31` | ✅ **支持 `ZDR Key Mode`** + 东京等区域节点避开大陆中转；普通成功请求不存正文 | 💳 国际卡 · 加密/国内支付待核 · **永久有效** |
 | 🆕 **OpenRouter · Crusoe (27% off)** | `$0.2117` / `$0.00511` / `$0.876` | **`$68.28`** *(未计充值费)* | **`12-14` 新增**：锁定 `1017`（`0.68s` / `186 tok/s` / `99.97%`） | ⚠️ 节点 ZDR 待核 | 💳 国际卡(5.5%/最低$0.80) · 🪙 USDC(5%) · 支付宝*(传) · `$5`起充 · 条款365天(实际常不清零) |
 | 🆕 **OpenRouter · Featherless** | `$0.225` / `$0.006` / `$0.900` | **`$71.51`** *(未计充值费)* | **`12-14` 新增**：锁定 `1017`（`1.44s` / `72 tok/s` / `98.22%`） | ⚠️ 节点 ZDR 待核 | 💳 国际卡(5.5%/最低$0.80) · 🪙 USDC(5%) · 支付宝*(传) · `$5`起充 · 条款365天(实际常不清零) |
 | **Chutes** | `$0.195` / `$0.020` / `$0.780` | `$74.63` | 具体 `1017` 模型详情页报价 | ❌ 该 `1017` 节点明确标示**不是 TEE** | 🪙 Stripe Crypto(25+币种)/TAO · 💳 Stripe卡 · 无大陆支付 · 最低/有效期待核 |
@@ -300,7 +301,7 @@
 | **Experiential Labs** | `deepseek-v4.1-flash-1214-uncensored` | `$0.230` / `$0.022` / `$0.900` | **`$85.66`** *(Fast `$171.23`)* | `✅ 1017+1214` · 缓读实测 `$0.022`（`+19%`）；订阅者可启 ZDR（保留审核） |
 | 🆕 **Heabsy** *(`heabsy.com`)* | `deepseek-v4.1-flash-1214-unc` / `1017-unc` | `$0.300` / `$0.009` / `$0.990` *(1214)* | **`$85.70`** *(1017 `$142.20`)* | `✅ 1017+1214` · ✅ **EEA 自建 GPU 内存 ZDR**（不落盘不写日志）；`$10` 起充 |
 | 🆕 **Entrim (Uncensored)** | `DeepSeek-V4.1-Flash-1017-Uncensored` | `$0.300` / `$0.010` / `$1.000` | **`$87.05`** | `📌 1017` *(经 AR 有 1214)* · 欧盟自建算力，新客送 `$10` |
-| **NEAR AI** | `DeepSeek-V4.1-Flash-1214-abliterated` / `1017` | `$0.300` / `$0.006` / `$1.200` *(模型页)* | **`$93.63`** *(1017)* | `✅ 1017+1214` · ✅ **Private TEE + Attestation**；⚠️ `1214` 定价页列 `$0.12/待核/$0.48`（冲突待实测） |
+| **NEAR AI** | `DeepSeek-V4.1-Flash-1214-abliterated` / `1017` | `$0.300` / `$0.006` / `$1.200` *(页首/FAQ)* | **`$93.63`** *(中部 `$37.11`)* | `✅ 1017+1214` · ✅ **Private TEE + Attestation**；⚠️ 中部价格段明确 **`$0.12/$0.002/$0.48`（`$37.11/1B`）** 与页首冲突待实测 |
 | 🆕 **RedPill** *(`redpill.ai`)* | `phala/deepseek-v4.1-flash-1214-uncensored` | `$0.300` / `$0.010` / `$1.200` | **`$97.05`** | `✅ 1017+1214` · ✅ **Phala GPU TEE + E2EE + 签名回执**（0 TEE 附加费） |
 | 🆕 **Silk Compute** *(`silkcompute.com`)* | `deepseek-v4.1-flash-1214-uncensored` | `$0.240` / `$0.038` / `$0.900` | **`$100.29`** | `✅ 1214` · `$5` 起充，支持 **XMR/BTC/ETH/稳定币（加密无 KYC）**；ZDR 待核 |
 | **Venice AI** | `deepseek-v4-1-flash-1017-uncensored` *(Private/E2EE)* | `$0.330` / `$0.00825` / `$1.320` | **`$104.40`** *(E2EE `$117.04`)* | `📌 1017` · 去审查尚未上 `1214`；✅ Private 默认 ZDR / E2EE 含 TEE |
@@ -530,6 +531,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-24 17:33** | 🔄 平安夜晚间：OR `:batch` `$8.52` + `:tee` `Confidential AI` + `PrivateByte` 标准版 | ① **OpenRouter `1214`**：`:batch` Live 表 **`Morph` 再降至 `$0.027/$0.001/$0.102` = `$8.52/1B`**（`-34.7%`，历史图表仍滞后于 `$15.79`；`Sail` 维持 `$12.25/1B`）；`:tee` 新增低价上游 **`Confidential AI`**（38.3% 份额，**`$0.21/$0.0021/$1.10` = `$76.75/1B`**，远低于 `Tinfoil $138.05` 与 `Chutes $188.09`）；② **新发现/补全标准价**：**PrivateByte** 补入 `Tier 2`（`1214` **`$36.08/1B`** / `1017` `$28.43/1B`，ZDR+免 KYC+USDT/BTC/ETH/PayPal/卡）；**BazaarLink `1214`** 补全 14 上游市场起价 **`$13.53/1B`**（Live `$15.46/1B`、`0%` 费至 `12/31`）；另发现 **Modelflare**（`$0.105/待核/$0.422`）及 **HyperAI Holiday Sale**（Agent 内 50% off `$46.82/1B`，`12-24 11:00 ~ 12-31 15:00`）；③ **冲突与迁移**：**OpenGateway UltraFast** `15:00 KST` 后按 **`-40%`（`$112.36/1B`）** 计价（`Eco` 不变 `$9.36/1B`）；**NEAR AI `1214-abliterated`** 补全中部缓存读 `$0.002/M`（`$37.11` vs 页首 `$93.63` 冲突仍在）；**LLMTR** 新增 `greenpt/1214`（Engy 仍 `1017`）；**Conifer** 新增 `deepseek-v4.1-flash-openscale`（滚动 `1214`）；**Kyma API** 确认为 `2026-09-10` 旧快照。 |
 | **2026-12-24 午间** | 1214 路由与额度定向复核 | [OpenKodo 1214 改道与自部署灰度、OpenCode Savant 占用同一套餐及语音限免边界](./MIGRATION_1214.md#dec24-routing)。Savant 两版每 1B 的标价用量为 $43.05（90% 缓存命中）或 $120（零命中），都不是 DeepSeek 报价。 |
 | **2026-12-24 09:47** | 🔄 平安夜巡检：AIHubMix 延期 + LLM Gateway HeimdaLLM + OR 洗牌 | ① **活动延期**：**AIHubMix `1214` 70% off** 正式延长 7 天至 **`2027-01-07 05:00 UTC`（北京 `13:00`）**（`pareto-deepseek-v4.1-flash-1214` 错峰 **`$13.18/1B`**）；② **新节点/衍生模型**：**LLM Gateway** 上线 `1214 Uncensored (HeimdaLLM)`（**`$0.25/$0.002/$0.65` = `$57.96/1B`**）；**Fortytwo Network** 发布 `1214` 后训练衍生 **`Laser Blue`**（原 `1017:free` 未切）；**Refuseless** 新上架 `GLM 5.4 Abliterated`（DS 报价不变）；③ **价格变动**：**OpenGateway UltraFast** 现切 **`-70% NOW`（`$56.18/1B`）**、`Dec 24 10:00 KST` 后转 `-40%`（`$112.36/1B`）；**OpenRouter `1214`** 主卡探至 `$0.012/$0.12`，`Morph` 升至 `$21.52/1B`、`Inworld` 加深至 `65% off`（`$32.77/1B`），新现 `Parasail 50%`/`StepFun 75%`（`$23.41/1B`）及 `Krea`（`$29.32/1B`）；**OR `1214:batch`** **`Morph` 降至 `$13.04/1B`**（`Sail` `$12.25/1B`）；**RouterHub** `1017` 兼容 ID 均重定向至 `1214`（`1214-abliterated` `$62.65/1B` / `uncensored` `$46.82/1B`）。 |
 | **2026-12-24 09:31** | 🔄 `1214` 直连 / 加速档位及忙闲时补录 | [迁移页](./MIGRATION_1214.md)补 Fireworks Standard / Flex / Spot / Flex Spot / Ultra-fast：`$46.815 / $37.125 / $23.4075 / $18.5625 / $117.0375` 每 1B（Flex 缓存免费、Spot 适合重试）；Vercel Fast `$156.05/1B`、Ultrafast `$117.0375/1B`（原始目录精度，非加价），明确免费额度与 Fast 回退边界；华为云中国站两版本同价而忙闲时不同，`1214` 闲时 `¥312.10/1B`、高峰 `¥624.20/1B`。仅公开资料复核，不改变旧 `1017` 排名、实测记录及计算逻辑。 |
