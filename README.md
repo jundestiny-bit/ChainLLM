@@ -6,7 +6,7 @@
 
 [![Model](https://img.shields.io/badge/Target%20Model-DeepSeek%20V4.1%20Flash%201214%2F1017-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/)
 [![Context](https://img.shields.io/badge/Context%20Window-1M%20Tokens-0ea5e9?style=flat-square)](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)
-[![Verified](https://img.shields.io/badge/Partial%20Update-2026--12--23%20晚-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜top-10--完整折叠)
+[![Verified](https://img.shields.io/badge/Partial%20Update-2026--12--24%20早-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜top-10--完整折叠)
 [![Live Demo](https://img.shields.io/badge/GitHub%20Pages-交互式成本计算器-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 [![License](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](https://github.com/jundestiny-bit/ChainLLM)
 
@@ -17,7 +17,8 @@
 ---
 
 > [!IMPORTANT]
-> **核查口径与风险边界（全仓更新至 `2026-12-23 18:36 UTC+8`，OpenDesign / Tinfoil 局部增量至 `2026-12-23 21:53 UTC+8`；新增 RouterHub 圣诞免费 `1214-abliterated`，华为云 MaaS 确认 `1214`，更新 SayGM 实价 `$48.22/1B` 与 Refuseless 标准 `1214 Fast $12.37/1B`）**：
+> **核查口径与风险边界（全仓更新至 `2026-12-23 18:36 UTC+8`，OpenDesign / Tinfoil 局部增量至 `2026-12-23 21:53 UTC+8`，Fireworks / Vercel / 华为云 MaaS 局部增量至 `2026-12-24 09:31 UTC+8`；新增 RouterHub 圣诞免费 `1214-abliterated`，华为云 MaaS 确认 `1214`，更新 SayGM 实价 `$48.22/1B` 与 Refuseless 标准 `1214 Fast $12.37/1B`）**：
+> **12-24 局部核价（不代表全榜重核）**：[1214 新增直连与加速路由、华为云中国站忙闲时段](./MIGRATION_1214.md)：Fireworks Flex Spot `$18.5625/1B`，Flex `$37.125/1B`，Vercel Ultrafast 原始目录 `$117.0375/1B`；华为云 1214 闲时 `¥312.10/1B`。公开报价非实付，原榜单与历史对照不重排。
 > **12-19 局部核价（不代表全榜重核）**：[Vercel $5 Pass 的 Flash 实际额度、可用 token 与扣费边界](./MIGRATION_1214.md#vercel-pass-1214)；[Gemini Helium 按路由另表对照](./GEMINI_HELIUM.md)，不纳入 DeepSeek 排名。
 >
 > 1. **双版本基准（`1214/1017`）**：本文以 **`DeepSeek V4.1 Flash 1214/1017`** 为核心对照（[DeepSeek 官方 `deepseek-flash`](https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update) 已于 `2026-12-14` 切至 `1214`，定价与 `1017` 同价）。各平台具体支持的 `1214` / `1017` 版本与路由状态见各行标签及 [迁移追踪](./MIGRATION_1214.md)。
@@ -526,6 +527,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-24 09:31** | 🔄 `1214` 直连 / 加速档位及忙闲时补录 | [迁移页](./MIGRATION_1214.md)补 Fireworks Standard / Flex / Spot / Flex Spot / Ultra-fast：`$46.815 / $37.125 / $23.4075 / $18.5625 / $117.0375` 每 1B（Flex 缓存免费、Spot 适合重试）；Vercel Fast `$156.05/1B`、Ultrafast `$117.0375/1B`（原始目录精度，非加价），明确免费额度与 Fast 回退边界；华为云中国站两版本同价而忙闲时不同，`1214` 闲时 `¥312.10/1B`、高峰 `¥624.20/1B`。仅公开资料复核，不改变旧 `1017` 排名、实测记录及计算逻辑。 |
 | **2026-12-23 21:53** | 🔄 OpenDesign API 标价与 TEE 专线补充 | [迁移页](./MIGRATION_1214.md)补录 OpenDesign 精确 Eco 1214 ID：`$93.63/1B`，标准线 `$18.73/1B`、无版本号 Eco `$32.77/1B`；已有 API Wallet 余额可在套餐额度耗尽后自动扣费（关闭 Auto top-up 仍然适用）。Tinfoil 直连与 OpenRouter Tinfoil `:tee` 均列 `$138.05/1B`，区分客户端与网关校验边界。仅公开目录复核，不纳入现有实测排名；历史价格、评分与计算逻辑不变。 |
 | **2026-12-23 18:36** | 🔄 晚间增量：RouterHub 圣诞免费 + 华为云 MaaS `1214` + SayGM/Refuseless 澄清 | ① **圣诞免费新活动**：**RouterHub**（`ds.routerhub.si/v1`）宣布**圣诞节前免费开放 `deepseek-v4.1-flash-1214-abliterated`**（FP8、**ZDR**、免注册免绑卡、1 并发/IP）；② **重点项复核**：**Refuseless** 官网确认维持 **`$45.70/1B`**（LiteLLM `$0.14/$0.50` 为陈旧快照），另列标准 **`1214 Fast` `$0.04/$0.003/$0.12` = `$12.37/1B`**、`1017` `$7.54/1B`（支持卡/多加密含 XMR）；**SayGM** 补全精确单价 **`$0.1545/$0.00309/$0.618` = `$48.22/1B`**（较晨估 `+66.7%`，Base `api.saygm.com/v1`）；**OpenGateway UltraFast** 确认**双页冲突**（模型页 `$0.60/$2.40` `-40%/-60%` vs Promo 页 `$0.30/$1.20` `-70%/-30%/-50%`），`Eco` 不变 `$9.36/1B`；③ **`1214` 新确认**：**华为云 MaaS** 官方模型列表（`12-22`）正式上线 **`deepseek-v4.1-flash-1214`**；**APInex** 上线 `api.apinex.bond/v1` `1214` 与去审查版；④ **OR `1214` & 新上游**：**Morph** 以 `$17.73/1B` 跻身前列，新增 `Nex AGI`（`$25.75/1B`）；Requesty 发现 `Melious`（`$95.95/1B`）与 `TensorX`（`$153.78/1B`）。 |
 | **2026-12-23 11:13** | 🔄 全仓巡检：新增 SayGM/CanopyWave + FlexAI/Databricks/W&B `1214` + UltraFast 警示 | ① **新发现未收录站点**：**SayGM** 补入 `Tier 2`（`1214`，博客 `$0.0927/待核/$0.3708` ≈ **`$28.93*/1B`**，Intel TDX 硬件证明网关 + USDC + `0%` 费 + 新号送 `$1`）；另目录发现 **CanopyWave**（`1214` `$93.63/1B`）、**Kyma API**（`$0.27/$0.81`）及 **FastRouter.ai**；② **重大价格警示**：**OpenGateway UltraFast** 官网基准疑上调至 **`$0.60/$0.012/$2.40`**（`-40%` `$112.36/1B`、`13:00 KST` 后 `-60%` `$74.90/1B`，待复核）；**Refuseless** LiteLLM `12-22` 快照报 `$0.14/$0.50`（待复核）；③ **规则与活动确认**：`CommandCode-Session-Id` 按期于 **`12-23 00:00 UTC`** 生效；**FenrirOne** `$8/1B` 精确截止 `12-31 23:59 UTC+7`；**Oathbreaker** 限免至 `12-25 13:00 UTC+8`；**RouterHub `$5,000` 圣诞抽奖** `12-25` 开奖；④ **`1214` 新确认/补全**：**FlexAI**（`1214` `$0.088/待核/$0.698`）、**Databricks**（`1214` **`$78.00/1B`**，`-31.7%`）、**Weights & Biases**（`1214` `$46.82/1B`）、**EmpirioLabs AI**（补全缓存读 **`$35.11/1B`**）、**Crusoe**（`1214` `$93.54/1B`）。 |
