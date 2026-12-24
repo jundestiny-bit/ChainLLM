@@ -4,7 +4,11 @@
 
 **全网高性价比 AI API 推理节点、分时费率、ZDR 隐私与 1B/2B/4B 预计费用对照**
 
-### [✨ 独立模型专榜：GLM 5.4 性价比雷达（ZDR · 去审查版 · 1B/2B/4B 成本） →](./GLM_5_4.md)
+<p align="center">
+  <a href="./GLM_5_4.md">
+    <img src="./assets/glm-5-4-banner.svg" alt="独立模型专榜：GLM 5.4 性价比雷达（ZDR · 去审查版 · 1B/2B/4B 成本）" height="44" />
+  </a>
+</p>
 
 [![Model](https://img.shields.io/badge/Target%20Model-DeepSeek%20V4.1%20Flash%201214%2F1017-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/)
 [![Context](https://img.shields.io/badge/Context%20Window-1M%20Tokens-0ea5e9?style=flat-square)](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)

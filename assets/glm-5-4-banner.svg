@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 52" width="640" height="52" role="img" aria-label="独立模型专榜：GLM 5.4 性价比雷达（ZDR · 去审查版 · 1B/2B/4B 成本）">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="50%" stop-color="#312e81" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="glmGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24">
+        <animate attributeName="stop-color" values="#fbbf24;#c084fc;#38bdf8;#fbbf24" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#fbbf24;#c084fc;#38bdf8" dur="4s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="pillClip">
+      <rect x="2" y="2" width="636" height="48" rx="24" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer Pill -->
+  <rect x="1.5" y="1.5" width="637" height="49" rx="24.5" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.8" />
+
+  <!-- Subtle Shimmer Sweep -->
+  <g clip-path="url(#pillClip)">
+    <rect x="-180" y="0" width="160" height="52" fill="url(#shimmer)" transform="skewX(-20)">
+      <animate attributeName="x" values="-180;760" dur="3.6s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Pulsing Live Dot -->
+  <circle cx="30" cy="26" r="5" fill="#34d399" opacity="0.35">
+    <animate attributeName="r" values="5;10;5" dur="2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.55;0.05;0.55" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="30" cy="26" r="4" fill="#34d399" />
+
+  <!-- Centered Subtitle Text with Highlighted GLM 5.4 -->
+  <text x="50" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14.5" font-weight="600" fill="#e2e8f0">
+    独立模型专榜：
+  </text>
+  <text x="155" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="18.5" font-weight="800" fill="url(#glmGrad)">
+    GLM 5.4
+  </text>
+  <text x="237" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14.5" font-weight="600" fill="#e2e8f0">
+    性价比雷达（ZDR · 去审查版 · 1B/2B/4B 成本）
+  </text>
+
+  <!-- Gently Sliding Arrow -->
+  <text x="596" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#38bdf8">
+    →
+    <animate attributeName="x" values="594;602;594" dur="1.8s" repeatCount="indefinite" />
+  </text>
+</svg>
