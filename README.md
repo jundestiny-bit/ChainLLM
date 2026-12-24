@@ -482,6 +482,8 @@
 
 先在 [OpenRouter 隐私设置或 Guardrail](https://openrouter.ai/docs/guides/features/zdr#allowing-or-excluding-safety-retention) 中为对应模型组选 `ZDR only`（本例是 `All other models`），排除 Safety Retention。仅设置 `zdr: true` 仍遵循账户或 Guardrail 是否允许安全留存。模板里的 `REPLACE_WITH_ENDPOINT_SLUG` 是占位符，不要直接发送。
 
+若还要求端点具备可核验的留存承诺，另选 [Verified ZDR only](https://openrouter.ai/blog/announcements/verified-zdr/)，看每个端点的徽标及资格依据。Modal 走季度独立审计，Vertex、Bedrock、OpenAI 等可经 Stripe 供应商安全评估取得资格，不能统称为逐端点独立审计。Verified 与 Safety Retention 是两项独立选择；白名单、低价或 `provider.zdr: true` 都不能替代两者。
+
 ```json
 {
   "model": "deepseek/deepseek-v4.1-flash-1017",
@@ -528,6 +530,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-24 午间** | 1214 路由与额度定向复核 | [OpenKodo 1214 改道与自部署灰度、OpenCode Savant 占用同一套餐及语音限免边界](./MIGRATION_1214.md#dec24-routing)。Savant 两版每 1B 的标价用量为 $43.05（90% 缓存命中）或 $120（零命中），都不是 DeepSeek 报价。 |
 | **2026-12-24 09:47** | 🔄 平安夜巡检：AIHubMix 延期 + LLM Gateway HeimdaLLM + OR 洗牌 | ① **活动延期**：**AIHubMix `1214` 70% off** 正式延长 7 天至 **`2027-01-07 05:00 UTC`（北京 `13:00`）**（`pareto-deepseek-v4.1-flash-1214` 错峰 **`$13.18/1B`**）；② **新节点/衍生模型**：**LLM Gateway** 上线 `1214 Uncensored (HeimdaLLM)`（**`$0.25/$0.002/$0.65` = `$57.96/1B`**）；**Fortytwo Network** 发布 `1214` 后训练衍生 **`Laser Blue`**（原 `1017:free` 未切）；**Refuseless** 新上架 `GLM 5.4 Abliterated`（DS 报价不变）；③ **价格变动**：**OpenGateway UltraFast** 现切 **`-70% NOW`（`$56.18/1B`）**、`Dec 24 10:00 KST` 后转 `-40%`（`$112.36/1B`）；**OpenRouter `1214`** 主卡探至 `$0.012/$0.12`，`Morph` 升至 `$21.52/1B`、`Inworld` 加深至 `65% off`（`$32.77/1B`），新现 `Parasail 50%`/`StepFun 75%`（`$23.41/1B`）及 `Krea`（`$29.32/1B`）；**OR `1214:batch`** **`Morph` 降至 `$13.04/1B`**（`Sail` `$12.25/1B`）；**RouterHub** `1017` 兼容 ID 均重定向至 `1214`（`1214-abliterated` `$62.65/1B` / `uncensored` `$46.82/1B`）。 |
 | **2026-12-24 09:31** | 🔄 `1214` 直连 / 加速档位及忙闲时补录 | [迁移页](./MIGRATION_1214.md)补 Fireworks Standard / Flex / Spot / Flex Spot / Ultra-fast：`$46.815 / $37.125 / $23.4075 / $18.5625 / $117.0375` 每 1B（Flex 缓存免费、Spot 适合重试）；Vercel Fast `$156.05/1B`、Ultrafast `$117.0375/1B`（原始目录精度，非加价），明确免费额度与 Fast 回退边界；华为云中国站两版本同价而忙闲时不同，`1214` 闲时 `¥312.10/1B`、高峰 `¥624.20/1B`。仅公开资料复核，不改变旧 `1017` 排名、实测记录及计算逻辑。 |
 | **2026-12-23 21:53** | 🔄 OpenDesign API 标价与 TEE 专线补充 | [迁移页](./MIGRATION_1214.md)补录 OpenDesign 精确 Eco 1214 ID：`$93.63/1B`，标准线 `$18.73/1B`、无版本号 Eco `$32.77/1B`；已有 API Wallet 余额可在套餐额度耗尽后自动扣费（关闭 Auto top-up 仍然适用）。Tinfoil 直连与 OpenRouter Tinfoil `:tee` 均列 `$138.05/1B`，区分客户端与网关校验边界。仅公开目录复核，不纳入现有实测排名；历史价格、评分与计算逻辑不变。 |
