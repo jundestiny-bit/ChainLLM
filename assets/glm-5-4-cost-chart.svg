@@ -99,20 +99,56 @@
     <text x="818" y="18" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-77.4%</text>
   </g>
 
-  <!-- Row 2: Refuseless Abliterated ($360.80 -> 275.9px) -->
+  <!-- Row 2: TrustedRouter CoralBricks Abliterated ($173.30 -> 132.5px) -->
   <g transform="translate(28, 144)">
     <rect x="0" y="2" width="24" height="24" rx="6" fill="#451a03" stroke="#fbbf24" stroke-width="1" />
     <path d="M8 14 V11 A4 4 0 0 1 16 11 M7 14 H17 V20 H7 Z" fill="none" stroke="#fbbf24" stroke-width="1.5" />
-    <text x="34" y="18" fill="#fef3c7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="700">Refuseless (去审查/ZDR)</text>
+    <text x="34" y="18" fill="#fef3c7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="700">CoralBricks (去审查/ZDR)</text>
+    <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
+    <rect x="252" y="5" width="132.5" height="18" rx="9" fill="url(#barAmber)" />
+    <text x="706" y="18" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$173.30</text>
+    <rect x="774" y="4" width="88" height="20" rx="10" fill="#451a03" stroke="#fbbf24" stroke-width="0.9" />
+    <text x="818" y="18" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-69.9%</text>
+  </g>
+
+  <!-- Row 3: OR Thinking Machines ($321.00 -> 245.5px) -->
+  <g transform="translate(28, 182)">
+    <rect x="0" y="2" width="24" height="24" rx="6" fill="#2e1065" stroke="#a78bfa" stroke-width="1" />
+    <circle cx="12" cy="14" r="5" fill="none" stroke="#c4b5fd" stroke-width="1.6" />
+    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">OR · Thinking Machines</text>
+    <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
+    <rect x="252" y="5" width="245.5" height="18" rx="9" fill="url(#barPurple)" />
+    <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$321.00</text>
+    <rect x="774" y="4" width="88" height="20" rx="10" fill="#2e1065" stroke="#a78bfa" stroke-width="0.9" />
+    <text x="818" y="18" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-44.2%</text>
+  </g>
+
+  <!-- Row 4: NanoGPT Abliterated ($328.38 -> 251.1px) -->
+  <g transform="translate(28, 220)">
+    <rect x="0" y="2" width="24" height="24" rx="6" fill="#451a03" stroke="#fbbf24" stroke-width="1" />
+    <path d="M8 14 V11 A4 4 0 0 1 16 11 M7 14 H17 V20 H7 Z" fill="none" stroke="#fbbf24" stroke-width="1.5" />
+    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">NanoGPT (去审查·图像)</text>
+    <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
+    <rect x="252" y="5" width="251.1" height="18" rx="9" fill="url(#barAmber)" />
+    <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$328.38</text>
+    <rect x="774" y="4" width="88" height="20" rx="10" fill="#451a03" stroke="#fbbf24" stroke-width="0.9" />
+    <text x="818" y="18" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-42.9%</text>
+  </g>
+
+  <!-- Row 5: Refuseless Abliterated ($360.80 -> 275.9px) -->
+  <g transform="translate(28, 258)">
+    <rect x="0" y="2" width="24" height="24" rx="6" fill="#451a03" stroke="#fbbf24" stroke-width="1" />
+    <path d="M8 14 V11 A4 4 0 0 1 16 11 M7 14 H17 V20 H7 Z" fill="none" stroke="#fbbf24" stroke-width="1.5" />
+    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">Refuseless / Silk (去审查)</text>
     <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
     <rect x="252" y="5" width="275.9" height="18" rx="9" fill="url(#barAmber)" />
-    <text x="706" y="18" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$360.80</text>
+    <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$360.80</text>
     <rect x="774" y="4" width="88" height="20" rx="10" fill="#451a03" stroke="#fbbf24" stroke-width="0.9" />
     <text x="818" y="18" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-37.3%</text>
   </g>
 
-  <!-- Row 3: ProxyStacks ($402.71 -> 308.0px) -->
-  <g transform="translate(28, 182)">
+  <!-- Row 6: ProxyStacks ($402.71 -> 308.0px) -->
+  <g transform="translate(28, 296)">
     <rect x="0" y="2" width="24" height="24" rx="6" fill="#064e3b" stroke="#10b981" stroke-width="1" />
     <path d="M7 18 L11 11 L14 15 L17 9" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
     <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">ProxyStacks</text>
@@ -123,20 +159,20 @@
     <text x="818" y="18" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-30.0%</text>
   </g>
 
-  <!-- Row 4: LiteLLM Baseten ($472.70 -> 361.5px) -->
-  <g transform="translate(28, 220)">
-    <rect x="0" y="2" width="24" height="24" rx="6" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1" />
-    <rect x="7" y="9" width="10" height="10" rx="2" fill="none" stroke="#38bdf8" stroke-width="1.6" />
-    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">LiteLLM · Baseten (目录)</text>
+  <!-- Row 7: OR Morph Std ($480.30 -> 367.3px) -->
+  <g transform="translate(28, 334)">
+    <rect x="0" y="2" width="24" height="24" rx="6" fill="#2e1065" stroke="#a78bfa" stroke-width="1" />
+    <path d="M7 14 H17 M14 10 L18 14 L14 18" fill="none" stroke="#c4b5fd" stroke-width="1.6" stroke-linecap="round" />
+    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">OR · Morph (标准)</text>
     <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
-    <rect x="252" y="5" width="361.5" height="18" rx="9" fill="url(#barSky)" />
-    <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$472.70</text>
-    <rect x="774" y="4" width="88" height="20" rx="10" fill="#0c4a6e" stroke="#38bdf8" stroke-width="0.9" />
-    <text x="818" y="18" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-17.8%</text>
+    <rect x="252" y="5" width="367.3" height="18" rx="9" fill="url(#barPurple)" />
+    <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$480.30</text>
+    <rect x="774" y="4" width="88" height="20" rx="10" fill="#2e1065" stroke="#a78bfa" stroke-width="0.9" />
+    <text x="818" y="18" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-16.5%</text>
   </g>
 
-  <!-- Row 5: DeepInfra FP4 ZDR ($489.00 -> 374.0px) -->
-  <g transform="translate(28, 258)">
+  <!-- Row 8: DeepInfra FP4 ZDR ($489.00 -> 374.0px) -->
+  <g transform="translate(28, 372)">
     <rect x="0" y="2" width="24" height="24" rx="6" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1" />
     <path d="M12 7 L18 10 V15 C18 18.5 15.5 21 12 22 C8.5 21 6 18.5 6 15 V10 Z" fill="none" stroke="#38bdf8" stroke-width="1.6" />
     <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">DeepInfra (FP4 · ZDR)</text>
@@ -147,52 +183,16 @@
     <text x="818" y="18" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-15.0%</text>
   </g>
 
-  <!-- Row 6: BazaarLink Abliterated ($500.30 -> 382.6px) -->
-  <g transform="translate(28, 296)">
-    <rect x="0" y="2" width="24" height="24" rx="6" fill="#451a03" stroke="#fbbf24" stroke-width="1" />
-    <path d="M8 14 V11 A4 4 0 0 1 16 11 M7 14 H17 V20 H7 Z" fill="none" stroke="#fbbf24" stroke-width="1.5" />
-    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">BazaarLink (去审查·文本)</text>
-    <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
-    <rect x="252" y="5" width="382.6" height="18" rx="9" fill="url(#barAmber)" />
-    <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$500.30</text>
-    <rect x="774" y="4" width="88" height="20" rx="10" fill="#451a03" stroke="#fbbf24" stroke-width="0.9" />
-    <text x="818" y="18" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-13.0%</text>
-  </g>
-
-  <!-- Row 7: OR Prime Intellect ($502.10 -> 384.0px) -->
-  <g transform="translate(28, 334)">
+  <!-- Row 9: OR Prime Intellect ($502.10 -> 384.0px) -->
+  <g transform="translate(28, 410)">
     <rect x="0" y="2" width="24" height="24" rx="6" fill="#2e1065" stroke="#a78bfa" stroke-width="1" />
     <circle cx="12" cy="14" r="5" fill="none" stroke="#c4b5fd" stroke-width="1.6" />
-    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">OR · Prime Intellect</text>
+    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">OR · Prime Intellect / Wafer</text>
     <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
     <rect x="252" y="5" width="384.0" height="18" rx="9" fill="url(#barPurple)" />
     <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$502.10</text>
     <rect x="774" y="4" width="88" height="20" rx="10" fill="#2e1065" stroke="#a78bfa" stroke-width="0.9" />
     <text x="818" y="18" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-12.7%</text>
-  </g>
-
-  <!-- Row 8: OR Baseten / Mistral ($506.90 -> 387.7px) -->
-  <g transform="translate(28, 372)">
-    <rect x="0" y="2" width="24" height="24" rx="6" fill="#2e1065" stroke="#a78bfa" stroke-width="1" />
-    <path d="M7 14 H17 M14 10 L18 14 L14 18" fill="none" stroke="#c4b5fd" stroke-width="1.6" stroke-linecap="round" />
-    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">OR · Baseten / Mistral</text>
-    <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
-    <rect x="252" y="5" width="387.7" height="18" rx="9" fill="url(#barPurple)" />
-    <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$506.90</text>
-    <rect x="774" y="4" width="88" height="20" rx="10" fill="#2e1065" stroke="#a78bfa" stroke-width="0.9" />
-    <text x="818" y="18" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-11.9%</text>
-  </g>
-
-  <!-- Row 9: TrustedRouter Baseten ($534.78 -> 409.0px) -->
-  <g transform="translate(28, 410)">
-    <rect x="0" y="2" width="24" height="24" rx="6" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1" />
-    <path d="M12 7 L18 10 V15 C18 18.5 15.5 21 12 22 C8.5 21 6 18.5 6 15 V10 Z" fill="none" stroke="#38bdf8" stroke-width="1.6" />
-    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">TrustedRouter · Baseten</text>
-    <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
-    <rect x="252" y="5" width="409.0" height="18" rx="9" fill="url(#barSky)" />
-    <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$534.78</text>
-    <rect x="774" y="4" width="88" height="20" rx="10" fill="#0c4a6e" stroke="#38bdf8" stroke-width="0.9" />
-    <text x="818" y="18" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-7.0%</text>
   </g>
 
   <!-- Row 10: Requesty Mistral EU w/ 5% ($545.97 -> 417.6px) -->
@@ -221,6 +221,6 @@
 
   <!-- Footer Note -->
   <text x="28" y="584" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11">
-    注：OR 节点未计 5.5% 充值费；Inferact vLLM ($884.55) 超基准未绘出；智谱国内站 ¥3,870/1B。核实日期：2026-12-24
+    注：OR 节点未计 5.5% 充值费；Inferact vLLM ($884.55) 超基准未绘出；智谱国内站 ¥3,870/1B。核实日期：2026-12-25 10:05
   </text>
 </svg>
