@@ -83,6 +83,26 @@
   <g transform="translate(28, 106)">
     <rect x="0" y="2" width="24" height="24" rx="6" fill="#064e3b" stroke="#10b981" stroke-width="1" />
     <circle cx="12" cy="14" r="4.5" fill="#34d399" opacity="0.9" />
+    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">MartLLM (127卖家最低)</text>
+    <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
+    <rect x="252" y="5" width="66.0" height="18" rx="9" fill="url(#barEmerald)" />
+    <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$86.30</text>
+    <rect x="774" y="4" width="88" height="20" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="0.9" />
+    <text x="818" y="18" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-85.0%</text>
+  </g>
+  <g transform="translate(28, 144)">
+    <rect x="0" y="2" width="24" height="24" rx="6" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1" />
+    <circle cx="12" cy="14" r="4.5" fill="#38bdf8" opacity="0.9" />
+    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">CoralBricks value (ZDR)</text>
+    <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
+    <rect x="252" y="5" width="92.8" height="18" rx="9" fill="url(#barSky)" />
+    <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$121.39</text>
+    <rect x="774" y="4" width="88" height="20" rx="10" fill="#0c4a6e" stroke="#38bdf8" stroke-width="0.9" />
+    <text x="818" y="18" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-78.9%</text>
+  </g>
+  <g transform="translate(28, 182)">
+    <rect x="0" y="2" width="24" height="24" rx="6" fill="#064e3b" stroke="#10b981" stroke-width="1" />
+    <circle cx="12" cy="14" r="4.5" fill="#34d399" opacity="0.9" />
     <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">Koi Compute</text>
     <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
     <rect x="252" y="5" width="99.3" height="18" rx="9" fill="url(#barEmerald)" />
@@ -90,7 +110,7 @@
     <rect x="774" y="4" width="88" height="20" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="0.9" />
     <text x="818" y="18" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-77.4%</text>
   </g>
-  <g transform="translate(28, 144)">
+  <g transform="translate(28, 220)">
     <rect x="0" y="2" width="24" height="24" rx="6" fill="#451a03" stroke="#fbbf24" stroke-width="1" />
     <circle cx="12" cy="14" r="4.5" fill="#fbbf24" opacity="0.9" />
     <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">CoralBricks (去审查/ZDR)</text>
@@ -100,7 +120,7 @@
     <rect x="774" y="4" width="88" height="20" rx="10" fill="#451a03" stroke="#fbbf24" stroke-width="0.9" />
     <text x="818" y="18" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-69.9%</text>
   </g>
-  <g transform="translate(28, 182)">
+  <g transform="translate(28, 258)">
     <rect x="0" y="2" width="24" height="24" rx="6" fill="#2e1065" stroke="#a78bfa" stroke-width="1" />
     <circle cx="12" cy="14" r="4.5" fill="#c4b5fd" opacity="0.9" />
     <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">OR · Thinking Machines</text>
@@ -110,17 +130,17 @@
     <rect x="774" y="4" width="88" height="20" rx="10" fill="#2e1065" stroke="#a78bfa" stroke-width="0.9" />
     <text x="818" y="18" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-44.2%</text>
   </g>
-  <g transform="translate(28, 220)">
+  <g transform="translate(28, 296)">
     <rect x="0" y="2" width="24" height="24" rx="6" fill="#451a03" stroke="#fbbf24" stroke-width="1" />
     <circle cx="12" cy="14" r="4.5" fill="#fbbf24" opacity="0.9" />
-    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">NanoGPT (去审查·图像)</text>
+    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">RouterHub (去审查/ZDR)</text>
     <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
     <rect x="252" y="5" width="251.2" height="18" rx="9" fill="url(#barAmber)" />
     <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$328.38</text>
     <rect x="774" y="4" width="88" height="20" rx="10" fill="#451a03" stroke="#fbbf24" stroke-width="0.9" />
     <text x="818" y="18" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-42.9%</text>
   </g>
-  <g transform="translate(28, 258)">
+  <g transform="translate(28, 334)">
     <rect x="0" y="2" width="24" height="24" rx="6" fill="#451a03" stroke="#fbbf24" stroke-width="1" />
     <circle cx="12" cy="14" r="4.5" fill="#fbbf24" opacity="0.9" />
     <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">Refuseless / Silk (去审查)</text>
@@ -130,7 +150,7 @@
     <rect x="774" y="4" width="88" height="20" rx="10" fill="#451a03" stroke="#fbbf24" stroke-width="0.9" />
     <text x="818" y="18" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-37.3%</text>
   </g>
-  <g transform="translate(28, 296)">
+  <g transform="translate(28, 372)">
     <rect x="0" y="2" width="24" height="24" rx="6" fill="#064e3b" stroke="#10b981" stroke-width="1" />
     <circle cx="12" cy="14" r="4.5" fill="#34d399" opacity="0.9" />
     <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">ProxyStacks</text>
@@ -140,17 +160,7 @@
     <rect x="774" y="4" width="88" height="20" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="0.9" />
     <text x="818" y="18" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-30.0%</text>
   </g>
-  <g transform="translate(28, 334)">
-    <rect x="0" y="2" width="24" height="24" rx="6" fill="#2e1065" stroke="#a78bfa" stroke-width="1" />
-    <circle cx="12" cy="14" r="4.5" fill="#c4b5fd" opacity="0.9" />
-    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">OR · Morph (标准)</text>
-    <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
-    <rect x="252" y="5" width="367.3" height="18" rx="9" fill="url(#barPurple)" />
-    <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$480.30</text>
-    <rect x="774" y="4" width="88" height="20" rx="10" fill="#2e1065" stroke="#a78bfa" stroke-width="0.9" />
-    <text x="818" y="18" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-16.5%</text>
-  </g>
-  <g transform="translate(28, 372)">
+  <g transform="translate(28, 410)">
     <rect x="0" y="2" width="24" height="24" rx="6" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1" />
     <circle cx="12" cy="14" r="4.5" fill="#38bdf8" opacity="0.9" />
     <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">DeepInfra (FP4 · ZDR)</text>
@@ -160,30 +170,20 @@
     <rect x="774" y="4" width="88" height="20" rx="10" fill="#0c4a6e" stroke="#38bdf8" stroke-width="0.9" />
     <text x="818" y="18" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-15.0%</text>
   </g>
-  <g transform="translate(28, 410)">
+  <g transform="translate(28, 448)">
     <rect x="0" y="2" width="24" height="24" rx="6" fill="#2e1065" stroke="#a78bfa" stroke-width="1" />
     <circle cx="12" cy="14" r="4.5" fill="#c4b5fd" opacity="0.9" />
-    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">OR · Prime Intellect / Wafer</text>
+    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">LLMTR (zai/glm-5.4)</text>
     <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
-    <rect x="252" y="5" width="384.0" height="18" rx="9" fill="url(#barPurple)" />
-    <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$502.10</text>
+    <rect x="252" y="5" width="396.0" height="18" rx="9" fill="url(#barPurple)" />
+    <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$517.77</text>
     <rect x="774" y="4" width="88" height="20" rx="10" fill="#2e1065" stroke="#a78bfa" stroke-width="0.9" />
-    <text x="818" y="18" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-12.7%</text>
-  </g>
-  <g transform="translate(28, 448)">
-    <rect x="0" y="2" width="24" height="24" rx="6" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1" />
-    <circle cx="12" cy="14" r="4.5" fill="#38bdf8" opacity="0.9" />
-    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">Requesty Mistral (含5%)</text>
-    <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
-    <rect x="252" y="5" width="417.6" height="18" rx="9" fill="url(#barSky)" />
-    <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$545.97</text>
-    <rect x="774" y="4" width="88" height="20" rx="10" fill="#0c4a6e" stroke="#38bdf8" stroke-width="0.9" />
-    <text x="818" y="18" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-5.1%</text>
+    <text x="818" y="18" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">-10.0%</text>
   </g>
   <g transform="translate(28, 486)">
     <rect x="0" y="2" width="24" height="24" rx="6" fill="#450a0a" stroke="#f87171" stroke-width="1" />
     <circle cx="12" cy="14" r="4.5" fill="#fca5a5" opacity="0.9" />
-    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">Z.ai 官方国际站 (Modal同)</text>
+    <text x="34" y="18" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600">Z.ai 官方国际站 (基准)</text>
     <rect x="252" y="5" width="440" height="18" rx="9" fill="#1e293b" opacity="0.7" />
     <rect x="252" y="5" width="440.0" height="18" rx="9" fill="url(#barCoral)" />
     <text x="706" y="18" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">$575.30</text>
@@ -192,6 +192,6 @@
   </g>
 
   <text x="28" y="584" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11">
-    注：OR 节点未计 5.5% 充值费；Inferact vLLM ($884.55) 超基准未绘出；智谱国内站 ¥3,870/1B。 更新：2026-12-25 10:05 UTC+8
+    注：MartLLM 未计 5.5%+$0.50 充值费；LLMTR 另收 8% 充值费；Inferact vLLM ($884.55) 超基准未绘出。 更新：2026-12-26 01:19 UTC+8
   </text>
 </svg>

@@ -5,7 +5,7 @@
 **官方 `1214` 发布动态、别名切换状态与第三方推理平台迁移进度雷达**
 
 [![Target](https://img.shields.io/badge/Migration-1017%20%E2%86%92%201214-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/updates/)
-[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--25%2010%3A05%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
+[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--26%2001%3A19%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
 [![Back](https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20%E8%BF%94%E5%9B%9E%E4%B8%BB%E6%A6%9C-ChainLLM%20README-0ea5e9?style=flat-square)](./README.md)
 [![Calculator](https://img.shields.io/badge/GitHub%20Pages-%E4%BA%A4%E4%BA%92%E5%BC%8F%E6%88%90%E6%9C%AC%E8%AE%A1%E7%AE%97%E5%99%A8-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 
@@ -16,7 +16,7 @@
 ---
 
 > [!IMPORTANT]
-> **追踪口径说明（截至 `2026-12-25 10:05 UTC+8`）**：
+> **追踪口径说明（截至 `2026-12-26 01:19 UTC+8`）**：
 > - `DeepSeek-V4.1-Flash-1214` 于 `2026-12-14` 发布；本页按状态分类追踪，**目录报价不代表账户实测**，且不把衍生去审查版计作标准快照。
 > - **快捷跳转**：[官方动态](#一deepseek-官方-1214-动态与别名--下线规则) · [迁移总览](#二迁移进度总览按状态分类) · [聚合平台](#31-聚合与路由平台) · [直连推理云](#32-海外直连--自托管推理云) · [订阅与钱包](#33-订阅钱包与临期渠道) · [国内云大厂](#34-国内云大厂)
 > - **状态标签**：`✅ 已上线 1214` · `🔄 别名已切` · `📋 官方目录` · `⏳ 待上线` · `📌 仍锁定 1017` · `🔍 未见公开声明`。
@@ -50,7 +50,8 @@
 | **`✅ 已上线 1214`** | **OpenGateway UltraFast / Eco / Autoroute、Engy、Doubleword、SrotGateway、OrcaRouter、Infron.ai、EmpirioLabs AI、Requesty、Netlify AI Gateway、MixRoute、RouterPlex、DeepRelay.ai、Ofox AI、Straitly** | `OpenGateway Eco` 维持 `$9.36/1B`、`UltraFast` 已于 **`12-21 09:00 UTC+8` 切回 `-30%`**（`$65.54/1B`），并确认 `autoroute`（Eco→UltraFast 故障切换）；**Straitly** 新确认上线 `1214`；**DeepRelay.ai** 上线 `1214`（`$18.73`）；**Ofox AI** 主体 `NICE TALK PTE. LTD.`（`12-21 00:00` 周末窗口结束）；**MixRoute** 主体 `MixRoute AI Pte. Ltd.`。 |
 | **`✅ 已上线 1214`** | **AIHubMix、TeamoRouter、Runware 直连、Qveris、Verda Inference、AnyRouter、Morph 直连、BazaarLink** | `AIHubMix` `1214` 70% off 至 `Dec 30 21:00 GMT-8`（默认 `$15.13/1B`，`Pareto` 错峰 **`$13.18/1B`**）；**Morph 直连** 上线 `morph-dsv41flash-1214`（`$58.24/1B`）+ `abliterated`（`$114.15/1B`）且 `latest` 已切；**BazaarLink** 上线 `1214 Abliterated Fast`（`$0.24/$0.90`）。 |
 | **`✅ 已上线 1214`** | **Fireworks AI、TokenRouter、AI/ML API、CoralBricks、SandBase、Concentrate.ai、Baseten、You.com Inference Router、xPrivo API** | `12-21 19:15` 新增 **You.com Inference Router**（`1214` 限时 60% off **`$37.45/1B`**，100% US+ZDR+0% 平台费+99.9% SLA）与 **xPrivo API**（圣诞 `-57%` `12-18~12-26 CET`，EU/GDPR/ZDR，分项单价待核）；`TokenRouter` 赠券排除 DS Flash。 |
-| **`✅ 已上线 1214`** | **Cloudflare Workers AI** | 独立 `1214` ID 已上线；`2026-12-28` 起旧 `1017` ID 将改由 `1214` 服务（未公布时刻）。 |
+| **`✅ 已上线 1214`** | **Cloudflare Workers AI** | 独立 `1214` ID 已上线；**倒计时 2 天**，**`2026-12-28`** 起旧 `1017` ID 将自动重定向至 `1214`（`$93.63/1B`）。 |
+| **`✅ 已上线 1214`** | **Fortytwo Network、Abliteration.ai** | `12-26` 确认 **Fortytwo** `1017` 已退役并重定向至 `1214`（保留至 `2027-01-22 12:00 UTC`）；**Abliteration.ai** `large-flash-v2` 已切 `1214`。 |
 | **`✅ 已上线 1214`** | **FenrirOne (假日礼)、Sail Research / Pareto / Relace / Wafer 直连、Entrim、LLMTR (动态)、模力方舟 (MoArk)、Numes (去审查)、APInex、SayGM、FlexAI、CanopyWave、Databricks、Weights & Biases** | `12-23` 新增：**SayGM**（Intel TDX 网关 + USDC，`$28.93*/1B`）、**FlexAI**（`$0.088/待核/$0.698`）、**CanopyWave**（`$93.63/1B`）、**Databricks**（**`$78.00/1B`**，`-31.7%`）、**W&B**（`$46.82/1B`）、**Crusoe**（目录 `$93.54/1B`）；**EmpirioLabs** 补全缓存读 **`$35.11/1B`**；**FenrirOne** `$8/1B` 至 `12-31 23:59 UTC+7`。 |
 | `✅ 已上线 1214` | **RouterPlus、LLM Gateway、EvoLink、Novita、NanoGPT** | 已见官方 `1214` 路线，部分与 `1017` 并存。 |
 | `✅ 已上线 1214` | **Together Serverless、Modal、Perplexity Orchestrator** | Together 直连 FP4；Modal 直连标准和 Fast 与网关报价分列；Perplexity `1214` 为独立付费 ID。 |

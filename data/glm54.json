@@ -2,7 +2,7 @@
   "modelKey": "glm54",
   "title": "Z.ai GLM 5.4 (754B / 40B 激活)",
   "subtitle": "95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省",
-  "updatedAt": "2026-12-25 10:05 UTC+8",
+  "updatedAt": "2026-12-26 01:19 UTC+8",
   "baselineId": "glm-zai-official",
   "unlimitedId": null,
   "supportsVersionFilter": false,
@@ -11,27 +11,113 @@
   "chartOutput": "assets/glm-5-4-cost-chart.svg",
   "chartTitle": "1B Tokens 重度 Agent 预计花费对比 (USD)",
   "chartLegend": [
-    { "label": "低价节点", "color": "#34d399", "bg": "#064e3b", "border": "#10b981", "text": "#6ee7b7" },
-    { "label": "去审查版", "color": "#fbbf24", "bg": "#451a03", "border": "#fbbf24", "text": "#fde68a" },
-    { "label": "官方基准", "color": "#f87171", "bg": "#450a0a", "border": "#f87171", "text": "#fecaca" }
+    {
+      "label": "低价节点",
+      "color": "#34d399",
+      "bg": "#064e3b",
+      "border": "#10b981",
+      "text": "#6ee7b7"
+    },
+    {
+      "label": "去审查版",
+      "color": "#fbbf24",
+      "bg": "#451a03",
+      "border": "#fbbf24",
+      "text": "#fde68a"
+    },
+    {
+      "label": "官方基准",
+      "color": "#f87171",
+      "bg": "#450a0a",
+      "border": "#f87171",
+      "text": "#fecaca"
+    }
   ],
-  "chartFooter": "注：OR 节点未计 5.5% 充值费；Inferact vLLM ($884.55) 超基准未绘出；智谱国内站 ¥3,870/1B。",
+  "chartFooter": "注：MartLLM 未计 5.5%+$0.50 充值费；LLMTR 另收 8% 充值费；Inferact vLLM ($884.55) 超基准未绘出。",
   "chartItems": [
-    { "id": "glm-koi-compute", "label": "Koi Compute", "barStyle": "emerald", "badge": null },
-    { "id": "glm-coralbricks-abl", "label": "CoralBricks (去审查/ZDR)", "barStyle": "amber", "badge": null },
-    { "id": "glm-or-thinking-machines", "label": "OR · Thinking Machines", "barStyle": "purple", "badge": null },
-    { "id": "glm-nanogpt-abl", "label": "NanoGPT (去审查·图像)", "barStyle": "amber", "badge": null },
-    { "id": "glm-refuseless-abl", "label": "Refuseless / Silk (去审查)", "barStyle": "amber", "badge": null },
-    { "id": "glm-proxystacks", "label": "ProxyStacks", "barStyle": "emerald", "badge": null },
-    { "id": "glm-or-morph", "label": "OR · Morph (标准)", "barStyle": "purple", "badge": null },
-    { "id": "glm-deepinfra", "label": "DeepInfra (FP4 · ZDR)", "barStyle": "sky", "badge": null },
-    { "id": "glm-or-prime", "label": "OR · Prime Intellect / Wafer", "barStyle": "purple", "badge": null },
-    { "id": "glm-requesty-mistral", "label": "Requesty Mistral (含5%)", "barStyle": "sky", "badge": null },
-    { "id": "glm-zai-official", "label": "Z.ai 官方国际站 (Modal同)", "barStyle": "coral", "badge": "基准线" }
+    {
+      "id": "glm-martllm",
+      "label": "MartLLM (127卖家最低)",
+      "barStyle": "emerald",
+      "badge": null
+    },
+    {
+      "id": "glm-coralbricks-value",
+      "label": "CoralBricks value (ZDR)",
+      "barStyle": "sky",
+      "badge": null
+    },
+    {
+      "id": "glm-koi-compute",
+      "label": "Koi Compute",
+      "barStyle": "emerald",
+      "badge": null
+    },
+    {
+      "id": "glm-coralbricks-abl",
+      "label": "CoralBricks (去审查/ZDR)",
+      "barStyle": "amber",
+      "badge": null
+    },
+    {
+      "id": "glm-or-thinking-machines",
+      "label": "OR · Thinking Machines",
+      "barStyle": "purple",
+      "badge": null
+    },
+    {
+      "id": "glm-routerhub-abl",
+      "label": "RouterHub (去审查/ZDR)",
+      "barStyle": "amber",
+      "badge": null
+    },
+    {
+      "id": "glm-refuseless-abl",
+      "label": "Refuseless / Silk (去审查)",
+      "barStyle": "amber",
+      "badge": null
+    },
+    {
+      "id": "glm-proxystacks",
+      "label": "ProxyStacks",
+      "barStyle": "emerald",
+      "badge": null
+    },
+    {
+      "id": "glm-deepinfra",
+      "label": "DeepInfra (FP4 · ZDR)",
+      "barStyle": "sky",
+      "badge": null
+    },
+    {
+      "id": "glm-llmtr-zai",
+      "label": "LLMTR (zai/glm-5.4)",
+      "barStyle": "purple",
+      "badge": null
+    },
+    {
+      "id": "glm-zai-official",
+      "label": "Z.ai 官方国际站 (基准)",
+      "barStyle": "coral",
+      "badge": "基准线"
+    }
   ],
   "recentChanges": [
-    { "date": "2026-12-25 10:05", "tag": "🔄 圣诞扩容", "summary": "去审查版扩至 7 家：新增全网最低 TrustedRouter · CoralBricks（$173.30/1B，ZDR）、NanoGPT 去审查（$328.38/1B，含图像）与 Silk Compute（$360.80/1B）；OR 新增 Thinking Machines（$321.00/1B）、Morph（$480.30/1B）、DeepInfra（$489.00/1B）与 Wafer ×2（$502.10/1B）。" },
-    { "date": "2026-12-24 21:50", "tag": "🆕 页面初始化", "summary": "首次上线 GLM 5.4 独立雷达页：覆盖 Z.ai 国际/国内官方基准、20+ 海外第三方节点与路由、4 家 12-23~12-24 首发去审查版及国内 5 家平台与海外免费入口。" }
+    {
+      "date": "2026-12-26 01:19",
+      "tag": "🔄 节后大幅扩容",
+      "summary": "新增全网最低 MartLLM（$86.30/1B，127 卖家）与 TrustedRouter · CoralBricks 标准 value（$121.39/1B，US ZDR）；补全 Novita AI 直连、OpenUncensored（均 $575.30/1B）与 Silk Compute（$360.80/1B，确认 ZDR）；新增 RouterHub 去审查（$328.38/1B，ZDR）、LLMTR（$517.77/1B）、Venice AI / RouterPlex / RedPill Phala TEE（均 $575.30/1B）与 PrivateByte（$712.35/1B，强制 ZDR）。"
+    },
+    {
+      "date": "2026-12-25 10:05",
+      "tag": "🔄 圣诞扩容",
+      "summary": "去审查版扩至 7 家：新增全网最低 TrustedRouter · CoralBricks（$173.30/1B，ZDR）、NanoGPT 去审查（$328.38/1B，含图像）与 Silk Compute（$360.80/1B）；OR 新增 Thinking Machines（$321.00/1B）、Morph（$480.30/1B）、DeepInfra（$489.00/1B）与 Wafer ×2（$502.10/1B）。"
+    },
+    {
+      "date": "2026-12-24 21:50",
+      "tag": "🆕 页面初始化",
+      "summary": "首次上线 GLM 5.4 独立雷达页：覆盖 Z.ai 国际/国内官方基准、20+ 海外第三方节点与路由、4 家 12-23~12-24 首发去审查版及国内 5 家平台与海外免费入口。"
+    }
   ],
   "providers": [
     {
@@ -94,7 +180,7 @@
       "output": 2.0,
       "zdr": "no",
       "zdrLabel": "⚠️ 待核",
-      "notes": "12-24 上线 z-ai/glm-5.4-abliterated，1M ctx，支持图像 (Vision) + 并行工具调用；加密 $0.10 / 卡 $1 起充。",
+      "notes": "12-26 复核：$328.38 与 RouterHub abliterated 完全一致，归属待核；NanoGPT Auto 标准当前为 $575.30/1B（PrimeIntellect 路由 $527.20）。",
       "faction": "海外商业实体",
       "entity": "NanoGPT LLC",
       "supply": "多上游聚合"
@@ -118,15 +204,15 @@
     {
       "id": "glm-silk-abl",
       "name": "Silk Compute (去审查·含图像)",
-      "url": "https://refuseless.com/models/glm-5.4-abliterated",
+      "url": "https://silkcompute.com/blog/glm-5-4-uncensored",
       "category": "uncensored",
       "currency": "USD",
       "input": 1.2,
       "cache": 0.16,
       "output": 2.2,
-      "zdr": "no",
-      "zdrLabel": "⚠️ 待核",
-      "notes": "与 Refuseless 同价，支持图像输入且无附加过滤；ZDR 与支付方式待核。",
+      "zdr": "yes",
+      "zdrLabel": "✅ 确认 ZDR",
+      "notes": "12-26 确认缓存读 $0.16/M（$360.80/1B）与 ZDR；支持图像输入且无附加过滤。",
       "faction": "海外去审查专线",
       "entity": "Silk Compute",
       "supply": "自托管去审查"
@@ -477,6 +563,166 @@
       "faction": "海外主流聚合商",
       "entity": "OpenRouter, Inc.",
       "supply": "免费共享池"
+    },
+    {
+      "id": "glm-martllm",
+      "name": "MartLLM (127 卖家最低)",
+      "url": "https://martllm.com/models/z-ai/glm-5.4",
+      "category": "tier1",
+      "currency": "USD",
+      "input": 0.21,
+      "cache": 0.039,
+      "output": 0.66,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 待核",
+      "notes": "12-26 新发现全网最低（未计充值费 5.5%+$0.50，最低 1.9%+$0.50）；卖家价格波动不保证成交。",
+      "faction": "纯海外（美国）",
+      "entity": "MartLLM, Inc.",
+      "supply": "127 卖家实时竞价"
+    },
+    {
+      "id": "glm-coralbricks-value",
+      "name": "TrustedRouter · CoralBricks (标准 ZDR)",
+      "url": "https://trustedrouter.com/models/coralbricks/glm-5.4-value",
+      "category": "tier1",
+      "currency": "USD",
+      "input": 0.2954,
+      "cache": 0.05486,
+      "output": 0.9284,
+      "zdr": "yes",
+      "zdrLabel": "✅ ZDR (US)",
+      "notes": "12-26 确认 coralbricks/glm-5.4-value（$121.39/1B），US 节点零留存；去审查版另列 $173.30/1B。",
+      "faction": "海外去审查网关",
+      "entity": "TrustedRouter / CoralBricks",
+      "supply": "US 托管"
+    },
+    {
+      "id": "glm-routerhub-abl",
+      "name": "RouterHub (去审查 · ZDR)",
+      "url": "https://routerhub.si/models/glm-5.4-abliterated",
+      "category": "uncensored",
+      "currency": "USD",
+      "input": 1.0,
+      "cache": 0.156,
+      "output": 2.0,
+      "zdr": "yes",
+      "zdrLabel": "✅ ZDR",
+      "notes": "12-26 确认 glm-5.4-abliterated（$328.38/1B）；与 NanoGPT 去审查同价，注意区分。",
+      "faction": "海外去审查网关",
+      "entity": "RouterHub",
+      "supply": "自托管去审查"
+    },
+    {
+      "id": "glm-llmtr-zai",
+      "name": "LLMTR (zai/glm-5.4)",
+      "url": "https://llmtr.com/en/models/zai/glm-5.4",
+      "category": "tier1",
+      "currency": "USD",
+      "input": 1.26,
+      "cache": 0.234,
+      "output": 3.96,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 待核",
+      "notes": "12-26 新上架；裸价 $517.77/1B，含 8% 充值费约 $559.19/1B。",
+      "faction": "区域聚合网关",
+      "entity": "LLMTR",
+      "supply": "多路由分发"
+    },
+    {
+      "id": "glm-venice-ai",
+      "name": "Venice AI (FP8 · 隐私)",
+      "url": "https://docs.venice.ai/models/glm-5-4",
+      "category": "tier2",
+      "currency": "USD",
+      "input": 1.4,
+      "cache": 0.26,
+      "output": 4.4,
+      "zdr": "yes",
+      "zdrLabel": "✅ 隐私推理",
+      "notes": "12-26 新上架 FP8 1M 上下文，主打隐私推理。",
+      "faction": "海外隐私推理",
+      "entity": "Venice AI",
+      "supply": "隐私托管"
+    },
+    {
+      "id": "glm-routerplex",
+      "name": "RouterPlex (0% 加价)",
+      "url": "https://routerplex.com/blog/glm-5-4-api-pricing-setup",
+      "category": "tier2",
+      "currency": "USD",
+      "input": 1.4,
+      "cache": 0.26,
+      "output": 4.4,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 待核",
+      "notes": "12-24 上线文确认，预付 0% 手续费，支持 200+ 加密货币。",
+      "faction": "海外聚合网关",
+      "entity": "RouterPlex",
+      "supply": "多上游"
+    },
+    {
+      "id": "glm-redpill-tee",
+      "name": "RedPill AI (Z.ai / Phala TEE 去审查)",
+      "url": "https://redpill.ai/models",
+      "category": "uncensored",
+      "currency": "USD",
+      "input": 1.4,
+      "cache": 0.26,
+      "output": 4.4,
+      "zdr": "yes",
+      "zdrLabel": "✅ TEE 机密计算",
+      "notes": "12-26 新上架，提供 Z.ai 与 Phala Uncensored TEE 机密虚拟机双线。",
+      "faction": "海外 TEE 推理",
+      "entity": "RedPill AI / Phala",
+      "supply": "TEE 机密计算"
+    },
+    {
+      "id": "glm-novita-direct",
+      "name": "Novita AI (直连)",
+      "url": "https://novita.ai/models/model-detail/zai-org-glm-5.4",
+      "category": "tier2",
+      "currency": "USD",
+      "input": 1.4,
+      "cache": 0.26,
+      "output": 4.4,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 待核",
+      "notes": "12-26 补全缓存读价 $0.26/M（$575.30/1B）。",
+      "faction": "海外一线推理云",
+      "entity": "Novita AI",
+      "supply": "Serverless 按量"
+    },
+    {
+      "id": "glm-openuncensored",
+      "name": "OpenUncensored (去审查·纯文本)",
+      "url": "https://openuncensored.com/models/glm-5.4-uncensored",
+      "category": "uncensored",
+      "currency": "USD",
+      "input": 1.4,
+      "cache": 0.26,
+      "output": 4.4,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 可选 ZDR 头",
+      "notes": "12-26 补全缓存读价 $0.26/M（$575.30/1B）；128K 纯文本，免账号预付。",
+      "faction": "海外去审查专线",
+      "entity": "OpenUncensored",
+      "supply": "开源权重托管"
+    },
+    {
+      "id": "glm-privatebyte",
+      "name": "PrivateByte (强制 ZDR)",
+      "url": "https://privatebyte.com/inference",
+      "category": "tier3",
+      "currency": "USD",
+      "input": 1.75,
+      "cache": 0.32,
+      "output": 5.45,
+      "zdr": "yes",
+      "zdrLabel": "✅ 强制 ZDR",
+      "notes": "12-26 新上架（$712.35/1B）；强制 ZDR，支持卡/PayPal/Crypto。",
+      "faction": "海外隐私推理",
+      "entity": "PrivateByte",
+      "supply": "自有隐私集群"
     }
   ]
 }

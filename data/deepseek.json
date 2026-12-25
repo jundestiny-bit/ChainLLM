@@ -2,7 +2,7 @@
   "modelKey": "deepseek",
   "title": "DeepSeek V4.1 Flash 1214/1017",
   "subtitle": "95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省",
-  "updatedAt": "2026-12-25 10:05 UTC+8",
+  "updatedAt": "2026-12-26 01:19 UTC+8",
   "baselineId": "ds-official-usd-peak",
   "unlimitedId": "openscale-unlimited",
   "supportsVersionFilter": true,
@@ -104,6 +104,11 @@
   ],
   "recentChanges": [
     {
+      "date": "2026-12-26 01:19",
+      "tag": "🎄 节后凌晨巡检",
+      "summary": "Oathbreaker 圣诞日免转为会员永久每日 ~$1 免费额（主别名切 1214）；Modelflare 补全缓存读（award $32.90 / stable $56.40/1B，非 ZDR）；新发现 FlyRouter（闲时 $18.73 / 高峰 $37.45/1B）；Cloudflare 1017→1214 倒计时 2 天（12-28）；Fortytwo 1017 已重定向至 1214；Freebuff 新隐私政策今日生效；GLM 5.4 新增 MartLLM $86.30 与 CoralBricks value $121.39/1B。"
+    },
+    {
       "date": "2026-12-25 10:05",
       "tag": "🎄 圣诞早间",
       "summary": "Openference 码 XMAS2026 限免 1214（$0/$0/$0 至 12-26 08:00）；Jalapeno Cloud 1214 半价至 2027-01-08；OR 1214:batch Morph 反弹至 $10.83/1B、:tee Confidential AI 升至 53.6%；Modelflare 确认非 ZDR；GLM 5.4 新增 CoralBricks 去审查 $173.30/1B。"
@@ -122,11 +127,6 @@
       "date": "2026-12-24 09:47",
       "tag": "🔄 平安夜早间",
       "summary": "AIHubMix 1214 70% off 延长 7 天至 2027-01-07 05:00 UTC（pareto 错峰 $13.18/1B）；LLM Gateway 上线 1214 Uncensored (HeimdaLLM)；RouterHub 1017 兼容 ID 重定向至 1214。"
-    },
-    {
-      "date": "2026-12-24 09:31",
-      "tag": "🔄 直连补录",
-      "summary": "迁移页补 Fireworks Standard / Flex / Spot / Flex Spot / Ultra-fast 与 Vercel Fast / Ultrafast、华为云中国站 1214 闲时 ¥312.10/1B。"
     }
   ],
   "providers": [
@@ -3534,7 +3534,7 @@
       "zdr": "caution",
       "zdrLabel": "⚠️ 条款待核实",
       "url": "https://huggingface.co/blog/Oathbreaker-AI/uncensored-deepseek-api",
-      "notes": "12-14新增：$5起充，131K上下文/仅文本，0%拒答($140.75/1B)；12-18 复核 1214 版标准价同价，Builder/Operator 会员限时免费至 2026-12-25（常规会员75折 $0.30/$0.038/$0.90）"
+      "notes": "12-25 确认圣诞日免转为会员永久每日 ~$1 免费额；主别名已切 1214（-fast 仍 1017 $0.50/$1.50）；标准 $140.75 / 会员 $105.99。"
     },
     {
       "id": "doubleword-direct",
@@ -3573,6 +3573,38 @@
       "zdrLabel": "✅ 声明不训练不留存正文",
       "url": "https://llmgateway.io/",
       "notes": "12-14新增：$62.42/1B；另上线DevPass 2×月包(Lite $29→$58 / Pro $79→$158 / Max $179→$358)"
+    },
+    {
+      "id": "modelflare-award",
+      "name": "Modelflare (award / 1214)",
+      "url": "https://modelflare.dev/zh/compare/deepseek-v4-flash-vs-deepseek-v4-1-flash",
+      "category": "tier2",
+      "currency": "USD",
+      "input": 0.105422,
+      "cache": 0.002108,
+      "output": 0.421687,
+      "zdr": "no",
+      "zdrLabel": "❌ 非 ZDR",
+      "notes": "12-26 补全缓存读；stable 档为 $0.180723/$0.003614/$0.722892（$56.40/1B）；留存日志 7~365d + 72h 失败 JSON；支持卡/支付宝/微信/加密。",
+      "faction": "海外聚合网关",
+      "entity": "Modelflare",
+      "supply": "多路由（短 ID 不锁 1214）"
+    },
+    {
+      "id": "flyrouter-1214",
+      "name": "FlyRouter (1214 · 闲时/高峰)",
+      "url": "https://flyrouter.ai/christmas",
+      "category": "tier1",
+      "currency": "USD",
+      "input": 0.06,
+      "cache": 0.0012,
+      "output": 0.24,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 待核",
+      "notes": "圣诞限免已于 12-25 23:59 UTC+8 结束；常规 1214 官方 4 折（闲时 $18.73 / 高峰 $37.45/1B）。",
+      "faction": "海外聚合网关",
+      "entity": "FlyRouter",
+      "supply": "商业中转"
     }
   ]
 }

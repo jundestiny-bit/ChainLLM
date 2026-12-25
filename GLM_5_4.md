@@ -7,7 +7,7 @@
 [![Model](https://img.shields.io/badge/Target%20Model-Z.ai%20GLM--5.4-7c3aed?style=flat-square)](https://docs.z.ai/guides/overview/pricing)
 [![Context](https://img.shields.io/badge/Context%20Window-1M%20Tokens-0ea5e9?style=flat-square)](https://openrouter.ai/z-ai/glm-5.4)
 [![OpenWeights](https://img.shields.io/badge/Weights-MXFP8%20%E5%BC%80%E6%BA%90%20(12--23)-10b981?style=flat-square)](https://modelscope.cn/collections/ZhipuAI/GLM-54)
-[![Verified](https://img.shields.io/badge/Verified-2026--12--25-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜)
+[![Verified](https://img.shields.io/badge/Verified-2026--12--26-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜)
 [![Uncensored](https://img.shields.io/badge/%F0%9F%94%93%20%E5%8E%BB%E5%AE%A1%E6%9F%A5%E4%B8%93%E7%89%88-7%E5%AE%B6%20Abliterated-d97706?style=flat-square)](#-去审查版uncensored--abliteratedglm-54-节点对照)
 [![License](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](https://github.com/jundestiny-bit/ChainLLM)
 
@@ -18,7 +18,7 @@
 ---
 
 > [!IMPORTANT]
-> **核查口径与重要背景（全页核实日期：`2026-12-25 10:05 UTC+8`）**：
+> **核查口径与重要背景（全页核实日期：`2026-12-26 01:19 UTC+8`）**：
 >
 > 1. **模型时间线**：智谱 AI（Z.ai）于 `2026-11-23` 发布首款 Loop Transformer 架构旗舰多模态模型 **GLM-5.4**（754B 总参数 / 40B 激活，78 层中循环执行中间 28 层，1M 上下文，原生支持文本 / 图像 / 视频）；`2026-12-02` 开放官方按量 API；**`2026-12-23` 在 Hugging Face 与 ModelScope 正式开源权重（780GB MXFP8）**。因此，**去审查版（Abliterated / Uncensored）集中于 `2026-12-23 ~ 12-24` 首发上线**。
 > 2. **统一算账公式**：与 [README.md](./README.md) 完全一致，重度 Coding Agent 负载按 **95% 输入 / 5% 输出、输入中 90% 命中缓存**测算，即每 **1B（10 亿）tokens** = `95M 未命中输入 + 855M 缓存读取 + 50M 输出`。缺缓存读公开价的节点标注 `待核`，不强行估算。
@@ -138,10 +138,12 @@
 | **`TrustedRouter · CoralBricks`** *(全网最低)*<br>`coralbricks/glm-5.4-abliterated-value` | **`$0.422`** / **`$0.07807`** / **`$1.3293`** | **`$173.30`** *(较官方 -69.9%)* | `12-23` 上线 · 1.05M ctx；可设 `min_privacy: zdr` 硬锁（[trustedrouter](https://trustedrouter.com/models/coralbricks/glm-5.4-abliterated-value)） | ✅ **ZDR**（US 节点，no content/metadata） | 信用额度计费 |
 | **`NanoGPT`** *(含图像)*<br>`z-ai/glm-5.4-abliterated` | **`$1.00`** / **`$0.156`** / **`$2.00`** | **`$328.38`** *(-42.9%)* | `12-24` 上线 · 1M ctx，**支持图像（Vision）+ 并行工具调用**（[nano-gpt](https://nano-gpt.com/models/text/z-ai/glm-5.4-abliterated)） | ⚠️ 留存/训练政策待核 | 🪙 加密 `$0.10`起 · 💳 卡 `$1`起 |
 | **`Refuseless`** *(推荐)*<br>`glm-5.4-abliterated` | **`$1.20`** / **`$0.16`** / **`$2.20`** | **`$360.80`** *(较官方 -37.3%)* | `api.refuseless.com/v1` · 1M ctx / 131K 输出，**FP8**，工具/思考（`low`/`high`/`max`），OpenAI + Anthropic 双协议；充 `$20` 赠 `$5`（[官网](https://refuseless.com/models/glm-5.4-abliterated)） | ✅ **强制 ZDR**（仅自有服务器运行，不存不训） | 💳 Visa/MC · 🪙 BTC/ETH/USDT/USDC/**XMR** · 无订阅 |
-| **`Silk Compute`**<br>`glm-5.4-abliterated` | `$1.20` / `$0.16` / `$2.20` | **`$360.80`** *(-37.3%)* | 支持图像输入 / 无附加过滤（与 Refuseless 同价） | ⚠️ ZDR 待核 | 待核 |
+| **`Silk Compute`**<br>`glm-5.4-abliterated` | `$1.20` / `$0.16` / `$2.20` | **`$360.80`** *(-37.3%)* | `12-26` 确认缓存读 `$0.16/M` 与 **ZDR**；支持图像输入 / 无附加过滤（[博客](https://silkcompute.com/blog/glm-5-4-uncensored)） | ✅ **确认 ZDR** | 待核 |
+| **`RouterHub`** *(ZDR)*<br>`glm-5.4-abliterated` | **`$1.00`** / **`$0.156`** / **`$2.00`** | **`$328.38`** *(-42.9%)* | `12-26` 确认（与 `NanoGPT` 去审查同价，注意区分；[routerhub.si](https://routerhub.si/models/glm-5.4-abliterated)） | ✅ **ZDR** | 预付 |
+| **`RedPill AI`** *(Phala TEE)*<br>`glm-5.4` | `$1.40` / `$0.26` / `$4.40` | **`$575.30`** | `12-26` 新上架，提供 `Z.ai` 与 `Phala Uncensored` TEE 机密虚拟机双线（[redpill.ai](https://redpill.ai/models)） | ✅ **TEE 机密计算** | 预付 |
 | **`BazaarLink`**<br>`z-ai/glm-5.4-abliterated` | **`$1.40`** / `$0.26` / **`$2.90`** | **`$500.30`** *(-13.0%)* | `api.bazaarlink.ai/v1` · **仅文本输入**（不含图像），已测流式/工具/缓存/长输出；输出较标准版 `$4.40` 更低（[blog](https://bazaarlink.ai/en/blog/glm-5-4-abliterated-api-en)） | 支持 Key 级 ZDR Mode（去审查路由待实测） | 💳 卡/台币发票 · 指定方式 **`0%` 费至 `12/31`** |
 | **`Oathbreaker AI`**<br>`oathbreaker-glm-5.4` | 会员 `$2.25` / `$0.225` / `$3.00`<br>标准 `$3.00` / `$0.30` / `$4.00` | `$556.13` *(会员)*<br>`$741.50` *(标准)* | `oathbreaker.ai/v1` · 1M ctx / **32K 输出**，**支持图像输入**（PNG/JPEG/WebP/GIF），实测 1,021,083 tokens 召回、`0.8s / 96 tok/s`，三协议（[HF Blog](https://huggingface.co/blog/Oathbreaker-AI/uncensored-glm-5-4-api)） | ❌ 非 ZDR（参考主仓既有记录） | 💳 国际卡 / 预付（会员享 75 折） |
-| **`OpenUncensored`**<br>`glm-5.4-uncensored` | `$1.40` / `待核` / `$4.40` | 待核 *(缺缓存读)* | `api.openuncensored.com/v1` · **开源权重 `OpenUncensored/GLM-5.4-Uncensored`**（MXFP8，仅改 29 个张量，96 有害请求 0 拒绝，MMLU `91.7%` vs `92.8%`），实测 **`92 tok/s`**，纯文本（[HF](https://huggingface.co/OpenUncensored/GLM-5.4-Uncensored)） | 可加 `X-OU-Compliance: zdr`（参考主仓记录） | 💳 卡 / 加密（待核） |
+| **`OpenUncensored`**<br>`glm-5.4-uncensored` | `$1.40` / **`$0.26`** / `$4.40` | **`$575.30`** *(基准同价)* | `12-26` 补全缓存读 `$0.26/M`；`128K` 纯文本，免账号预付（[官网](https://openuncensored.com/models/glm-5.4-uncensored)） | 可加 `X-OU-Compliance: zdr` | 💳 卡 / 加密（待核） |
 
 *(注：`RouterHub`、`NanoGPT`、`AnonRouter`、`TrustedRouter`、`RedPill`、`Silk Compute`、`CoralBricks`、`TryMorse` 截至 `2026-12-24` 尚未见 `GLM-5.4` 去审查版上线公告。)*
 
@@ -192,6 +194,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-26 01:19** | 🔄 节后大幅扩容 | ① **新低与主力扩容**：新增全网最低 **`MartLLM`**（127 卖家 **`$86.30/1B`**，未计充值费）与 **`TrustedRouter · CoralBricks` 标准 `value`**（**`$121.39/1B`**，US **ZDR**）；新增 **`LLMTR`**（`$517.77/1B`）、**`Venice AI`** / **`RouterPlex`** / **`RedPill Phala TEE`**（均 `$575.30/1B`）及 **`PrivateByte`**（`$712.35/1B`，强制 ZDR）；② **补全与核对**：补全 **`Novita AI` 直连** / **`OpenUncensored`** 缓存读 `$0.26/M`（`$575.30/1B`）与 **`Silk Compute`** `$0.16/M`（`$360.80/1B`，**确认 ZDR**）；新增 **`RouterHub`** 去审查（**`$328.38/1B`**，ZDR，提示与 `NanoGPT` 去审查同价待核）。SVG 成本图已由 `scripts/sync_repo.py` 自动重绘。 |
 | **2026-12-25 10:05** | 🔄 圣诞早间扩容 | ① **去审查版扩至 7 家**：新增全网最低 **`TrustedRouter · CoralBricks`**（`coralbricks/glm-5.4-abliterated-value`，**`$173.30/1B`**，**ZDR** US 节点，比 Refuseless 低 52%）、**`NanoGPT`** 去审查（**`$328.38/1B`**，**含图像**+并行工具）与 **`Silk Compute`**（**`$360.80/1B`**，含图像）；② **OpenRouter 标准大扩容**：新增全网标准最低 **`Thinking Machines`**（**`$321.00/1B`**，Provisional）、**`Morph`**（标准 **`$480.30/1B`** / Fast `$1,013.80/1B`）、**`DeepInfra`**（`$489.00/1B`）、**`Wafer ×2`**（`$502.10/1B`）；`Modal` 份额升至 `41.8%`（`225 tok/s`）。 |
 | **2026-12-24 21:50** | 🆕 页面初始化 | 首次上线 **GLM 5.4** 独立雷达页：覆盖 **Z.ai 国际/国内官方基准**、**20+ 海外第三方节点与路由**（含 `Koi Compute $129.80`、`ProxyStacks $402.71`、`DeepInfra FP4 ZDR $489.00`、`OR Prime Intellect $502.10` / `Modal $575.30` / `Inferact $884.55`、`Requesty Mistral EU $545.97`）、**4 家 `12-23~12-24` 首发去审查版**（`Refuseless $360.80` 强制 ZDR、`BazaarLink $500.30`、`Oathbreaker AI`、`OpenUncensored`）以及 **国内 5 家平台与海外免费入口**。 |
 
