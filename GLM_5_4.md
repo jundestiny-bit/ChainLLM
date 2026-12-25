@@ -35,10 +35,10 @@
 
 | 你的画像与核心诉求 | 首选推荐方案 | 预计 1B 成本 | 关键原因与注意事项 |
 | :--- | :--- | :---: | :--- |
-| **极致低价 · 个人测试**<br>追求显著低于官方价，可接受小额实账验证 | **`Koi Compute`** / **`ProxyStacks`** | **`$129.80 ~ $402.71`** | `Koi Compute` 较官方省 **77.4%**（`113 tok/s`，Serverless 顺带供应，ZDR 未核）；`ProxyStacks` 官方价 **-30%**，同样需先实测稳定性与 ZDR。 |
-| **强隐私源码（ZDR 刚需）**<br>禁止正文落盘或用于模型训练 | **`DeepInfra`** *(直连 FP4)* / **`Requesty · Mistral AI`** *(EU)* / **`TrustedRouter · Baseten`** | **`$489.00 ~ $545.97`** | `DeepInfra`（SOC 2 / ISO 27001）声明 **Zero retention** 且支持视频输入；`Requesty · Mistral AI` EU 托管含 5% 费 `$545.97/1B`；`Baseten` 同步 API 默认不存正文。 |
-| **高吞吐 / 高速响应主力**<br>Coding Agent 低延迟、高缓存命中 | **`OpenRouter · Prime Intellect`** / **`Modal`** | **`$502.10 ~ $575.30`** *(未计 OR 费)* | `Prime Intellect` 占 35.5% 请求份额（`0.67s / 159 tok/s`，24h 缓存命中 `93.9%`）；`Modal` 占 37.0% 份额（`0.30s / 214 tok/s`，最快主力）。 |
-| **去审查 / Abliterated 刚需**<br>需减少拒答、兼容工具调用与长思考 | **`TrustedRouter · CoralBricks`** *(首选)* / **`NanoGPT`** *(图像)* / **`Refuseless`** | **`$173.30 ~ $360.80`** | `CoralBricks` **`$173.30/1B`**（ZDR，US 节点，比 Refuseless 低 **52%**）；`NanoGPT` `$328.38/1B` 支持图像；`Refuseless`/`Silk Compute` `$360.80/1B`。 |
+| **极致低价 · 个人测试**<br>追求显著低于官方价，可接受小额实账验证 | **`MartLLM`** *(竞价)* / **`Koi Compute`** / **`ProxyStacks`** | **`$86.30 ~ $402.71`** | `MartLLM` 127 卖家最低 **`$86.30/1B`**（`-85.0%`，未计充值费 `5.5%+$0.50`）；`Koi Compute` `$129.80/1B`（`113 tok/s`）；均需小额实账验证稳定性与 ZDR。 |
+| **强隐私源码（ZDR 刚需）**<br>禁止正文落盘或用于模型训练 | **`TrustedRouter · CoralBricks`** *(value)* / **`DeepInfra`** *(FP4)* / **`Requesty · Mistral AI`** *(EU)* | **`$121.39 ~ $545.97`** | `CoralBricks value` **`$121.39/1B`**（US **ZDR**，`12-26` 新低）；`DeepInfra`（SOC 2 / ISO 27001）声明 **Zero retention** 且支持视频输入；`Requesty · Mistral AI` EU 托管含 5% 费 `$545.97/1B`。 |
+| **高吞吐 / 高速响应主力**<br>Coding Agent 低延迟、高缓存命中 | **`OpenRouter · Prime Intellect`** / **`Modal`** | **`$502.10 ~ $575.30`** *(未计 OR 费)* | `Prime Intellect` 占 29.5% 请求份额（`0.67s / 160 tok/s`）；`Modal` 占 41.8% 份额（`0.30s / 225 tok/s`，最快主力）。 |
+| **去审查 / Abliterated 刚需**<br>需减少拒答、兼容工具调用与长思考 | **`TrustedRouter · CoralBricks`** *(首选)* / **`RouterHub`** / **`NanoGPT`** *(图像)* / **`Refuseless`** | **`$173.30 ~ $360.80`** | `CoralBricks` **`$173.30/1B`**（ZDR，US 节点）；`RouterHub` `$328.38/1B`（ZDR）；`NanoGPT` `$328.38/1B` 支持图像；`Refuseless` / `Silk Compute` `$360.80/1B`（均确认 **ZDR**）。 |
 | **国内直连 / 人民币结算 / 免费额度**<br>需要发票、免出海或新客体验 | **阿里云百炼** *(新客 100 万 Token)* / **智谱开放平台** / **火山方舟** | **`¥3,870.00`** *(智谱官方)* | 智谱国内站与 GLM-5.3 同价；百炼输入 `¥8` / 输出 `¥28` 且新客送 `1M Token`（90 天有效，北京地域）；腾讯云 TokenHub 亦已上线。 |
 | **零成本尝鲜 / 低频兜底** | **OpenRouter `~z-ai/glm-latest:free`** | **`$0`** *(共享池)* | 自动路由至 Z.ai 最新模型（目前约 `20.2%` 流量命中 `GLM 5.4`、`79.8%` 为 `GLM 5.3`），不保证固定版本且限流。 |
 
@@ -55,23 +55,17 @@
 
 | 平台 / 条件 | 1B 成本 | 2B 成本 | 4B 成本 | 相对官方基准 | 备注 |
 | :--- | ---: | ---: | ---: | :---: | :--- |
+| 🆕 **`MartLLM`** *(127 卖家最低)* | **`$86.30`** | **`$172.59`** | **`$345.18`** | **-85.0%** | 实时竞价未计 `5.5%+$0.50` 充值费（最低 `1.9%+$0.50`）；ZDR 待核 |
+| 🆕 **`TrustedRouter · CoralBricks`** *(`value`)* | **`$121.39`** | **`$242.78`** | **`$485.55`** | **-78.9%** | US 节点 **ZDR**，标准版新低 |
 | 🔴 **`Koi Compute`** *(Serverless)* | **`$129.80`** | **`$259.60`** | **`$519.20`** | **-77.4%** | `113 tok/s`，官网快照价；ZDR 与支付门槛未核 |
 | 🔓 **`TrustedRouter · CoralBricks`** *(`abliterated`)* | **`$173.30`** | **`$346.61`** | **`$693.22`** | **-69.9%** | `12-23` 上线，**ZDR**（US 节点，`no content/metadata`） |
 | 🆕 **`OpenRouter · Thinking Machines`** | **`$321.00`** | **`$642.00`** | **`$1,284.00`** | **-44.2%** | Provisional，缓存=输入 `$0.18/M`；`99 tok/s` |
-| 🔓 **`NanoGPT`** *(`glm-5.4-abliterated`)* | **`$328.38`** | **`$656.76`** | **`$1,313.52`** | **-42.9%** | `12-24` 上线，**含图像**+并行工具；留存政策待核 |
-| 🔓 **`Refuseless` / `Silk Compute`** *(去审查)* | **`$360.80`** | **`$721.60`** | **`$1,443.20`** | **-37.3%** | Refuseless 强制 **ZDR** + XMR；Silk 含图像 |
+| 🔓 **`RouterHub` / `NanoGPT`** *(`abliterated`)* | **`$328.38`** | **`$656.76`** | **`$1,313.52`** | **-42.9%** | `RouterHub` 确认 **ZDR**；`NanoGPT` 标含图像（同价归属待核） |
+| 🔓 **`Refuseless` / `Silk Compute`** *(去审查)* | **`$360.80`** | **`$721.60`** | **`$1,443.20`** | **-37.3%** | **均已确认 ZDR**；Refuseless 支持 XMR；Silk 含图像 |
 | 🔴 **`ProxyStacks`** | **`$402.71`** | **`$805.42`** | **`$1,610.84`** | **-30.0%** | 官方价 `-30%`；ZDR 未核实 |
-| **`LiteLLM · Baseten`** *(目录快照)* | `$472.70` | `$945.40` | `$1,890.80` | -17.8% | 目录标缓存 `$0.14/M`；OR 端为 `$0.18/M`（`$506.90`） |
-| 🆕 **`OpenRouter · Morph`** *(标准)* | `$480.30` | `$960.60` | `$1,921.20` | -16.5% | `0.90s / 137 tok/s / 96.87%`（Fast 为 `$1,013.80/1B`） |
 | **`DeepInfra`** *(直连 / OR 同价)* | **`$489.00`** | **`$978.01`** | **`$1,956.02`** | **-15.0%** | SOC 2 / ISO 27001 **Zero retention**，原生支持视频 |
-| **`OpenRouter · Nex AGI`** *(15% off)* | `$489.00` | `$978.01` | `$1,956.02` | -15.0% | 未计 OR 充值费；标 `Provisional`（未完成安全审查） |
-| 🔓 **`BazaarLink`** *(`glm-5.4-abliterated`)* | `$500.30` | `$1,000.60` | `$2,001.20` | -13.0% | 仅文本输入；指定支付 `0%` 手续费至 `12/31` |
-| **`OpenRouter · Prime Intellect`** | `$502.10` | `$1,004.20` | `$2,008.40` | -12.7% | 35.5% 份额，`159 tok/s`，未计 OR 充值费 |
-| **`OpenRouter · Baseten / Mistral`** | `$506.90` | `$1,013.80` | `$2,027.60` | -11.9% | 未计 OR 充值费；Baseten 标 ZDR |
-| **`Requesty · Mistral AI`** *(EU · ZDR)* | `$519.97` *(含费 `$545.97`)* | `$1,039.94` *(含费 `$1,091.94`)* | `$2,079.88` *(含费 `$2,183.88`)* | -9.6% *(含费 -5.1%)* | EU 托管 **ZDR**；写缓存 `$1.93/M`；BYOK 也收 5% |
-| **`OpenRouter · Modal`** *(主力极速)* | `$575.30` | `$1,150.60` | `$2,301.20` | 0.0% | 37.0% 份额，`0.30s / 214 tok/s`（未计 OR 费） |
+| 🆕 **`LLMTR`** *(`zai/glm-5.4`)* | `$517.77` | `$1,035.54` | `$2,071.08` | -10.0% | 未计 8% 充值费（含费 `$559.19/1B`） |
 | **Z.ai 官方国际站（USD 基准）** | `$575.30` | `$1,150.60` | `$2,301.20` | 基准线 | 智谱国内站 CNY：`¥3,870.00` / `¥7,740.00` / `¥15,480.00` |
-| ⚠️ **`OpenRouter · Inferact vLLM`** | `$884.55` | `$1,769.10` | `$3,538.20` | **+53.8%** | 缓存与输出偏贵（`$0.50 / $6.50`），Agent 避开 |
 
 ---
 
@@ -83,6 +77,8 @@
 
 | 平台 / 路由节点 | 输入 / 缓存读 / 输出 | 1B 成本 | 模型 ID / 特色与速率规则 | ZDR 与数据处理状态 | 💳 支付与门槛 |
 | :--- | :---: | :---: | :--- | :--- | :--- |
+| 🆕 **`MartLLM`** *(127 卖家最低)* | **`$0.21`** / **`$0.039`** / **`$0.66`** | **`$86.30`** *(-85.0%)* | `z-ai/glm-5.4` · 127 卖家实时竞价（[martllm](https://martllm.com/models/z-ai/glm-5.4)）；**未计充值费** | ⚠️ ZDR 待核 | 预付充值费 `5.5%+$0.50`（最低 `1.9%+$0.50`） |
+| 🆕 **`TrustedRouter · CoralBricks`** *(`value`)* | **`$0.2954`** / **`$0.05486`** / **`$0.9284`** | **`$121.39`** *(-78.9%)* | `coralbricks/glm-5.4-value` · `12-26` 新低（[trustedrouter](https://trustedrouter.com/models/coralbricks/glm-5.4-value)） | ✅ **ZDR**（US 节点） | 信用额度计费 |
 | 🔴 **`Koi Compute`** | **`$0.30`** / **`$0.06`** / **`$1.00`** | **`$129.80`** *(-77.4%)* | `z-ai/glm-5.4` · 1M ctx，文本+图像+工具+JSON，**`113 tok/s`**；GPU 云顺带 Serverless API（[koicompute.co](https://koicompute.co/)） | ⚠️ ZDR 未核实（官网未单列） | 待核（GPU 云控制台） |
 | 🆕 **`OpenRouter · Thinking Machines`** | **`$0.18`** / `$0.18` / **`$3.00`** | **`$321.00`** *(未计 OR 费)* | `z-ai/glm-5.4` · 缓存=输入 `$0.18/M`，`0.85s / 99 tok/s / 100%`（[OR](https://openrouter.ai/z-ai/glm-5.4)） | ⚠️ **Provisional**（需隐私允许） | 同 OpenRouter 账户 |
 | 🔴 **`ProxyStacks`** | **`$0.98`** / **`$0.182`** / **`$3.08`** | **`$402.71`** *(-30.0%)* | `glm-5.4` · 1M ctx，官方价 **`-30%`**（与 `glm-5.3` 同价；[computeprices](https://computeprices.com/providers/proxystacks/models/glm-5-4)） | ⚠️ ZDR 未核实 | 预付余额，支付方式待核 |
@@ -93,6 +89,7 @@
 | **`OpenRouter · Prime Intellect`** | `$1.20` / `$0.22` / `$4.00` | **`$502.10`** *(未计 OR 费)* | `z-ai/glm-5.4` · 占 **29.5%** 请求份额，`0.67s / 160 tok/s / 100%`；同价新增 **`Wafer ×2`**（`0.33–0.38s / 117–169 tps`） | ⚠️ 节点 ZDR 待核 | 同 OpenRouter 账户 |
 | **`OpenRouter · Baseten / Mistral`** | `$1.40` / **`$0.18`** / `$4.40` | **`$506.90`** *(未计 OR 费)* | `z-ai/glm-5.4` · Baseten `1.11s / 69 tps / 100%`；Mistral `1.39s / 69 tps / 99.79%` | Baseten 标 ZDR；Mistral 须单开 ZDR | 同 OpenRouter 账户 |
 | **`OpenRouter · inference.net`** *(档 2)* | `$1.35` / `$0.21` / `$4.20` | **`$517.80`** *(未计 OR 费)* | `z-ai/glm-5.4` · `0.49s / 95 tok/s / 100%`（档 1 为 `$1.40 / $0.25 / $4.35` = `$564.25/1B`） | ⚠️ 网关节点 ZDR 待核 | 同 OpenRouter 账户 |
+| 🆕 **`LLMTR`** *(`zai/glm-5.4`)* | `$1.26` / `$0.234` / `$3.96` | **`$517.77`** *(含8% `$559.19`)* | `zai/glm-5.4` · `12-26` 新上架（[llmtr.com](https://llmtr.com/en/models/zai/glm-5.4)） | ⚠️ ZDR 待核 | 预付（`8%` 充值费） |
 | **`Requesty · Mistral AI`** *(EU)* | `$1.54` / **`$0.154`** / `$4.84` *(+5%)* | `$519.97` *(含费 **`$545.97`**)* | `glm-5.4` · EU 托管，1M ctx / 128K 输出，写缓存 `$1.93/M`；**BYOK 也收 5% 费**（[requesty.ai](https://www.requesty.ai/model/zai/glm-5.4)） | ✅ **Zero retention, no training** | 💳 国际卡（5% 费，1 年到期） |
 | **`TrustedRouter · Baseten`** | `$1.477` / `$0.1899` / `$4.642` | **`$534.78`** *(-7.0%)* | `z-ai/glm-5.4` · 聚合 8 家上游（US/EU 可选），TTFT `0.77s`（[trustedrouter.com](https://trustedrouter.com/models/z-ai/glm-5.4)） | ✅ **ZDR**（同步 API 不存正文） | 💳 国际卡 / 🪙 加密（待核） |
 | **`AIHubMix`** *(Bytedance / Z.AI CN)* | `$1.1765` / `$0.2941` / `$4.1176` | **`$569.10`** *(-1.1%)* | `glm-5.4` · 另挂 `zai-global-glm-5.4`（`$575.30/1B`）；Bytedance `6.8s / 43.7 TPS`（[aihubmix.com](https://aihubmix.com/model/glm-5.4)） | ⚠️ ZDR 待核 | 💳 卡 · 🟩 微信 / 🟦 支付宝 · `$1`起 |
@@ -106,9 +103,13 @@
 | **`OpenRouter · Friendli / Nebius / Crusoe / Bedrock(2) / Z.ai / Inworld / Parasail / PrimaLabs`** | `$1.40` / `$0.26` / `$4.40` | **`$575.30`** *(未计 OR 费)* | Friendli `19.1%` (`0.46s/125 tps`) · Nebius `1.3%` (`1.04s/82 tps`) · Crusoe `1.2%` (`1.44s/86 tps`) · Inworld (`0.56s/107 tps`) | 依各上游条款（Requesty 端 Nebius/Z.ai/Bedrock 标 ZDR） | 同 OpenRouter 账户 |
 | **`BazaarLink`** *(标准版)* | `$1.40` / `$0.26` / `$4.40` | **`$575.30`** | `z-ai/glm-5.4` · 1M ctx，文本+图像（[blog](https://bazaarlink.ai/en/blog/glm-5-4-api-en)） | 支持 Key 级 ZDR Mode | 💳 卡/台币发票 · 指定方式 `0%` 费至 `12/31` |
 | **`NanoGPT`** *(Auto)* | `$1.40` / `$0.26` / `$4.40` | **`$575.30`** | `z-ai/glm-5.4` · 默认 `low` reasoning tier，文本+图像+视频（[nano-gpt.com](https://nano-gpt.com/models/text/z-ai/glm-5.4)） | Auto 路由标 ZDR / 不训（随上游核实） | 🪙 加密 `$0.10`起 · 💳 卡 `$1`起 |
+| 🆕 **`Venice AI`** *(FP8)* | `$1.40` / `$0.26` / `$4.40` | **`$575.30`** | `glm-5-4` · 1M 上下文 FP8 隐私推理（[venice.ai](https://docs.venice.ai/models/glm-5-4)） | ✅ 隐私推理 | 预付 / 加密 |
+| 🆕 **`RouterPlex`** *(0% 加价)* | `$1.40` / `$0.26` / `$4.40` | **`$575.30`** | `glm-5.4` · `12-24` 上线，预付 `0%` 手续费（[routerplex](https://routerplex.com/blog/glm-5-4-api-pricing-setup)） | ⚠️ ZDR 待核 | 🪙 200+加密 / 💳 卡 |
+| 🆕 **`Novita AI`** *(直连)* | `$1.40` / **`$0.26`** / `$4.40` | **`$575.30`** | `zai-org/glm-5.4` · `12-26` 补全缓存读 `$0.26/M`（[novita.ai](https://novita.ai/models/model-detail/zai-org-glm-5.4)） | ⚠️ ZDR 待核 | 预付 |
 | **`TrustedRouter · FriendliAI / Novita`** | `$1.477` / `$0.2743` / `$4.642` | **`$606.94`** *(+5.5%)* | FriendliAI `TTFT 1.00s`；Novita `1.89s` | FriendliAI ✅ ZDR；Novita ⚠️ 未核 | 💳 卡 / 🪙 加密（待核） |
 | **`OpenRouter · Amazon Bedrock`** *(档 1)* | `$1.54` / `$0.286` / `$4.84` | **`$632.83`** *(+10.0%)* | `z-ai/glm-5.4` · `0.88s / 80 tok/s / 98.69%` | US（Requesty 端标 ZDR） | 同 OpenRouter 账户 |
 | **`OpenRouter · Alibaba Cloud Int.`** | `$1.61` / `$0.322` / `$5.06` | **`$681.26`** *(+18.4%)* | `z-ai/glm-5.4` · `1.75s / 40 tok/s / 73.28%`（在线率偏低） | ⚠️ 非 ZDR | 同 OpenRouter 账户 |
+| 🆕 **`PrivateByte`** *(强制 ZDR)* | `$1.75` / `$0.32` / `$5.45` | **`$712.35`** *(+23.8%)* | `12-26` 新上架，主打强隐私（[privatebyte](https://privatebyte.com/inference)） | ✅ **强制 ZDR** | 💳 卡 / PayPal / 🪙 加密 |
 | ⚠️ **`OpenRouter · Inferact vLLM`** | `$1.39` / **`$0.50`** / **`$6.50`** | **`$884.55`** *(+53.8%)* | `z-ai/glm-5.4` · 占 5.3% (`1.02s / 146 tok/s / 100%`)，**缓存与输出偏贵，Agent 慎选** | ⚠️ 待核 | 同 OpenRouter 账户 |
 
 <details>
@@ -125,7 +126,7 @@
 
 </details>
 
-> **未命中说明**：截至 `2026-12-24`，未在 `OpenGateway`、`UnoRouter`、`MartLLM`、`NagaAI`、`FenrirOne`、`SayGM`、`Entrim`、`Straitly`、`Conifer`、`LLMTR`、`PrivateByte`、`RouterPlex`、`Chutes`、`Fireworks`、`Together`、`Groq`、`Cerebras`、`SambaNova`、`Venice`、`Featherless` 检索到独立公开的 `glm-5.4` API 报价页。
+> **未命中说明**：截至 `2026-12-26`，未在 `Together`、`Chutes`、`OpenGateway`、`UnoRouter`、`NagaAI`、`FenrirOne`、`Entrim`、`Straitly`、`Conifer`、`Groq`、`Cerebras`、`SambaNova`、`Featherless`、`TryMorse`、`Compute Cheap`、`硅基流动`、`华为云 MaaS`、`模力方舟 MoArk` 检索到独立公开的 `glm-5.4` API 报价页（`MartLLM`、`LLMTR`、`Venice AI`、`RouterPlex`、`PrivateByte`、`Fireworks AI` 已于 `12-26` 上架确认）。
 
 ---
 
@@ -145,7 +146,7 @@
 | **`Oathbreaker AI`**<br>`oathbreaker-glm-5.4` | 会员 `$2.25` / `$0.225` / `$3.00`<br>标准 `$3.00` / `$0.30` / `$4.00` | `$556.13` *(会员)*<br>`$741.50` *(标准)* | `oathbreaker.ai/v1` · 1M ctx / **32K 输出**，**支持图像输入**（PNG/JPEG/WebP/GIF），实测 1,021,083 tokens 召回、`0.8s / 96 tok/s`，三协议（[HF Blog](https://huggingface.co/blog/Oathbreaker-AI/uncensored-glm-5-4-api)） | ❌ 非 ZDR（参考主仓既有记录） | 💳 国际卡 / 预付（会员享 75 折） |
 | **`OpenUncensored`**<br>`glm-5.4-uncensored` | `$1.40` / **`$0.26`** / `$4.40` | **`$575.30`** *(基准同价)* | `12-26` 补全缓存读 `$0.26/M`；`128K` 纯文本，免账号预付（[官网](https://openuncensored.com/models/glm-5.4-uncensored)） | 可加 `X-OU-Compliance: zdr` | 💳 卡 / 加密（待核） |
 
-*(注：`RouterHub`、`NanoGPT`、`AnonRouter`、`TrustedRouter`、`RedPill`、`Silk Compute`、`CoralBricks`、`TryMorse` 截至 `2026-12-24` 尚未见 `GLM-5.4` 去审查版上线公告。)*
+*(注：`AnonRouter` 仅见摘要 `From $1.61` 待直抓；`TryMorse`、`Compute Cheap` 截至 `2026-12-26` 尚未见 `GLM-5.4` 去审查版上线公告。)*
 
 ---
 

@@ -42,10 +42,10 @@
     <path d="M31 20 L25 30 H30 L29 39 L36 28 H31 Z" fill="#34d399" />
     <text x="54" y="34" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">极致低价 · 个人测试</text>
     <rect x="292" y="18" width="116" height="22" rx="11" fill="#064e3b" stroke="#10b981" stroke-width="0.9" />
-    <text x="350" y="33" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$129.80–$402.71</text>
-    <text x="16" y="68" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：Koi Compute / ProxyStacks</text>
-    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Koi Compute 较官方省 77.4%（113 tok/s，ZDR 未核）</text>
-    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• ProxyStacks 官方价 -30%；建议先小额实账验证</text>
+    <text x="350" y="33" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$86.30–$402.71</text>
+    <text x="16" y="68" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：MartLLM / Koi Compute</text>
+    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• MartLLM 127 卖家最低 $86.30 (-85%，未计充值费)</text>
+    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Koi Compute $129.80 (113 tok/s)；均需小额实测</text>
   </g>
 
   <!-- Card 2 (Row 1 Col 2): 去审查版 -->
@@ -56,10 +56,10 @@
     <path d="M24 30 V26 A6 6 0 0 1 36 26 M22 30 H38 V38 H22 Z" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linejoin="round" />
     <text x="54" y="34" fill="#fef3c7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">去审查版 · Abliterated</text>
     <rect x="292" y="18" width="116" height="22" rx="11" fill="#451a03" stroke="#fbbf24" stroke-width="0.9" />
-    <text x="350" y="33" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$360.80–$500.30</text>
-    <text x="16" y="68" fill="#fbbf24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：Refuseless / BazaarLink</text>
-    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Refuseless 比官方还低 37.3%，强制 ZDR + 支持 XMR</text>
-    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• 图像输入仅 Oathbreaker；BazaarLink 仅纯文本</text>
+    <text x="350" y="33" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$173.30–$360.80</text>
+    <text x="16" y="68" fill="#fbbf24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：CoralBricks / RouterHub / Refuseless</text>
+    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• CoralBricks $173.30 (ZDR)；RouterHub $328.38 (ZDR)</text>
+    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Refuseless / Silk Compute 均 $360.80 且确认 ZDR</text>
   </g>
 
   <!-- Card 3 (Row 2 Col 1): 强隐私 ZDR -->
@@ -70,10 +70,10 @@
     <path d="M30 21 L37 24.5 V30 C37 34 34 37 30 38.5 C26 37 23 34 23 30 V24.5 Z" fill="none" stroke="#38bdf8" stroke-width="1.8" />
     <text x="54" y="34" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">强隐私源码 · ZDR 刚需</text>
     <rect x="292" y="18" width="116" height="22" rx="11" fill="#0c4a6e" stroke="#38bdf8" stroke-width="0.9" />
-    <text x="350" y="33" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$489.00–$545.97</text>
-    <text x="16" y="68" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：DeepInfra / Requesty Mistral EU</text>
-    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• DeepInfra FP4 零留存 + SOC 2 / ISO 27001 + 视频</text>
-    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• TrustedRouter · Baseten ($534.78) 同步 API 不存正文</text>
+    <text x="350" y="33" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$121.39–$545.97</text>
+    <text x="16" y="68" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：CoralBricks value / DeepInfra</text>
+    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• CoralBricks value $121.39 (US ZDR，全网 ZDR 新低)</text>
+    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• DeepInfra $489 (FP4+SOC2+视频)；Requesty EU $546</text>
   </g>
 
   <!-- Card 4 (Row 2 Col 2): 高速主力 -->
