@@ -16,7 +16,9 @@
 [![Live Demo](https://img.shields.io/badge/GitHub%20Pages-交互式成本计算器-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 [![License](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](https://github.com/jundestiny-bit/ChainLLM)
 
-[🎯 30 秒选型](#-30-秒快速选型决策矩阵) · [🔄 1017→1214 迁移追踪](./MIGRATION_1214.md) · [✨ GLM 5.4 雷达](./GLM_5_4.md) · [💳 包月订阅榜](https://github.com/jundestiny-bit/ai-subscription) · [📊 1B/2B/4B 成本对比](#-统一口径1b--2b--4b-tokens-预计费用) · [💰 USD 节点 Top 10](#-核心价格总表usd-节点分级榜top-10--完整折叠) · [🔓 去审查专版](#-去审查版uncensored--abliterateddeepseek-v41-flash-节点对照) · [🇨🇳 国内渠道与免费额度](#-国内渠道与海外免费额度) · [🏢 厂商档案](./docs/VENDORS.md) · [🛡️ 避坑与锁路由](#️-实战避坑与-openrouter-锁路由模板) · [📝 变更日志](./CHANGELOG.md) · [🌐 在线交互页](https://jundestiny-bit.github.io/ChainLLM/)
+**专题页面**：[✨ GLM 5.4 雷达](./GLM_5_4.md) · [🔄 1017→1214 迁移追踪](./MIGRATION_1214.md) · [🏢 厂商档案](./docs/VENDORS.md) · [📝 变更日志](./CHANGELOG.md) · [💳 包月订阅榜](https://github.com/jundestiny-bit/ai-subscription) · [🌐 在线计算器](https://jundestiny-bit.github.io/ChainLLM/)
+
+**页内直达**：[🎯 30 秒选型](#-30-秒快速选型决策矩阵) · [📊 1B/2B/4B 成本对比](#-统一口径1b--2b--4b-tokens-预计费用) · [💰 USD 节点 Top 10](#-核心价格总表usd-节点分级榜top-10--完整折叠) · [🔓 去审查专版](#-去审查版uncensored--abliterateddeepseek-v41-flash-节点对照) · [🇨🇳 国内渠道与免费额度](#-国内渠道与海外免费额度) · [🛡️ 避坑与锁路由](#️-实战避坑与-openrouter-锁路由模板)
 
 </div>
 
@@ -60,7 +62,7 @@
 ## 📊 统一口径：1B / 2B / 4B Tokens 预计费用
 
 > **测算基准**：重度 Coding Agent 负载（`95% 输入 / 5% 输出`，`90% 缓存命中`）。每 **1B = `95M` 未命中输入 + `855M` 缓存读取 + `50M` 输出**。
-> **图表说明**：`12-16` 复核固定 `1017`：百度千帆经 OpenRouter 再现 `72% off`（`$25.15/1B`），不同于 `12-14` 未折扣时的 `$88.23`。图表按未舍入的单价计算。
+> **自动同步说明**：下方 [cost-chart.svg](./assets/cost-chart.svg) 由 `scripts/sync_repo.py` 从 [data/deepseek.json](./data/deepseek.json) 自动等比绘制（与下表 11 条核心代表严格对齐）。
 
 <p align="center">
   <img src="./assets/cost-chart.svg" alt="1B Tokens 重度 Agent 预计花费对比 (USD)" width="100%" />
@@ -68,6 +70,7 @@
 
 | 平台 / 条件 | 1B 成本 | 2B 成本 | 4B 成本 | 相对官方高峰节省 | 备注 |
 | :--- | ---: | ---: | ---: | :---: | :--- |
+| 🆕 **FenrirOne · Year-End Holiday** *(ZDR)* | **`$8.00`** | **`$16.00`** | **`$32.00`** | **-91.5%** | `1214` 统一 `$0.008`，`$1` 解锁永不过期，活动至 `2026-12-31 23:59 UTC+7` |
 | 🔴 **OpenGateway Eco ≤256K** | **`$9.36`** | **`$18.73`** | **`$37.45`** | **-90.0%** | 常驻 90% off（64 并发）；`>256K` 按全单 2× 估算（`$18.73/1B`） |
 | 🔴 **NagaAI** *(分项低价估算)* | **`$9.50`** | **`$19.00`** | **`$38.00`** | **-89.9%** | 不保证三项低价可在同一路由成交 |
 | 🔴 **MartLLM** *(型号页最低挂价)* | **`$11.24`** | **`$22.47`** | **`$44.94`** | **-88.0%** | `12-15` 型号页快照，未计充值费；卖家可变 |
@@ -75,7 +78,6 @@
 | 🔴 **LLMTR → Engy** | **`$13.98`** | **`$27.96`** | **`$55.92`** | **-85.1%** | 固定 `engy/deepseek-v4.1-flash-1017-engy` |
 | **OpenScale 按量（滚动 1214）** | `$20.27` | `$40.53` | `$81.06` | -78.4% | 24h 恒定；不含银行卡充值费 |
 | **OpenRouter · Sail Research** | `$23.81` | `$47.61` | `$95.23` | -74.6% | `12-16` 两条标准路由同价，未计充值费 |
-| **OpenRouter · 百度千帆** | `$25.15` | `$50.30` | `$100.59` | -73.1% | [12-16 路由表](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)，未计充值费，非 ZDR |
 | **Command MOAT 全错峰** *(含 `$10` 月费)* | `$28.73` | `$47.45` | `$84.90` | -69.3% | 若 `$60/年` 摊销为 `$5/月`，每档减 `$5` |
 | 🔴 **OpenScale Unlimited Lite** | `$29.00` | `$29.00` | **`$29.00`** | **-69.0%** *(4B时-92.3%)* | 续费月对自家按量约 **1.43B**、对 `Eco ≤256K` 约 **3.10B** 打平；仅比成本，版本不同 |
 | **DeepSeek 官方国际站（高峰 USD）** | `$93.63` | `$187.26` | `$374.52` | 基准线 | 官方错峰 USD 为 `$46.82` / `$93.63` / `$187.26` |

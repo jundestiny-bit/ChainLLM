@@ -9,15 +9,17 @@
 [![Back](https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20%E8%BF%94%E5%9B%9E%E4%B8%BB%E6%A6%9C-ChainLLM%20README-0ea5e9?style=flat-square)](./README.md)
 [![Calculator](https://img.shields.io/badge/GitHub%20Pages-%E4%BA%A4%E4%BA%92%E5%BC%8F%E6%88%90%E6%9C%AC%E8%AE%A1%E7%AE%97%E5%99%A8-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 
+[⬅️ DeepSeek 主榜](./README.md) · [✨ GLM 5.4 专榜](./GLM_5_4.md) · [🏢 厂商档案](./docs/VENDORS.md) · [📝 完整日志](./CHANGELOG.md) · [🌐 在线计算器](https://jundestiny-bit.github.io/ChainLLM/)
+
 </div>
 
 ---
 
 > [!IMPORTANT]
 > **追踪口径说明（截至 `2026-12-25 10:05 UTC+8`）**：
-> - `DeepSeek-V4.1-Flash-1214` 于 **`2026-12-14`** 正式发布，全网第三方生态正处于首批同步窗口期。
-> - **状态标签**：`✅ 已上线 1214`（已见明确模型 ID / 端点） · `🔄 别名已切`（`deepseek-flash` / `latest` 已指向 `1214`） · `📋 官方目录`（确认列名、未实测直连调用） · `⏳ 待上线`（官方预告、未确认可用） · `📌 仍锁定 1017`（官网锁定 `1017` 快照，未见 `1214` 公告） · `🔍 未见公开声明`（未检索到迁移公告或页面受限）。
-> - **统计边界**：目录与公开报价不代表账户实测；版本化 ID 也可能被平台重指向；以下不把 `1214` 衍生版（Uncensored / Abliterated / Silk / OrcaCyber）计作标准快照。
+> - `DeepSeek-V4.1-Flash-1214` 于 `2026-12-14` 发布；本页按状态分类追踪，**目录报价不代表账户实测**，且不把衍生去审查版计作标准快照。
+> - **快捷跳转**：[官方动态](#一deepseek-官方-1214-动态与别名--下线规则) · [迁移总览](#二迁移进度总览按状态分类) · [聚合平台](#31-聚合与路由平台) · [直连推理云](#32-海外直连--自托管推理云) · [订阅与钱包](#33-订阅钱包与临期渠道) · [国内云大厂](#34-国内云大厂)
+> - **状态标签**：`✅ 已上线 1214` · `🔄 别名已切` · `📋 官方目录` · `⏳ 待上线` · `📌 仍锁定 1017` · `🔍 未见公开声明`。
 
 ---
 
