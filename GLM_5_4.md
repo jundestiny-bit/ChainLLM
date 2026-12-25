@@ -10,7 +10,7 @@
 [![Verified](https://img.shields.io/badge/Verified-2026--12--25-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜)
 [![License](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](https://github.com/jundestiny-bit/ChainLLM)
 
-[⬅️ 返回 DeepSeek 首页](./README.md) · [🎯 30 秒选型](#-30-秒快速选型决策矩阵) · [📊 1B/2B/4B 成本对比](#-统一口径1b--2b--4b-tokens-预计费用) · [💰 USD 节点分级榜](#-核心价格总表usd-节点分级榜) · [🔓 去审查专版](#-去审查版uncensored--abliteratedglm-54-节点对照) · [🇨🇳 国内渠道与免费额度](#-国内渠道与海外免费额度) · [🛡️ 避坑与锁路由](#️-实战避坑与-openrouter-锁路由模板) · [📝 变更日志](#-数据变更日志-changelog)
+[⬅️ 返回 DeepSeek 首页](./README.md) · [🎯 30 秒选型](#-30-秒快速选型决策矩阵) · [📊 1B/2B/4B 成本对比](#-统一口径1b--2b--4b-tokens-预计费用) · [💰 USD 节点分级榜](#-核心价格总表usd-节点分级榜) · [🔓 去审查专版](#-去审查版uncensored--abliteratedglm-54-节点对照) · [🇨🇳 国内渠道与免费额度](#-国内渠道与海外免费额度) · [🏢 厂商档案](./docs/VENDORS.md) · [🛡️ 避坑与锁路由](#️-实战避坑与-openrouter-锁路由模板) · [📝 完整日志](./CHANGELOG.md) · [🌐 在线交互页](https://jundestiny-bit.github.io/ChainLLM/)
 
 </div>
 
