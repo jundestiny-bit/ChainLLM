@@ -8,6 +8,7 @@
 [![Context](https://img.shields.io/badge/Context%20Window-1M%20Tokens-0ea5e9?style=flat-square)](https://openrouter.ai/z-ai/glm-5.4)
 [![OpenWeights](https://img.shields.io/badge/Weights-MXFP8%20%E5%BC%80%E6%BA%90%20(12--23)-10b981?style=flat-square)](https://modelscope.cn/collections/ZhipuAI/GLM-54)
 [![Verified](https://img.shields.io/badge/Verified-2026--12--25-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜)
+[![Uncensored](https://img.shields.io/badge/%F0%9F%94%93%20%E5%8E%BB%E5%AE%A1%E6%9F%A5%E4%B8%93%E7%89%88-7%E5%AE%B6%20Abliterated-d97706?style=flat-square)](#-去审查版uncensored--abliteratedglm-54-节点对照)
 [![License](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](https://github.com/jundestiny-bit/ChainLLM)
 
 [⬅️ 返回 DeepSeek 首页](./README.md) · [🎯 30 秒选型](#-30-秒快速选型决策矩阵) · [📊 1B/2B/4B 成本对比](#-统一口径1b--2b--4b-tokens-预计费用) · [💰 USD 节点分级榜](#-核心价格总表usd-节点分级榜) · [🔓 去审查专版](#-去审查版uncensored--abliteratedglm-54-节点对照) · [🇨🇳 国内渠道与免费额度](#-国内渠道与海外免费额度) · [🏢 厂商档案](./docs/VENDORS.md) · [🛡️ 避坑与锁路由](#️-实战避坑与-openrouter-锁路由模板) · [📝 完整日志](./CHANGELOG.md) · [🌐 在线交互页](https://jundestiny-bit.github.io/ChainLLM/)

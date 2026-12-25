@@ -14,9 +14,10 @@
 [![Context](https://img.shields.io/badge/Context%20Window-1M%20Tokens-0ea5e9?style=flat-square)](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)
 [![Verified](https://img.shields.io/badge/Partial%20Update-2026--12--25%20%E6%97%A9-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜top-10--完整折叠)
 [![Live Demo](https://img.shields.io/badge/GitHub%20Pages-交互式成本计算器-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
+[![Uncensored](https://img.shields.io/badge/%F0%9F%94%93%20%E5%8E%BB%E5%AE%A1%E6%9F%A5%E4%B8%93%E7%89%88-DS%20Uncensored%20%2F%20Abliterated-d97706?style=flat-square)](#-去审查版uncensored--abliterateddeepseek-v41-flash-节点对照)
 [![License](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](https://github.com/jundestiny-bit/ChainLLM)
 
-**专题页面**：[✨ GLM 5.4 雷达](./GLM_5_4.md) · [🔄 1017→1214 迁移追踪](./MIGRATION_1214.md) · [🏢 厂商档案](./docs/VENDORS.md) · [📝 变更日志](./CHANGELOG.md) · [💳 包月订阅榜](https://github.com/jundestiny-bit/ai-subscription) · [🌐 在线计算器](https://jundestiny-bit.github.io/ChainLLM/)
+**专题页面**：[✨ GLM 5.4 雷达](./GLM_5_4.md) · [🔓 DS 去审查专版](#-去审查版uncensored--abliterateddeepseek-v41-flash-节点对照) · [🔄 1017→1214 迁移追踪](./MIGRATION_1214.md) · [🏢 厂商档案](./docs/VENDORS.md) · [📝 变更日志](./CHANGELOG.md) · [💳 包月订阅榜](https://github.com/jundestiny-bit/ai-subscription) · [🌐 在线计算器](https://jundestiny-bit.github.io/ChainLLM/)
 
 **页内直达**：[🎯 30 秒选型](#-30-秒快速选型决策矩阵) · [📊 1B/2B/4B 成本对比](#-统一口径1b--2b--4b-tokens-预计费用) · [💰 USD 节点 Top 10](#-核心价格总表usd-节点分级榜top-10--完整折叠) · [🔓 去审查专版](#-去审查版uncensored--abliterateddeepseek-v41-flash-节点对照) · [🇨🇳 国内渠道与免费额度](#-国内渠道与海外免费额度) · [🛡️ 避坑与锁路由](#️-实战避坑与-openrouter-锁路由模板)
 
