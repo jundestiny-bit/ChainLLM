@@ -245,8 +245,12 @@ def sync_all() -> None:
         None: 直接写出生成文件并在标准输出打印同步摘要。
     """
     bundle: dict[str, dict] = {}
-    for filename in ("deepseek.json", "glm54.json"):
-        path = DATA_DIR / filename
+    json_files = sorted(
+        DATA_DIR.glob("*.json"),
+        key=lambda p: (0 if p.stem == "deepseek" else 1, p.stem),
+    )
+    for path in json_files:
+        filename = path.name
         dataset = json.loads(path.read_text(encoding="utf-8"))
         validate_dataset(dataset, filename)
 

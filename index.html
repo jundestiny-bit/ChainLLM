@@ -338,10 +338,7 @@
         <p class="brand-sub" id="brandSub">
           支持 <strong>DeepSeek V4.1 Flash 1214/1017</strong> 与 <strong>GLM 5.4</strong> 单一数据源一键切换；具体报价以各行模型与路由为准。
         </p>
-        <div class="tabs" style="margin-top:10px;" id="modelSwitcher">
-          <button class="btn btn-active model-btn" data-model="deepseek" type="button">⚡ DeepSeek V4.1 Flash</button>
-          <button class="btn model-btn" data-model="glm54" type="button">✨ GLM 5.4</button>
-        </div>
+        <div class="tabs" style="margin-top:10px;" id="modelSwitcher"></div>
       </div>
       <div class="topbar-actions">
         <a class="btn" href="./MIGRATION_1214.md">🔄 1017→1214 迁移追踪</a>
@@ -931,6 +928,14 @@
         renderComparisonTable(ranked, APP_STATE);
       };
 
+      const switcherEl = document.getElementById("modelSwitcher");
+      const allDatasets = Object.values(window.CHAINLLM_DATA || {});
+      if (switcherEl) {
+        switcherEl.innerHTML = allDatasets.map((ds) =>
+          `<button class="btn model-btn" data-model="${ds.modelKey}" type="button">${ds.docLabel || ds.title}</button>`
+        ).join("");
+      }
+
       document.querySelectorAll(".model-btn").forEach((btn) => {
         btn.addEventListener("click", () => switchModel(btn.dataset.model));
       });
@@ -1004,7 +1009,10 @@
       document.getElementById("themeToggleBtn").addEventListener("click", toggleTheme);
       document.getElementById("copySnippetBtn").addEventListener("click", (e) => copyRoutingSnippet(e.currentTarget));
 
-      switchModel("deepseek");
+      const defaultKey = window.CHAINLLM_DATA && window.CHAINLLM_DATA.deepseek
+        ? "deepseek"
+        : Object.keys(window.CHAINLLM_DATA || {})[0];
+      if (defaultKey) switchModel(defaultKey);
     }
 
     if (typeof window !== "undefined" && typeof document !== "undefined") {
