@@ -2,7 +2,7 @@
   "modelKey": "deepseek",
   "title": "DeepSeek V4.1 Flash 1214/1017",
   "subtitle": "95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省",
-  "updatedAt": "2026-12-26 01:19 UTC+8",
+  "updatedAt": "2026-12-26 19:58 UTC+8",
   "baselineId": "ds-official-usd-peak",
   "unlimitedId": "openscale-unlimited",
   "supportsVersionFilter": true,
@@ -103,6 +103,11 @@
     }
   ],
   "recentChanges": [
+    {
+      "date": "2026-12-26 19:58",
+      "tag": "🔄 费率与额度定向复核",
+      "summary": "OpenScale Fast 已滚动至 1214（$105.54/1B，不含于 Unlimited）；OpenKodo 新 Economy 1214 与旧 Eco 分列、并发公开页口径冲突；Vercel GLM 5.4 Pass 为共享订阅，不计入按量榜。"
+    },
     {
       "date": "2026-12-26 01:19",
       "tag": "🎄 节后凌晨巡检",
@@ -375,7 +380,26 @@
       "zdr": "yes",
       "zdrLabel": "✅ 可启用 Private + ZDR",
       "url": "https://openscale.so/models/deepseek-v4.1-flash",
-      "notes": "滚动 1214，旧 0910 / 1017 已转接；:fast 目录仍标 1017，非锁版、另计费。默认 Private 非零留存，需开 ZDR 并关闭存储例外。"
+      "notes": "滚动 1214，旧 0910 / 1017 已转接；:fast 同为滚动 1214，另行按量。默认 Private 非零留存，需开 ZDR 并关闭存储例外。"
+    },
+    {
+      "id": "openscale-fast-payg",
+      "faction": "纯海外（印尼/新加坡）",
+      "entity": "OpenScale",
+      "supply": "Fast 独立按量，滚动 1214",
+      "name": "OpenScale · Flash Fast 1214 按量",
+      "category": "tier3",
+      "currency": "USD",
+      "input": 0.28,
+      "cache": 0.028,
+      "output": 1.1,
+      "monthlyFee": 0,
+      "isOpenRouter": false,
+      "unverified": false,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 账户 ZDR 须启用",
+      "url": "https://openscale.so/docs/models#fast-mode",
+      "notes": "滚动 ID deepseek/deepseek-v4.1-flash:fast；12-25 切 1214，旧 Fast 快照已转接。仅按量 Key，不含于 Unlimited。账户 ZDR 非默认，需关闭保留 Responses 状态和 Batch 的例外。"
     },
     {
       "id": "openscale-unlimited",

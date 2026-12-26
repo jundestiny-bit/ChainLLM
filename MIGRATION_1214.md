@@ -16,7 +16,7 @@
 ---
 
 > [!IMPORTANT]
-> **追踪口径说明（截至 `2026-12-26 01:19 UTC+8`）**：
+> **追踪口径说明（`2026-12-26 01:19 UTC+8` 巡检；晚间局部补核 OpenScale、OpenKodo 与 Token Pass）**：
 > - `DeepSeek-V4.1-Flash-1214` 于 `2026-12-14` 发布；本页按状态分类追踪，**目录报价不代表账户实测**，且不把衍生去审查版计作标准快照。
 > - **快捷跳转**：[官方动态](#一deepseek-官方-1214-动态与别名--下线规则) · [迁移总览](#二迁移进度总览按状态分类) · [聚合平台](#31-聚合与路由平台) · [直连推理云](#32-海外直连--自托管推理云) · [订阅与钱包](#33-订阅钱包与临期渠道) · [国内云大厂](#34-国内云大厂)
 > - **状态标签**：`✅ 已上线 1214` · `🔄 别名已切` · `📋 官方目录` · `⏳ 待上线` · `📌 仍锁定 1017` · `🔍 未见公开声明`。
@@ -60,7 +60,7 @@
 | `✅ 已上线 1214` | **腾讯云 TokenHub、阿里云百炼、火山引擎方舟、百度千帆推理 API V2、华为云 MaaS（中国站）** | 腾讯托管与原厂直供分开计费；百炼已列按量与 Token Plan 双入口；方舟上线 `1214` 详情页；千帆确认 1M/RPM60 规格；华为云 `1214` 与 `1017` 忙闲时段不同，详见 §3.4。 |
 | **`✅ 已上线 1214` · `🔄 别名已切`** | **硅基流动（SiliconFlow）** | `12-18` 官宣上线 `DeepSeek-V4.1-Flash（1214）`，原 `1017` 直接升级且调用不变；同步登录 OpenRouter `1214`（Provisional `$23.41/1B`）。 |
 | `📋 官方目录` | **Chutes、AI 速汇、Nous Portal、Kilo、DeepInfra、Command Code 普通版** | 官方目录明确列 `1214`（`Chutes` 目录价更新为 `$0.35/$0.049/$1.40`，在 OR 有 `1214` 路线）；直连未实测。 |
-| `🔄 标准档已切 1214` | **OpenScale** | Standard 与 Lite 使用滚动版；Fast 单独计费，目录仍标 `1017`，不可锁版。 |
+| `🔄 Standard / Fast 已切 1214` | **OpenScale** | `12-25` 公告 Fast 切至 `1214` 且单价不变；两档均为滚动别名，Lite 仅含 Standard。 |
 | `📋 官方目录` | **OpenDesign Eco 1214、Tinfoil 直连 / OpenRouter `:tee`** | OpenDesign 新列显式 `deepseek-v4.1-flash-eco-1214`，与无版本号 Eco 分列；Tinfoil 直连及 OR Tinfoil 供应商报价均 `$138.05/1B`。详见 §3.1 / §3.3。目录非调用验证。 |
 | `🔍 未见公开声明` | **OpenDesign 无版本号 Eco、Command Code Fast / Ultrafast** | 见 §3.3。已有产品或报价不代表已确认底模为 `1214`。 |
 | **`📌 仍锁定 1017`** | LLMTR（Engy 路由需显式指定 `1017` 别名）、50X AI、Entrim、UplinkSwitch、Fortytwo Network、APInex、Kado、ModelScope（`1017` API 页） | 仅列尚未确认 `1214` 的直连渠道；`Straitly`、`Morph 直连`、`BazaarLink` 已确认上线 `1214` 移入上方；不据此推断同名网关路线或权重下载状态。 |
@@ -74,7 +74,7 @@
 
 | 平台 | 迁移状态 | 模型 ID / 路由细节 | 保留 `1017` | 单价与备注 | 来源 URL |
 | :--- | :---: | :--- | :---: | :--- | :--- |
-| **OpenScale** | `🔄 标准档已切 1214` | `deepseek/deepseek-v4.1-flash` 自动跟随新版。北京时间 `12-16 14:30` 起 `-0910`、`-1017` 转至该别名，旧 Fast 固定 ID 转至 `deepseek/deepseek-v4.1-flash:fast` | ❌ 不再保证锁版。`12-17 17:43` 公开目录 `hugging_face_id` 后缀：Standard `1214`，Fast `1017`，与版本表一致。旧 ID 在列不代表仍可锁版；未实测推理 | 输入/缓存读/输出 USD 每百万：Standard `$0.06/$0.003/$0.24`（`$20.27/1B`）；Fast `$0.28/$0.028/$1.10`，不含在 [Lite](https://openscale.so/unlimited) 内 | [公告](https://openscale.so/changelog) · [版本与价格](https://openscale.so/models/deepseek-v4.1-flash) · [公开目录](https://api.openscale.so/v1/models) |
+| **OpenScale** | `🔄 Standard / Fast 已切 1214` | `deepseek/deepseek-v4.1-flash` 与 `deepseek/deepseek-v4.1-flash:fast` 均滚动更新；旧 `0910`、`1017`（含 Fast）已转接对应滚动档 | ❌ 不再保证锁版。`12-25` 公告 Fast 切 `1214`；`12-26` 两个滚动 ID 的 `hugging_face_id` 均为 `deepseek-ai/DeepSeek-V4.1-Flash-1214`，未实测推理 | 输入/缓存读/输出 USD/M：Standard `$0.06/$0.003/$0.24`（`$20.27/1B`），Fast `$0.28/$0.028/$1.10`（`$105.54/1B`）；Fast 仅按量 Key，不含在 [Unlimited](https://openscale.so/unlimited) 内。账户级 ZDR 及存储例外见[留存说明](https://openscale.so/docs/data-retention) | [公告](https://openscale.so/changelog) · [单价与版本](https://openscale.so/docs/models) · [公开目录](https://api.openscale.so/v1/models) |
 | **OpenRouter** | `✅ 已上线 1214`<br>`🔄 别名已切` | `deepseek/deepseek-v4.1-flash-1214`；[latest](https://openrouter.ai/~deepseek/deepseek-flash-latest) 与 [latest:tee](https://openrouter.ai/~deepseek/deepseek-flash-latest:tee) 目录均指 `1214`，历史用量含 `1017` | ✅ 独立快照 | `12-25` 早：`:batch` Live 表 **`Morph` 反弹至 `$10.83/1B`**（`$0.035/$0.001/$0.133`，`+27.1%`，历史图滞后 `$15.79`）、`Sail` `$12.25/1B`；`:tee` **`Confidential AI` `$76.75/1B`** 份额升至 `53.6%`；标准新增 `Alchemy` `$28.09`、`StreamLake` `$37.45`、`Friendli` `$78.03`、`Ornn` `$83.90`（缓存陷阱 `$0.09/M`）；`Cloudflare` 缓存免费 `$22.13`、`Morph` `$21.46`、`Krea` 腰斩 `$28.41` | [1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) · [1214:batch](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch) · [1214:tee](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee) |
 | **Tinfoil 直连 / OpenRouter · Tinfoil `:tee`** | `📋 官方目录` | 直连 `deepseek-v4-1-flash-1214`；网关 `deepseek/deepseek-v4.1-flash-1214:tee` 的 Tinfoil 供应商，不等同普通路由 | 未核 | 两者挂牌 `$0.60 / $0.01 / $1.45` = **`$138.05/1B`**（不含充值费用）；`:tee` 的 Chutes 另价 `$0.55 / $0.077 / $1.40` = `$188.09/1B`。Tinfoil SDK/Proxy 可在发送前校验证明，普通 HTTP 不自动验证；OR 先见明文、由 OR 验证上游 enclave，不是客户端端到端加密。未实测，也不据此认定独立 Verified ZDR。 | [直连](https://tinfoil.sh/models/deepseek-v4-1-flash-1214) · [OR :tee](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee) · [Tinfoil 安全](https://docs.tinfoil.sh/security) · [OR 安全](https://openrouter.ai/blog/announcements/tee-encrypted-inference/) |
 | **Vercel AI Gateway** | `✅ 已上线 1214` | 独立 `deepseek/deepseek-v4.1-flash-1214`，详情页列 12 家；Boundless `$0.10 / $0.002 / $0.29` ≈ `$25.71/1B` | ✅ 独立快照 | `1214` 逐上游 `Free Credit: No`，不套用 `$5` 通用赠额；留存按具体上游核对 | [上线说明](https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway) · [1214 模型页](https://vercel.com/ai-gateway/models/deepseek/deepseek-v4.1-flash-1214) |
@@ -280,16 +280,23 @@ Strict 对请求和故障回退均只允许已独立审计的供应商；Standar
 <a id="dec24-routing"></a>
 #### 12-24 局部复核：套餐混用、上游变更与语音限免
 
-- **OpenKodo 1214：不要把恢复服务当作锁定上游。** 平台称上游容量耗尽、部分请求变慢，并[计划调低并发](https://x.com/OpenKodo/status/2135786899457679662)；[切换其他供应商](https://x.com/OpenKodo/status/2135785774461382846)后，随后又宣布[自部署版分批灰度](https://x.com/OpenKodo/status/2135954561810698272)，并非全量切换。[公开价目表](https://openkodo.ai/pricing)仍列 Lite / Go / Pro 并发 `5 / 15 / 30`。公告未给调整后的数值或生效日，没有证据证明某次请求命中自部署或新上游独立通过 ZDR 审计。
+- **OpenKodo 1214：不要把恢复服务当作锁定上游。** 平台称上游容量耗尽、部分请求变慢，并[计划调低并发](https://x.com/OpenKodo/status/2135786899457679662)；[切换其他供应商](https://x.com/OpenKodo/status/2135785774461382846)后，随后又宣布[自部署版分批灰度](https://x.com/OpenKodo/status/2135954561810698272)，并非全量切换。[公开价目表](https://openkodo.ai/pricing)当时列 Lite / Go / Pro 并发 `5 / 15 / 30`。公告未给调整后的数值或生效日，没有证据证明某次请求命中自部署或新上游独立通过 ZDR 审计。
 - **OpenCode Go：若从 1214 切到 Savant，两者消耗同一套餐。** [Savant 1.4](https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode-go/models/subq-savant-1.4.toml) 和 [1.5](https://raw.githubusercontent.com/anomalyco/models.dev/dev/providers/opencode-go/models/subq-savant-1.5.toml) 的 Go 目录单价均为每百万 tokens `$0.10 输入 / $0.01 缓存读 / $0.50 输出`；隐式缓存，不另收缓存写价。按本站 95% 输入、5% 输出，输入缓存命中 90% 时每 1B 消耗 **$43.05 标价用量**（95×0.10 + 855×0.01 + 50×0.50）；零命中 **$120.00/1B**。不是订阅现金账单，也不加入 DeepSeek 排名。
 - [套餐表](https://opencode.ai/console/go)和[窗口规则](https://opencode.ai/docs/console/go/#usage-limits)：若只用其中一版 Savant，Go 的月 / 5 小时 / 周等值为 **$30 / $6 / $15**，Go Plus 为 **$120 / $24 / $60**；版本间以及与其他 Go 模型按比例共享。例：Go 单用 Savant，满月额度在上述两种负载下理论覆盖约 **697M / 250M tokens**，不是吞吐承诺。两版均有限区；[隐私表](https://opencode.ai/docs/console/go/#privacy)列不训练、留存 30 天，安全审查标记内容可更久，不满足 ZDR。
 - **Inworld 语音不是免费编程推理。** OpenRouter [TTS-2](https://openrouter.ai/inworld/inworld-tts-2-realtime:free)、[TTS-2 Flash](https://openrouter.ai/inworld/inworld-tts-2-flash-realtime:free)（文字转语音）及 [STT-1.5](https://openrouter.ai/inworld/inworld-stt-1.5-realtime:free)（语音转文字）的 `:free` 端点限免至 **2026-12-31**，受免费限流；目录未给精确结束时刻。不覆盖普通付费 ID 或 Inworld 的 DeepSeek 文本路由，不折算编程 $/1B。
 
+<a id="dec26-openkodo"></a>
+
+#### 12-26 局部复核：OpenKodo Economy 1214 与并发口径
+
+- [公开价目表](https://openkodo.ai/pricing)将 `deepseek-v4.1-flash-economy-1214` 单列：Lite 不含，Go / Pro 单用月等值 **`$40 / $80`**；旧 `deepseek-v4.1-flash-economy` 仍列 **`$20 / $40`**。与标准 `1214`、旧 Eco 和其他模型共享同一额度，不额外叠加；未核个人账期和实际扣费。
+- 同日价目页列 Lite / Go / Pro 并发 **`3 / 6 / 12`**，[FAQ](https://openkodo.ai/docs/faq#what-is-the-difference-between-the-plans)仍列 **`5 / 15 / 30`**。未见可验证的生效范围，不把其中一组当作现有账户保证；自部署灰度、具体区域和上游 ZDR 也不据此推断。
+
 <a id="vercel-pass-1214"></a>
 
-**Vercel Token Pass：把订阅额度换算成 Flash tokens（2026-12-19 局部复核）**
+**Vercel Token Pass：把订阅额度换算成 Flash tokens（2026-12-26 局部复核）**
 
-- [官方倍率表及标价](https://vercel.com/docs/ai-gateway/token-pass#plans-and-multipliers)：各精选模型消耗**同一团队额度**，不是每个模型各有一份。只用 `deepseek/deepseek-v4.1-flash-1214` 时，$5 档完整账期覆盖 $50 标价用量；5 小时窗口从首笔合资格请求开始，固定窗口限 20%，即 $10。首期费用和月额度均按本账期剩余天数折算，未用余额不结转。
+- [官方倍率表及标价](https://vercel.com/docs/ai-gateway/token-pass#plans-and-multipliers)：各精选模型消耗**同一团队额度**，不是每个模型各有一份。只用 `deepseek/deepseek-v4.1-flash-1214` 时，$5 档完整账期覆盖 $50 标价用量；5 小时窗口从首笔合资格请求开始，固定窗口限 20%，即 $10。首期费用和月额度均按本账期剩余天数折算，未用余额不结转。Pass 24 小时按 Flash 错峰基准计量；文档的 `$100 / $200` 高峰等值是同一份月额度按 DeepSeek 直连高峰价重估，不是翻倍发放。新增 [GLM 5.4](./GLM_5_4.md#vercel-pass-glm54) 与 Flash 共享池。
 - 按本文 1B 工作负载（95M 未命中输入、855M 缓存读取、50M 输出），Flash 标价为 `95×0.15 + 855×0.003 + 50×0.60 = $46.815/1B`。完整月 $50 理论覆盖 **约 1.07B**，单个 $10 窗口约 **214M**；若缓存零命中，标价升至 `950×0.15 + 50×0.60 = $172.50/1B`，月额度仅覆盖 **约 290M**。这不是固定 token 包、并发保障或按量榜单报价。
 - [密钥与路由规则](https://vercel.com/docs/ai-gateway/token-pass/models-and-routing#token-pass-api-keys)：Pass 专用密钥不回退至收费路由；5 小时额度耗尽返回 `429`，月额度耗尽返回 `403`。普通密钥 / OIDC 遇限额或服务错误可回退并扣 AI Gateway 余额。Fast 模式不在 Pass 内；Pass 当前经 Wafer 提供，其 ZDR 承诺不自动延伸到回退端点，也不等同于本页的 Strict 审计候选。
 - [旧档变更](https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens)：旧方案停止新购，现有订户上线时保留原档。[$10 节日组合](https://vercel.com/docs/plans/pro-plan/holiday-bundle)是另一个订阅选择：符合资格者首月 Pro＋Pass 共 $10，两项都保留则后续 $25/月，另计适用税费及额外使用；单买 Hobby Pass 不必升级 Pro。
