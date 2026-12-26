@@ -2,7 +2,7 @@
   "modelKey": "glm54",
   "title": "Z.ai GLM 5.4 (754B / 40B 激活)",
   "subtitle": "95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省",
-  "updatedAt": "2026-12-26 01:19 UTC+8",
+  "updatedAt": "2026-12-26 19:58 UTC+8",
   "baselineId": "glm-zai-official",
   "unlimitedId": null,
   "supportsVersionFilter": false,
@@ -103,6 +103,11 @@
     }
   ],
   "recentChanges": [
+    {
+      "date": "2026-12-26 19:58",
+      "tag": "📋 Vercel Token Pass",
+      "summary": "Vercel Token Pass 新增 GLM 5.4：$5 / $20 档单用月标价等值 $75 / $150，$5 档 5 小时 $15；跨模型共享，不与按量排行混列。"
+    },
     {
       "date": "2026-12-26 01:19",
       "tag": "🔄 节后大幅扩容",

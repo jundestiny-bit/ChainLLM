@@ -18,7 +18,7 @@
 ---
 
 > [!IMPORTANT]
-> **核查口径与重要背景（全页核实日期：`2026-12-26 01:19 UTC+8`）**：
+> **核查口径与重要背景（`2026-12-26 01:19 UTC+8` 巡检；晚间仅补核 Vercel Token Pass）**：
 >
 > 1. **模型时间线**：智谱 AI（Z.ai）于 `2026-11-23` 发布首款 Loop Transformer 架构旗舰多模态模型 **GLM-5.4**（754B 总参数 / 40B 激活，78 层中循环执行中间 28 层，1M 上下文，原生支持文本 / 图像 / 视频）；`2026-12-02` 开放官方按量 API；**`2026-12-23` 在 Hugging Face 与 ModelScope 正式开源权重（780GB MXFP8）**。因此，**去审查版（Abliterated / Uncensored）集中于 `2026-12-23 ~ 12-24` 首发上线**。
 > 2. **统一算账公式**：与 [README.md](./README.md) 完全一致，重度 Coding Agent 负载按 **95% 输入 / 5% 输出、输入中 90% 命中缓存**测算，即每 **1B（10 亿）tokens** = `95M 未命中输入 + 855M 缓存读取 + 50M 输出`。缺缓存读公开价的节点标注 `待核`，不强行估算。
@@ -66,6 +66,20 @@
 | **`DeepInfra`** *(直连 / OR 同价)* | **`$489.00`** | **`$978.01`** | **`$1,956.02`** | **-15.0%** | SOC 2 / ISO 27001 **Zero retention**，原生支持视频 |
 | 🆕 **`LLMTR`** *(`zai/glm-5.4`)* | `$517.77` | `$1,035.54` | `$2,071.08` | -10.0% | 未计 8% 充值费（含费 `$559.19/1B`） |
 | **Z.ai 官方国际站（USD 基准）** | `$575.30` | `$1,150.60` | `$2,301.20` | 基准线 | 智谱国内站 CNY：`¥3,870.00` / `¥7,740.00` / `¥15,480.00` |
+
+
+<a id="vercel-pass-glm54"></a>
+
+### Vercel Token Pass · GLM 5.4 订阅对照（不计入按量榜）
+
+[Vercel 12-24 公告](https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass)与[套餐文档](https://vercel.com/docs/ai-gateway/token-pass#plans-and-multipliers)均列 `zai/glm-5.4`（现由 Wafer 提供）。`$1.20 / $0.22 / $4.00` 每百万是 Pass **计量基准**，按 95% 输入、90% 输入缓存命中、5% 输出折合 **`$502.10/1B` 标价用量**；零缓存时为 `$1,340/1B`。不是现金账单或普通 Gateway 路由报价。
+
+| 月费（每团队） | GLM 5.4 单用月等值 | 5 小时窗口 | 满月理论覆盖（90% / 0% 输入缓存） |
+| :--- | ---: | :--- | ---: |
+| Token Pass `$5` | `$75` | 20%，即单用 `$15`（约 `29.9M / 11.2M` tokens） | `149M / 56M` tokens |
+| Token Pass Plus `$20` | `$150` | 无 5 小时窗口 | `299M / 112M` tokens |
+
+额度与 [DeepSeek Flash 1214](./MIGRATION_1214.md#vercel-pass-1214)等精选模型共用，**不能叠加**，也不保证固定 token 数或吞吐。Pass 路由按文档默认 ZDR；[专用密钥](https://vercel.com/docs/ai-gateway/token-pass/models-and-routing#token-pass-api-keys)禁止回退，普通密钥遇限额或错误可能走其他路由并扣余额，留存须按实际回退端点另核。
 
 ---
 
@@ -195,6 +209,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-26 19:58** | 📋 Vercel Token Pass | [GLM 5.4 订阅对照](#vercel-pass-glm54)：`$75 / $150` 为单用月标价等值；不改变按量排名。 |
 | **2026-12-26 01:19** | 🔄 节后大幅扩容 | ① **新低与主力扩容**：新增全网最低 **`MartLLM`**（127 卖家 **`$86.30/1B`**，未计充值费）与 **`TrustedRouter · CoralBricks` 标准 `value`**（**`$121.39/1B`**，US **ZDR**）；新增 **`LLMTR`**（`$517.77/1B`）、**`Venice AI`** / **`RouterPlex`** / **`RedPill Phala TEE`**（均 `$575.30/1B`）及 **`PrivateByte`**（`$712.35/1B`，强制 ZDR）；② **补全与核对**：补全 **`Novita AI` 直连** / **`OpenUncensored`** 缓存读 `$0.26/M`（`$575.30/1B`）与 **`Silk Compute`** `$0.16/M`（`$360.80/1B`，**确认 ZDR**）；新增 **`RouterHub`** 去审查（**`$328.38/1B`**，ZDR，提示与 `NanoGPT` 去审查同价待核）。SVG 成本图已由 `scripts/sync_repo.py` 自动重绘。 |
 | **2026-12-25 10:05** | 🔄 圣诞早间扩容 | ① **去审查版扩至 7 家**：新增全网最低 **`TrustedRouter · CoralBricks`**（`coralbricks/glm-5.4-abliterated-value`，**`$173.30/1B`**，**ZDR** US 节点，比 Refuseless 低 52%）、**`NanoGPT`** 去审查（**`$328.38/1B`**，**含图像**+并行工具）与 **`Silk Compute`**（**`$360.80/1B`**，含图像）；② **OpenRouter 标准大扩容**：新增全网标准最低 **`Thinking Machines`**（**`$321.00/1B`**，Provisional）、**`Morph`**（标准 **`$480.30/1B`** / Fast `$1,013.80/1B`）、**`DeepInfra`**（`$489.00/1B`）、**`Wafer ×2`**（`$502.10/1B`）；`Modal` 份额升至 `41.8%`（`225 tok/s`）。 |
 | **2026-12-24 21:50** | 🆕 页面初始化 | 首次上线 **GLM 5.4** 独立雷达页：覆盖 **Z.ai 国际/国内官方基准**、**20+ 海外第三方节点与路由**（含 `Koi Compute $129.80`、`ProxyStacks $402.71`、`DeepInfra FP4 ZDR $489.00`、`OR Prime Intellect $502.10` / `Modal $575.30` / `Inferact $884.55`、`Requesty Mistral EU $545.97`）、**4 家 `12-23~12-24` 首发去审查版**（`Refuseless $360.80` 强制 ZDR、`BazaarLink $500.30`、`Oathbreaker AI`、`OpenUncensored`）以及 **国内 5 家平台与海外免费入口**。 |
