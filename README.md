@@ -26,21 +26,11 @@
 ---
 
 > [!IMPORTANT]
-> **全仓更新：`2026-12-27 10:00 UTC+8`** · [📝 完整变更日志](./CHANGELOG.md) · [🛠️ 单一数据源 `data/*.json`](./scripts/sync_repo.py) · [✨ GLM 5.4 专榜](./GLM_5_4.md) · [🔄 1017→1214 迁移追踪](./MIGRATION_1214.md)
+> **更新：`2026-12-27 10:00 UTC+8`** · [📝 变更日志](./CHANGELOG.md) · [🛠️ 数据源 `data/*.json`](./scripts/sync_repo.py) · [✨ GLM 5.4](./GLM_5_4.md) · [🔄 迁移追踪](./MIGRATION_1214.md)
 >
-> - **最新动态**：`12-27` **Openference** `XMAS2026` 与 `1017-Free`（`12-22` 止）纠偏为已到期（`1214-Free` 维持至 `2027-01-31`）；**RouterHub** `$5,000` 转为新年抽奖（`2027-01-01` 开奖）；OR `1214:batch` `Sail` 重回最低 `$12.25/1B`（`Morph` `$12.51`）；**Cloudflare** **明日 `12-28` 切版**；**GLM 5.4** `MartLLM` 暴降至 **`$43.53/1B`**、`OR Thinking Machines` 降至 **`$278.00/1B`**、`NanoGPT` 上线限免去审查。
-> - **局部核价（不重排原榜）**：`12-24` [1214 直连/加速路由与华为云忙闲时段](./MIGRATION_1214.md)（Fireworks Flex Spot `$18.5625/1B`、Flex `$37.125/1B`、Vercel Ultrafast 原始目录 `$117.0375/1B`、华为云闲时 `¥312.10/1B`）；`12-19` [Vercel $5 Pass 扣费边界](./MIGRATION_1214.md#vercel-pass-1214) 与 [Gemini Helium 另表对照](./GEMINI_HELIUM.md)。
-> - **12-26 晚间局部复核**：[OpenScale Fast 已滚动至 1214](./MIGRATION_1214.md#三分平台追踪明细)（`$105.54/1B`、不含于 Unlimited），[OpenKodo Economy 1214 与并发差异](./MIGRATION_1214.md#dec26-openkodo)，[GLM 5.4 Token Pass 共享额度](./GLM_5_4.md#vercel-pass-glm54)另列。
-> - **双版本基准**：以 **`DeepSeek V4.1 Flash 1214/1017`** 为主（[官方 `deepseek-flash`](https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update) 已于 `12-14` 切至 `1214`，同价）；各节点版本见行内标签与 [迁移追踪](./MIGRATION_1214.md)。
-> - **统一算账公式**：每 **1B tokens** = `95M 未命中输入 + 855M 缓存读取 + 50M 输出`（95% 输入 / 5% 输出、90% 缓存命中）。公开报价非实付，标 `*` 代表未在当期官网结账页逐项复核。
-> - **隐私与活动边界**：`🔴` 仅代表低价条件，**不代表永久有效、全链路默认 ZDR 或 SLA 保证**；任何“无限量”套餐均需遵守个人自用与并发/Batch 限制。
->
-> <details>
-> <summary><b>展开历史核查范围（2026-11-30 ~ 2026-12-16）</b></summary>
->
-> 核心报价已覆盖 DeepSeek 官方国际/国内站、OpenGateway、SrotGateway、Nous Portal、MartLLM、NagaAI、50X AI、OpenScale、Infron.ai、DeepRelay.ai、Fortytwo Network、Perplexity、Numes、Cindy.app、Vercel AI Gateway、CoralBricks、LiteLLM 目录及海外一线标准对照组。`12-12 ~ 12-16` 分批补核 OpenRouter、Together AI、Vercel AI Gateway、Fortytwo、OpenCode、LiteLLM/Bifrost 目录、RouterPlus、HIPS、Inworld 与 CoralBricks，均按公开报价，不代表实付。
->
-> </details>
+> - **统一口径**：**1B tokens** = `95M 未命中输入 + 855M 缓存读取 + 50M 输出`（95% 输入 / 5% 输出、90% 缓存命中）。
+> - **版本基准**：以 **`DeepSeek V4.1 Flash 1214/1017`** 为主（官方 `deepseek-flash` 已切 `1214`，同价）；各节点状态见行内标签。
+> - **风险边界**：公开报价非实付，标 `*` 需小额实账复核；`🔴` 不代表永久有效、默认 ZDR 或 SLA 保证。
 
 ---
 
