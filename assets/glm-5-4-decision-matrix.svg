@@ -42,10 +42,10 @@
     <path d="M31 20 L25 30 H30 L29 39 L36 28 H31 Z" fill="#34d399" />
     <text x="54" y="34" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">极致低价 · 个人测试</text>
     <rect x="292" y="18" width="116" height="22" rx="11" fill="#064e3b" stroke="#10b981" stroke-width="0.9" />
-    <text x="350" y="33" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$86.30–$402.71</text>
+    <text x="350" y="33" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$43.53–$402.71</text>
     <text x="16" y="68" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：MartLLM / Koi Compute</text>
-    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• MartLLM 127 卖家最低 $86.30 (-85%，未计充值费)</text>
-    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Koi Compute $129.80 (113 tok/s)；均需小额实测</text>
+    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• MartLLM 286 卖家最低 $43.53 (-92.4%，未计充值费)</text>
+    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Koi Compute $129.80 (113 tok/s · 不存正文)</text>
   </g>
 
   <!-- Card 2 (Row 1 Col 2): 去审查版 -->
@@ -113,9 +113,9 @@
     <path d="M22 27 H38 V36 H22 Z M26 27 C26 23 30 23 30 27 C30 23 34 23 34 27 M30 27 V36" fill="none" stroke="#f9a8d4" stroke-width="1.6" stroke-linejoin="round" />
     <text x="54" y="34" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">零成本尝鲜 · 低频兜底</text>
     <rect x="316" y="18" width="92" height="22" rx="11" fill="#500724" stroke="#f472b6" stroke-width="0.9" />
-    <text x="362" y="33" fill="#fbcfe8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$0 共享池</text>
-    <text x="16" y="68" fill="#f472b6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：OR ~z-ai/glm-latest:free</text>
-    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• 自动路由至 Z.ai 最新模型，当前约 20.2% 命中 5.4</text>
-    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• 提示：强制思考模式，建议传 reasoning_effort: low</text>
+    <text x="362" y="33" fill="#fbcfe8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$0 限免/共享</text>
+    <text x="16" y="68" fill="#f472b6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：NanoGPT :free / OR glm-latest:free</text>
+    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• NanoGPT 限免去审查 (12-26 起约 1 天，US ZDR)</text>
+    <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• OR 共享池约 20.2% 命中 5.4；建议 reasoning: low</text>
   </g>
 </svg>

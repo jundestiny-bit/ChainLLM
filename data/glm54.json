@@ -2,7 +2,7 @@
   "modelKey": "glm54",
   "title": "Z.ai GLM 5.4 (754B / 40B 激活)",
   "subtitle": "95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省",
-  "updatedAt": "2026-12-26 19:58 UTC+8",
+  "updatedAt": "2026-12-27 10:00 UTC+8",
   "baselineId": "glm-zai-official",
   "unlimitedId": null,
   "supportsVersionFilter": false,
@@ -37,7 +37,7 @@
   "chartItems": [
     {
       "id": "glm-martllm",
-      "label": "MartLLM (127卖家最低)",
+      "label": "MartLLM (286卖家最低)",
       "barStyle": "emerald",
       "badge": null
     },
@@ -104,6 +104,11 @@
   ],
   "recentChanges": [
     {
+      "date": "2026-12-27 10:00",
+      "tag": "🔥 破新低 + 补全",
+      "summary": "MartLLM（286 卖家）腰斩至 $43.53/1B（-49.6%）；OR Thinking Machines 降至 $278.00/1B（25.1% 份额）；NanoGPT 上线限时免费去审查 z-ai/glm-5.4-uncensored:free（US ZDR）；查清 NanoGPT 与 RouterHub $328.38 为上下游关系；补全 HiAPI（$540.40）、AnonRouter（$586.25 ZDR）、RouterPlus（Mistral $472.70 / Nebius $575.30）与 Koi Compute 隐私条款；硅基流动与七牛云（¥3,870/1B）上线。"
+    },
+    {
       "date": "2026-12-26 19:58",
       "tag": "📋 Vercel Token Pass",
       "summary": "Vercel Token Pass 新增 GLM 5.4：$5 / $20 档单用月标价等值 $75 / $150，$5 档 5 小时 $15；跨模型共享，不与按量排行混列。"
@@ -134,9 +139,9 @@
       "input": 0.3,
       "cache": 0.06,
       "output": 1.0,
-      "zdr": "no",
-      "zdrLabel": "⚠️ 未核实",
-      "notes": "1M ctx，文本+图像+工具+JSON，113 tok/s；GPU 云顺带 Serverless API，支付门槛待核。",
+      "zdr": "yes",
+      "zdrLabel": "✅ 不存正文",
+      "notes": "12-27 补齐：不记录 Prompt/Reply（仅计费元数据与 IP，1 年删）；Cantilus Ltd (UK)，预付+绑卡自动充。",
       "faction": "海外 GPU 云",
       "entity": "Koi Compute",
       "supply": "自建 Serverless"
@@ -163,13 +168,13 @@
       "url": "https://openrouter.ai/z-ai/glm-5.4",
       "category": "tier1",
       "currency": "USD",
-      "input": 0.18,
-      "cache": 0.18,
-      "output": 3.0,
+      "input": 0.24,
+      "cache": 0.24,
+      "output": 1.0,
       "isOpenRouter": true,
       "zdr": "no",
       "zdrLabel": "⚠️ Provisional",
-      "notes": "缓存=输入 $0.18/M，0.85s / 99 tok/s / 100%；需隐私设置允许 Provisional 节点。",
+      "notes": "12-27 降至 $278.00/1B（-13.4%，输出 $3→$1），份额升至 25.1%；Provisional 需隐私允许。",
       "faction": "海外主流聚合商",
       "entity": "OpenRouter, Inc.",
       "supply": "Thinking Machines"
@@ -185,7 +190,7 @@
       "output": 2.0,
       "zdr": "no",
       "zdrLabel": "⚠️ 待核",
-      "notes": "12-26 复核：$328.38 与 RouterHub abliterated 完全一致，归属待核；NanoGPT Auto 标准当前为 $575.30/1B（PrimeIntellect 路由 $527.20）。",
+      "notes": "12-27 查清：Auto 锚定 $328.38/1B（混合 RouterHub US +5%=$344.97 与 CoralBricks $172.33）；Auto 留存政策不明，需明确 ZDR 请直连 RouterHub。",
       "faction": "海外商业实体",
       "entity": "NanoGPT LLC",
       "supply": "多上游聚合"
@@ -571,19 +576,19 @@
     },
     {
       "id": "glm-martllm",
-      "name": "MartLLM (127 卖家最低)",
+      "name": "MartLLM (286 卖家最低)",
       "url": "https://martllm.com/models/z-ai/glm-5.4",
       "category": "tier1",
       "currency": "USD",
-      "input": 0.21,
-      "cache": 0.039,
-      "output": 0.66,
+      "input": 0.0996,
+      "cache": 0.0185,
+      "output": 0.3651,
       "zdr": "caution",
       "zdrLabel": "⚠️ 待核",
-      "notes": "12-26 新发现全网最低（未计充值费 5.5%+$0.50，最低 1.9%+$0.50）；卖家价格波动不保证成交。",
+      "notes": "12-27 腰斩至 $43.53/1B（-49.6%，127→286 卖家；7日均付 $0.1794/待核/$0.6577）；未计充值费 5.5%+$0.50（最低 1.9%+$0.50）。",
       "faction": "纯海外（美国）",
       "entity": "MartLLM, Inc.",
-      "supply": "127 卖家实时竞价"
+      "supply": "286 卖家实时竞价"
     },
     {
       "id": "glm-coralbricks-value",
@@ -728,6 +733,86 @@
       "faction": "海外隐私推理",
       "entity": "PrivateByte",
       "supply": "自有隐私集群"
+    },
+    {
+      "id": "glm-nanogpt-free",
+      "name": "NanoGPT (去审查·限免:free)",
+      "url": "https://nano-gpt.com/models/text/z-ai/glm-5.4-uncensored%3Afree",
+      "category": "free",
+      "currency": "USD",
+      "input": 0.0,
+      "cache": 0.0,
+      "output": 0.0,
+      "zdr": "yes",
+      "zdrLabel": "✅ US ZDR",
+      "notes": "12-26 上线 z-ai/glm-5.4-uncensored:free（MXFP4，约限免 1 天），含视觉/思考/工具调用。",
+      "faction": "海外商业实体",
+      "entity": "NanoGPT LLC",
+      "supply": "US ZDR 限免"
+    },
+    {
+      "id": "glm-hiapi",
+      "name": "HiAPI",
+      "url": "https://computeprices.com/providers/hiapi/models/glm-5-4",
+      "category": "tier1",
+      "currency": "USD",
+      "input": 1.18,
+      "cache": 0.26,
+      "output": 4.12,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 待核",
+      "notes": "12-27 补全缓存读价 $0.26/M（$540.40/1B）。",
+      "faction": "海外聚合网关",
+      "entity": "HiAPI",
+      "supply": "预付聚合"
+    },
+    {
+      "id": "glm-routerplus-mistral",
+      "name": "RouterPlus · Mistral AI (默认)",
+      "url": "https://routerplus.com/models/z-ai/glm-5.4/",
+      "category": "tier1",
+      "currency": "USD",
+      "input": 1.4,
+      "cache": 0.14,
+      "output": 4.4,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 分上游",
+      "notes": "12-27 补全：Mistral 默认 $472.70/1B（可能留存）；Nebius 档 $575.30/1B（不留存，须锁路由）。",
+      "faction": "海外多模型网关",
+      "entity": "EVO HQ Inc",
+      "supply": "Mistral / Nebius"
+    },
+    {
+      "id": "glm-anonrouter-baseten",
+      "name": "AnonRouter · Baseten (ZDR)",
+      "url": "https://anonrouter.ai/models/z-ai/glm-5.4",
+      "category": "tier3",
+      "currency": "USD",
+      "input": 1.61,
+      "cache": 0.21,
+      "output": 5.075,
+      "zdr": "yes",
+      "zdrLabel": "✅ Private / ZDR",
+      "notes": "12-27 全补齐（$586.25/1B）；免邮箱注册，不存正文不传身份，Baseten 内存推理。",
+      "faction": "海外隐私网关",
+      "entity": "AnonRouter",
+      "supply": "Baseten"
+    },
+    {
+      "id": "glm-qiniu-cn",
+      "name": "七牛云 (CNY)",
+      "url": "https://post.m.smzdm.com/p/a26qn3md/",
+      "category": "domestic",
+      "currency": "CNY",
+      "input": 8.0,
+      "cache": 2.0,
+      "output": 28.0,
+      "zdr": "caution",
+      "zdrLabel": "🇨🇳 国内按量",
+      "notes": "12-27 新收录 ¥8/¥2/¥28（¥3,870/1B），另有套餐折算 5–8 折。",
+      "faction": "国内算力云",
+      "entity": "七牛云",
+      "supply": "国内直连"
     }
   ]
 }

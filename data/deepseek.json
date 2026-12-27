@@ -2,7 +2,7 @@
   "modelKey": "deepseek",
   "title": "DeepSeek V4.1 Flash 1214/1017",
   "subtitle": "95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省",
-  "updatedAt": "2026-12-26 19:58 UTC+8",
+  "updatedAt": "2026-12-27 10:00 UTC+8",
   "baselineId": "ds-official-usd-peak",
   "unlimitedId": "openscale-unlimited",
   "supportsVersionFilter": true,
@@ -104,6 +104,11 @@
   ],
   "recentChanges": [
     {
+      "date": "2026-12-27 10:00",
+      "tag": "🔄 周日巡检",
+      "summary": "Openference XMAS2026 与 1017-Free 纠偏为已到期（1214-Free 至 2027-01-31）；RouterHub $5,000 转为新年抽奖（2027-01-01 开奖）；OR 1214:batch Sail 重回最低 $12.25/1B（Morph $12.51）；MartLLM 1214 探至 $4.39/1B；UplinkSwitch 上线 1214；Cloudflare 明日 12-28 切版；GLM 5.4 MartLLM 暴降至 $43.53/1B、OR Thinking Machines 降至 $278.00/1B。"
+    },
+    {
       "date": "2026-12-26 19:58",
       "tag": "🔄 费率与额度定向复核",
       "summary": "OpenScale Fast 已滚动至 1214（$105.54/1B，不含于 Unlimited）；OpenKodo 新 Economy 1214 与旧 Eco 分列、并发公开页口径冲突；Vercel GLM 5.4 Pass 为共享订阅，不计入按量榜。"
@@ -127,11 +132,6 @@
       "date": "2026-12-24 午间",
       "tag": "🔄 路由复核",
       "summary": "补记 OpenKodo 1214 改道与自部署灰度、OpenCode Savant 占用同一套餐及语音限免边界。"
-    },
-    {
-      "date": "2026-12-24 09:47",
-      "tag": "🔄 平安夜早间",
-      "summary": "AIHubMix 1214 70% off 延长 7 天至 2027-01-07 05:00 UTC（pareto 错峰 $13.18/1B）；LLM Gateway 上线 1214 Uncensored (HeimdaLLM)；RouterHub 1017 兼容 ID 重定向至 1214。"
     }
   ],
   "providers": [
