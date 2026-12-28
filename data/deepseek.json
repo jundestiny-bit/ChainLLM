@@ -2,7 +2,7 @@
   "modelKey": "deepseek",
   "title": "DeepSeek V4.1 Flash 1214/1017",
   "subtitle": "95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省",
-  "updatedAt": "2026-12-27 10:00 UTC+8",
+  "updatedAt": "2026-12-28 13:37 UTC+8",
   "baselineId": "ds-official-usd-peak",
   "unlimitedId": "openscale-unlimited",
   "supportsVersionFilter": true,
@@ -104,6 +104,11 @@
   ],
   "recentChanges": [
     {
+      "date": "2026-12-28 13:37",
+      "tag": "🔄 切版日巡检",
+      "summary": "OpenGateway Santa -99% 已于 12-27 23:00 结束（恢复 $93.63/1B），UltraFast 14:00 切 -40%（$112.36/1B），Eco 维持 $9.36；Jalapeno 截止日确认 2027-01-08（$46.82/1B，叠赠 11% 约 $42.18）；Cloudflare 今日 12-28 按计划切版；GLM 5.4 OR Thinking Machines 升至 $328.00、OR inference.net 降至 $367.95、MixRoute 补全 $575.30，新发现 TryMorse 与 IteraCompute。"
+    },
+    {
       "date": "2026-12-27 10:00",
       "tag": "🔄 周日巡检",
       "summary": "Openference XMAS2026 与 1017-Free 纠偏为已到期（1214-Free 至 2027-01-31）；RouterHub $5,000 转为新年抽奖（2027-01-01 开奖）；OR 1214:batch Sail 重回最低 $12.25/1B（Morph $12.51）；MartLLM 1214 探至 $4.39/1B；UplinkSwitch 上线 1214；Cloudflare 明日 12-28 切版；GLM 5.4 MartLLM 暴降至 $43.53/1B、OR Thinking Machines 降至 $278.00/1B。"
@@ -122,16 +127,6 @@
       "date": "2026-12-25 10:05",
       "tag": "🎄 圣诞早间",
       "summary": "Openference 码 XMAS2026 限免 1214（$0/$0/$0 至 12-26 08:00）；Jalapeno Cloud 1214 半价至 2027-01-08；OR 1214:batch Morph 反弹至 $10.83/1B、:tee Confidential AI 升至 53.6%；Modelflare 确认非 ZDR；GLM 5.4 新增 CoralBricks 去审查 $173.30/1B。"
-    },
-    {
-      "date": "2026-12-24 17:33",
-      "tag": "🔄 平安夜晚间",
-      "summary": "OR 1214:batch Morph 曾降至 $8.52/1B、:tee 新现 Confidential AI $76.75/1B；补入 PrivateByte（1214 $36.08/1B）与 BazaarLink 1214（起价 $13.53/1B，0% 费至 12/31）；LLMTR 新增 greenpt/1214，Conifer 新增 openscale 1214。"
-    },
-    {
-      "date": "2026-12-24 午间",
-      "tag": "🔄 路由复核",
-      "summary": "补记 OpenKodo 1214 改道与自部署灰度、OpenCode Savant 占用同一套餐及语音限免边界。"
     }
   ],
   "providers": [
@@ -609,7 +604,7 @@
       "zdr": "yes",
       "zdrLabel": "🇰🇷 自托管不存正文(称)",
       "url": "https://opengateway.ai/models/deepseek/deepseek-v4.1-flash-ultrafast",
-      "notes": "12-24晚更新：基准$0.60/$0.012/$2.40，15:00 KST(北京14:00)后已切-40%($112.36/1B，>256K 2×)；Promo页仍未同步，以实扣为准"
+      "notes": "12-28 14:00 UTC+8 (15:00 KST) 由 -60% ($74.90) 切至 -40% ($112.36/1B)；Santa -99% 已于 12-27 23:00 到期恢复 $93.63。"
     },
     {
       "id": "moat-offpeak",
@@ -3629,6 +3624,22 @@
       "faction": "海外聚合网关",
       "entity": "FlyRouter",
       "supply": "商业中转"
+    },
+    {
+      "id": "jalapeno-cloud-1214",
+      "name": "Jalapeno Cloud (1214 · 5折至 01-08)",
+      "url": "https://www.jalapeno-cloud.ai/recharge-campaign",
+      "category": "tier2",
+      "currency": "USD",
+      "input": 0.15,
+      "cache": 0.003,
+      "output": 0.6,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 待核",
+      "notes": "12-28 确认截止 2027-01-08（消除 1/8 vs 1/9 冲突）；叠充值赠 11% 等效约 $42.18/1B。",
+      "faction": "海外聚合网关",
+      "entity": "Jalapeno Cloud",
+      "supply": "预付中转"
     }
   ]
 }
