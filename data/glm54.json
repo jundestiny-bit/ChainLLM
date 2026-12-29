@@ -2,7 +2,7 @@
   "modelKey": "glm54",
   "title": "Z.ai GLM 5.4 (754B / 40B 激活)",
   "subtitle": "95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省",
-  "updatedAt": "2026-12-28 13:37 UTC+8",
+  "updatedAt": "2026-12-29 13:45 UTC+8",
   "baselineId": "glm-zai-official",
   "unlimitedId": null,
   "supportsVersionFilter": false,
@@ -104,6 +104,11 @@
   ],
   "recentChanges": [
     {
+      "date": "2026-12-29 13:45",
+      "tag": "➕ Malibu / BazaarLink 补全",
+      "summary": "新增 Malibu 去审查版 glm-5.4-uncensored（$1.72/$0.23/$3.15 = $517.55/1B，KBF Verified，1M ctx，支持 USDC/USDT/x402 永不过期），标准版 $1.35/待核/$4.25；BazaarLink 补充台湾运营、余额 18 个月有效、x402 OKX 与 ZDR Key Mode 覆盖限制。"
+    },
+    {
       "date": "2026-12-28 13:37",
       "tag": "🔄 路由与字段补全",
       "summary": "OR Thinking Machines 输出 $1→$2（升至 $328.00/1B）；OR inference.net 降至 $367.95/1B；OR Friendli 15% off 降至 $489.01/1B（Nex AGI 在线率仅 4.23%）；MixRoute 补全缓存读（$575.30/1B）；新发现 TryMorse（$1.40/待核/$4.40，TEE/E2EE）、IteraCompute（输入 $1.26）与 GMI Cloud 降价（输入 $0.980）；NanoGPT :free 待核是否已自动停用。"
@@ -122,11 +127,6 @@
       "date": "2026-12-26 01:19",
       "tag": "🔄 节后大幅扩容",
       "summary": "新增全网最低 MartLLM（$86.30/1B，127 卖家）与 TrustedRouter · CoralBricks 标准 value（$121.39/1B，US ZDR）；补全 Novita AI 直连、OpenUncensored（均 $575.30/1B）与 Silk Compute（$360.80/1B，确认 ZDR）；新增 RouterHub 去审查（$328.38/1B，ZDR）、LLMTR（$517.77/1B）、Venice AI / RouterPlex / RedPill Phala TEE（均 $575.30/1B）与 PrivateByte（$712.35/1B，强制 ZDR）。"
-    },
-    {
-      "date": "2026-12-25 10:05",
-      "tag": "🔄 圣诞扩容",
-      "summary": "去审查版扩至 7 家：新增全网最低 TrustedRouter · CoralBricks（$173.30/1B，ZDR）、NanoGPT 去审查（$328.38/1B，含图像）与 Silk Compute（$360.80/1B）；OR 新增 Thinking Machines（$321.00/1B）、Morph（$480.30/1B）、DeepInfra（$489.00/1B）与 Wafer ×2（$502.10/1B）。"
     }
   ],
   "providers": [
@@ -321,7 +321,7 @@
       "output": 2.9,
       "zdr": "yes",
       "zdrLabel": "✅ Key 级 ZDR",
-      "notes": "z-ai/glm-5.4-abliterated，仅文本输入；输出较标准版 $4.40 更低，指定方式 0% 费至 12/31。",
+      "notes": "z-ai/glm-5.4-abliterated，仅文本输入；输出较标准版 $4.40 更低，台湾运营（USD/TWD 发票）、x402 OKX、余额 18 个月有效。",
       "faction": "新锐聚合网关",
       "entity": "BazaarLink",
       "supply": "托管去审查"
@@ -486,7 +486,7 @@
       "output": 4.4,
       "zdr": "yes",
       "zdrLabel": "✅ Key 级 ZDR",
-      "notes": "1M ctx，文本+图像；指定方式 0% 费至 12/31，支持台币电子发票。",
+      "notes": "1M ctx，文本+图像；台湾运营（USD/TWD 发票）、x402 OKX、余额 18 个月有效，支持台币电子发票。",
       "faction": "新锐聚合网关",
       "entity": "BazaarLink",
       "supply": "多上游"
@@ -846,6 +846,22 @@
       "faction": "海外主流聚合商",
       "entity": "OpenRouter, Inc.",
       "supply": "Friendli"
+    },
+    {
+      "id": "glm-malibu-uncensored",
+      "name": "Malibu (去审查 · glm-5.4-uncensored)",
+      "url": "https://malibu.tech/uncensored-glm/",
+      "category": "uncensored",
+      "currency": "USD",
+      "input": 1.72,
+      "cache": 0.23,
+      "output": 3.15,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 非 TEE",
+      "notes": "12-29 新增：KBF Verified，1M ctx；支持 Stripe/Base USDC/Tron USDT/x402 永不过期；标准版 $1.35/待核/$4.25。",
+      "faction": "海外隐私/去审查",
+      "entity": "Malibu (malibu.tech)",
+      "supply": "多上游去审查"
     }
   ]
 }

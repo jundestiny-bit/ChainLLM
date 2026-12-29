@@ -5,7 +5,7 @@
 **官方 `1214` 发布动态、别名切换状态与第三方推理平台迁移进度雷达**
 
 [![Target](https://img.shields.io/badge/Migration-1017%20%E2%86%92%201214-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/updates/)
-[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--28%2013%3A37%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
+[![Updated](https://img.shields.io/badge/Last%20Checked-2026--12--29%2013%3A45%20UTC%2B8-16a34a?style=flat-square)](#二迁移进度总览按状态分类)
 [![Back](https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20%E8%BF%94%E5%9B%9E%E4%B8%BB%E6%A6%9C-ChainLLM%20README-0ea5e9?style=flat-square)](./README.md)
 [![Calculator](https://img.shields.io/badge/GitHub%20Pages-%E4%BA%A4%E4%BA%92%E5%BC%8F%E6%88%90%E6%9C%AC%E8%AE%A1%E7%AE%97%E5%99%A8-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 
@@ -16,7 +16,7 @@
 ---
 
 > [!IMPORTANT]
-> **追踪口径说明（截至 `2026-12-28 13:37 UTC+8`；含 `12-26 晚` OpenScale、OpenKodo 与 Token Pass 补核）**：
+> **追踪口径说明（截至 `2026-12-29 13:45 UTC+8`；含 `BazaarLink` / `Malibu` 补全）**：
 > - `DeepSeek-V4.1-Flash-1214` 于 `2026-12-14` 发布；本页按状态分类追踪，**目录报价不代表账户实测**，且不把衍生去审查版计作标准快照。
 > - **快捷跳转**：[官方动态](#一deepseek-官方-1214-动态与别名--下线规则) · [迁移总览](#二迁移进度总览按状态分类) · [聚合平台](#31-聚合与路由平台) · [直连推理云](#32-海外直连--自托管推理云) · [订阅与钱包](#33-订阅钱包与临期渠道) · [国内云大厂](#34-国内云大厂)
 > - **状态标签**：`✅ 已上线 1214` · `🔄 别名已切` · `📋 官方目录` · `⏳ 待上线` · `📌 仍锁定 1017` · `🔍 未见公开声明`。
@@ -248,7 +248,8 @@ Strict 对请求和故障回退均只允许已独立审计的供应商；Standar
 | **Ofox AI** | `✅ 已上线 1214` | `deepseek/deepseek-v4.1-flash-1214` | `NICE TALK PTE. LTD.`（UEN `202116203K`）；常规周末 `50%` 优惠（`12-19 ~ 12-21 00:00 UTC+8` 窗口已过，现恢复常规价或待下周末） | [Ofox 周末特惠](https://ofox.ai/zh/blog/deepseek-flash-weekend-pricing/) |
 | **Straitly** | `✅ 已上线 1214` | `deepseek-v4.1-flash-1214`（1M 上下文） | `12-21` 确认官网模型表已列 `1214`（具体折扣单价待核） | [Straitly Models](https://straitly.ai/models) |
 | **Morph 直连** | `✅ 已上线 1214`<br>`🔄 别名已切` | `morph-dsv41flash-1214`（`deepseek-flash-latest` 已切）+ `morph-dsv41flash-1214-abliterated` | 标准 **`$0.12 / $0.008 / $0.80`（`$58.24/1B`）**；去审查 **`$0.30 / $0.03 / $1.20`（`$114.15/1B`）** | [Morph Pricing](https://morphllm.com/pricing) |
-| **BazaarLink** | `✅ 已上线 1214` *(衍生)* | `DeepSeek V4.1 Flash 1214 Abliterated Fast` | 去审查版 `$0.24 / — / $0.90`（缓存读待核）；标准 `1214` 是否同步待核 | [BazaarLink](https://bazaarlink.ai/) |
+| **BazaarLink** | `✅ 已上线 1214` | `deepseek/deepseek-v4.1-flash-1214` 与 `1214-abliterated` | `12-29` 核实：`1214` 标准市场起价 `$0.05/$0.0015/$0.15`（`$13.53/1B`）；`1017-abliterated` 已于 **`12-20 10:00` 退休**自动转 `1214-abl`（`$58.61/1B` 起）；余额 **18 个月有效** | [BazaarLink](https://bazaarlink.ai/) |
+| **Malibu** | `✅ 已上线 1214` | `deepseek-v4.1-flash-1214`（含在 `$29/30d` Unlimited）、`1214-uncensored`、`1214-uncensored-tee`、`1214-uncensored-fast` | `12-29` 勘误补全：原 `$67.90` 为旧版 `uncensored`；`1214-unc` **`$57.82/1B`**（会员 `$51.06`）；TEE 飞地（Intel TDX/NVIDIA + EHBP）**`$214.71/1B`**；Fast `$224.85/1B`；余额**永不过期** | [Malibu](https://malibu.tech/) |
 | **You.com Inference Router** | `✅ 已上线 1214` | `12-18` 上线（1M ctx，文本+图像）；多上游故障切换（Direct/Parasail/Meta/Inception/Alibaba US/Wafer） | 限时 **60% off**：**`$0.12 / $0.0024 / $0.48`（`$37.45/1B`）**；100% US 托管、全链路 ZDR、0% 平台费、99.9% SLA；需工作邮箱（送最高 `$250`） | [Inference Router](https://you.com/product/inference-router) |
 | **xPrivo API** | `✅ 已上线 1214` | 圣诞活动页（`2026-12-18 ~ 12-26 CET`） | 标称 **`-57% off`**（精确 USD/EUR 分项单价、主体及 Base URL 待核）；欧盟托管/GDPR/宣称 ZDR | [xPrivo 圣诞活动](https://www.xprivo.com/christmas-2026/api) |
 | **SayGM** | `✅ 已上线 1214` | `T34 Corporation FZCO`（迪拜），Intel TDX 网关硬件证明，Base `api.saygm.com/v1` | `12-23` 晚补全精确单价 **`$0.1545/$0.00309/$0.618`（`$48.22/1B`）**（23 家上游，Sealed TEE `$0.35/$1.40`）；Stripe/USDC `0%` 费 | [SayGM 1214](https://saygm.com/models/deepseek-v4.1-flash-1214) |

@@ -56,7 +56,8 @@
 | **OrcaRouter** | 海外多模型统一路由 | **OrcaRouter** *(`orcarouter.ai`)* | 0% Token 加价聚合 200+ 模型；Hacker 永久免费，支持 ZDR 强制路由与区域驻留 |
 | **TryMorse** | 海外隐私优先 / 去审查 | **Watermark Labs, Inc.** *(美国)* | Private ZDR 与开源 TEE（AWS Nitro）硬底线，不达标直返 `400`；提供 `1017-abliterated` 与 `$499/月` Ultra |
 | **Inference.net** | 海外原生 Serverless / ZDR | **Inference.net** *(美国)* | 自建开源算力，原生端点默认 ZDR + 美国本土锁定（`us.api.inference.net`），另供 Cyber 去审查变体 |
-| **APIMaster / SlashModel / BazaarLink** | 新锐多模型聚合网关 | **APIMaster** / **SlashModel** / **BazaarLink** | `APIMaster`（$1 起充+USDT）；`SlashModel`（双协议故障切换）；`BazaarLink`（免绑卡免费层 + `ZDR Key Mode` + 东京节点） |
+| **APIMaster / SlashModel / BazaarLink** | 新锐多模型聚合网关 | **APIMaster** / **SlashModel** / **BazaarLink** *(台湾运营)* | `APIMaster`（$1 起充+USDT）；`SlashModel`（双协议故障切换）；`BazaarLink`（USD/TWD 电子发票 + x402 OKX + 余额 18 个月有效 + `ZDR Key Mode` 禁多模态/fallback） |
+| **Malibu** *(`malibu.tech`)* | 海外隐私/去审查网关 | **Malibu** *(联系 `team@malibu.tech`，`pre-1.0`)* | 双协议（OpenAI/Anthropic，`mp_` Key）；Intel TDX / NVIDIA 硬件 TEE（RFC 9458 EHBP 代理客户端）；日免 `1M`（免绑卡）；Stripe/Base USDC/Tron USDT/x402，**余额永不过期** |
 | **Venice AI / NEAR AI / Refuseless / OpenUncensored** | 去审查 / TEE 推理节点 | **Venice AI / NEAR AI / Refuseless / OpenUncensored** | 专注 `uncensored / abliterated` 解除拒绝权重节点（含 NEAR AI 密码学 TEE 证明与 Venice ZDR） |
 | **TokenMoo / HiAPI / Kado / TokenRouter** | 新锐聚合 / 赞助 / 团队路由 | **`AI CHAMPION LIMITED`** *(TokenMoo)* / **HiAPI** / **Kado** / **TokenRouter** | `TokenMoo`（Model Square 聚合）；`HiAPI`（多模态）；`Kado`（品牌赞助免费层）；`TokenRouter`（订阅制 0% 加价） |
 | **Entrim** | 欧洲自有算力推理云 | **Entrim** *(欧盟斯洛文尼亚)* | 斯洛文尼亚自建硬件直营（非转售），GDPR / DPA 合规且默认内存 ZDR |

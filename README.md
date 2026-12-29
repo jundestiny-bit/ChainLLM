@@ -12,7 +12,7 @@
 
 [![Model](https://img.shields.io/badge/Target%20Model-DeepSeek%20V4.1%20Flash%201214%2F1017-2563eb?style=flat-square)](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/)
 [![Context](https://img.shields.io/badge/Context%20Window-1M%20Tokens-0ea5e9?style=flat-square)](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)
-[![Verified](https://img.shields.io/badge/Partial%20Update-2026--12--28-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜top-10--完整折叠)
+[![Verified](https://img.shields.io/badge/Partial%20Update-2026--12--29-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜top-10--完整折叠)
 [![Live Demo](https://img.shields.io/badge/GitHub%20Pages-交互式成本计算器-f59e0b?style=flat-square)](https://jundestiny-bit.github.io/ChainLLM/)
 [![Uncensored](https://img.shields.io/badge/%F0%9F%94%93%20%E5%8E%BB%E5%AE%A1%E6%9F%A5%E4%B8%93%E7%89%88-DS%20Uncensored%20%2F%20Abliterated-d97706?style=flat-square)](#-去审查版uncensored--abliterateddeepseek-v41-flash-节点对照)
 [![License](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](https://github.com/jundestiny-bit/ChainLLM)
@@ -26,7 +26,7 @@
 ---
 
 > [!IMPORTANT]
-> **更新：`2026-12-28 13:37 UTC+8`** · [📝 变更日志](./CHANGELOG.md) · [🛠️ 数据源 `data/*.json`](./scripts/sync_repo.py) · [✨ GLM 5.4](./GLM_5_4.md) · [🔄 迁移追踪](./MIGRATION_1214.md)
+> **更新：`2026-12-29 13:45 UTC+8`** · [📝 变更日志](./CHANGELOG.md) · [🛠️ 数据源 `data/*.json`](./scripts/sync_repo.py) · [✨ GLM 5.4](./GLM_5_4.md) · [🔄 迁移追踪](./MIGRATION_1214.md)
 >
 > - **统一口径**：**1B tokens** = `95M 未命中输入 + 855M 缓存读取 + 50M 输出`（95% 输入 / 5% 输出、90% 缓存命中）。
 > - **版本基准**：以 **`DeepSeek V4.1 Flash 1214/1017`** 为主（官方 `deepseek-flash` 已切 `1214`，同价）；各节点状态见行内标签。
@@ -207,7 +207,7 @@
 | 🆕 **LLM Gateway · Sciforium** *(`1017`)* | `$0.200` / `$0.004` / `$0.800` | **`$62.42`** | **`12-14` 新增**：`api.llmgateway.io/v1`；另上线 **DevPass** 2× 月包（`Lite $29→$58` / `Pro $79→$158` / `Max $179→$358`） | ✅ 声明不训练、不留存正文 | 待核（需登录控制台或未公开披露） |
 | 🆕 **OpenRouter · Together Spot** | `$0.200` / `$0.004` / `$0.800` | **`$62.42`** *(未计充值费)* | [OR 1017 路由](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017)：`Provisional`，需隐私设置允许；与直连分账 | ⚠️ 具体路由 ZDR 待核 | 💳 国际卡(5.5%/最低$0.80) · 🪙 USDC(5%) · 支付宝*(传) · `$5`起充 · 条款365天(实际常不清零) |
 | 🆕 **Entrim** *(`entrim.ai` · 欧盟自建)* | `$0.200` / `$0.005` / `$0.600` *(1214)* | **`$53.28`** *(1017 `$63.28`)* | `✅ 已切1214` · **`12-22` 确认上线 `1214` Beta**（**旧 `1017` 与 `1017 Unc` 已标 `Deprecated`**）；`1214 Uncensored` `$87.05/1B` | ✅ **默认内存 ZDR + 欧盟 GDPR / 可签 DPA**（不存储、不训练） | 待核（需登录控制台或未公开披露） |
-| 🆕 **BazaarLink** *(`bazaarlink.ai` · 东京/ZDR)* | `$0.200` / `$0.030` / `$0.400` *(1017)* | **`$64.65`** *(1214 `$13.53`起)* | `✅ 1017+1214` · `12-24` 补全 `1214` 标准市场（14 上游）：起价 **`$0.05/$0.0015/$0.15` = `$13.53/1B`**（Live `$15.46/1B` / US 锁价 `$94.49/1B`）；`0%` 充值费至 `12/31` | ✅ **支持 `ZDR Key Mode`** + 东京等区域节点避开大陆中转；普通成功请求不存正文 | 💳 国际卡 · 加密/国内支付待核 · **永久有效** |
+| 🆕 **BazaarLink** *(`bazaarlink.ai` · 台湾/ZDR)* | `$0.200` / `$0.030` / `$0.400` *(1017)* | **`$64.65`** *(1214 `$13.53`起)* | `✅ 1017+1214` · `12-29` 核实：`1214` 市场起价 **`$0.05/$0.0015/$0.15` = `$13.53/1B`**；`1017-abl` 已于 `12-20` 退休；`deepseek-flash-free` 实为付费层 | ✅ **支持 `ZDR Key Mode`**（无加价，禁多模态/fallback；无匹配直返 `400/503`） | 💳 台币/USD(电子发票) · 🪙 x402 OKX(收费) · **18 个月有效** *(非永久)* |
 | 🆕 **OpenRouter · Crusoe (27% off)** | `$0.2117` / `$0.00511` / `$0.876` | **`$68.28`** *(未计充值费)* | **`12-14` 新增**：锁定 `1017`（`0.68s` / `186 tok/s` / `99.97%`） | ⚠️ 节点 ZDR 待核 | 💳 国际卡(5.5%/最低$0.80) · 🪙 USDC(5%) · 支付宝*(传) · `$5`起充 · 条款365天(实际常不清零) |
 | 🆕 **OpenRouter · Featherless** | `$0.225` / `$0.006` / `$0.900` | **`$71.51`** *(未计充值费)* | **`12-14` 新增**：锁定 `1017`（`1.44s` / `72 tok/s` / `98.22%`） | ⚠️ 节点 ZDR 待核 | 💳 国际卡(5.5%/最低$0.80) · 🪙 USDC(5%) · 支付宝*(传) · `$5`起充 · 条款365天(实际常不清零) |
 | **Chutes** | `$0.195` / `$0.020` / `$0.780` | `$74.63` | 具体 `1017` 模型详情页报价 | ❌ 该 `1017` 节点明确标示**不是 TEE** | 🪙 Stripe Crypto(25+币种)/TAO · 💳 Stripe卡 · 无大陆支付 · 最低/有效期待核 |
@@ -299,7 +299,7 @@
 | **Refuseless** | `deepseek-v4.1-flash-abliterated` *(-fast)* | `$0.110` / `$0.019` / `$0.380` | **`$45.70`** *(Fast `$55.28`)* | `✅ 1214` · **`12-23` 晚官网直查维持低价**（LiteLLM `$0.14/$0.50` 为陈旧快照）；✅ **强制 ZDR**；另列标准 **`1214 Fast` `$12.37/1B`** / `1017` `$7.54/1B`；支持卡/BTC/ETH/USDT/USDC/XMR |
 | 🆕 **RouterHub** *(`routerhub.si`)* | `1214-uncensored` / `1017` *(重定向 1214)* | `$0.150` / `$0.003` / `$0.600` *(Unc)* | **`$46.82`** *(Abl `$62.65` / 圣诞免费 `$0`)* | `✅ 1214` · ✅ **ZDR**；`1017` 兼容 ID 均已重定向至 `1214`；`ds.routerhub.si/v1` 圣诞前免费开放 `1214-abliterated`（FP8、免注册、1 并发）；**`$5,000` 抽奖 `12-25` 开奖** |
 | 🆕 **NanoGPT (Uncensored)** | `1214-uncensored` *(OU / Sable / Abl)* | `$0.120` / `$0.019` / `$0.450` *(OU)* | **`$50.15`** *(Sable `$58.08` / Abl `$138.03`)* | `✅ 1017+1214` · ✅ `1214 Unc` 标 **ZDR / 不训**（非 TEE）；加密 `$0.10` 起充赠 3% |
-| 🆕 **BazaarLink (Abliterated)** | `1214-abliterated` *(-fast)* / `1017 Wolf` | `$0.140` / `$0.020` / `$0.530` *(1214)* | **`$56.90`** *(Fast `$110.55` / 1017 `$51.00`)* | `✅ 1017+1214` · Key 级 `ZDR Mode`（去审查实测值待核）；指定方式 `0%` 费至 `12-31` |
+| 🆕 **BazaarLink (Abliterated)** | `1214-abliterated` *(浮动价)* | `$0.140` / `$0.022` / `$0.530` | **`$58.61`** *(起价)* | `✅ 1214` · 文本+图像/1M；`1017-abliterated` 已于 **`12-20 10:00` 退休**自动转 `1214`；`ZDR Key Mode` 可选 |
 | 🆕 **Sable** *(`sableapi.com`)* | `deepseek-v4.1-flash-1214-uncensored` | `$0.150` / `$0.010` / `$0.600` | **`$52.80`** | `✅ 1214` · ✅ **ZDR**（交叉印证，无 KYC，卡/加密；月付 `$20–$200`） |
 | 🆕 **LLM Gateway (HeimdaLLM)** | `deepseek-v4.1-flash-1214-uncensored` | `$0.250` / `$0.002` / `$0.650` | **`$57.96`** | `✅ 1214` · **`12-23` 新增**（1M ctx，支持 Batch，超低缓存读 `$0.002/M`） |
 | 🆕 **AnonRouter** *(`anonrouter.ai`)* | `deepseek/deepseek-v4.1-flash-1214-uncensored` | `$0.140` / `$0.022` / `$0.520` *(默认)* | **`$58.11`** *(Silk `$58.75` / Sable `$60.77`)* | `✅ 1214` · ✅ **Private / ZDR**，免邮箱注册；充值费促销 `5%`（最低 `$0.75`） |
@@ -336,7 +336,7 @@
 | **Boundless** | `1017+1214` | `$0.16` / `$0.012` / `$0.48` *(1214)* | **`$49.46`** | `$199/月` 含 `$500` 用量；ZDR 待核 |
 | **Abliterator.ai** | `1214` | `$0.12` / `$0.019` / `$0.45` | **`$50.15`** | Google 登录赠 `$5`，`$5` 起充（卡/USDC） |
 | **CommentLLM** | `1214` | `$0.15` / `$0.024` / `$0.58` *(标准)* | **`$63.77`** | `$10` 起充，网关拦截不计费；ZDR 待核 |
-| **Malibu** | `1214` | `$0.15` / `$0.03` / `$0.56` *(Fast)* | **`$67.90`** | 标含 TEE 路线；日 1M 免费，USDC/x402 |
+| **Malibu** *(`malibu.tech`)* | `1214-uncensored` *(标准)* / `tee` / `fast` | `$0.140` / `$0.024` / `$0.480` *(标准)* | **`$57.82`** *(会员 `$51.06` / TEE `$214.71` / Fast `$224.85`)* | `12-29` 勘误：原 `$67.90` 为旧版 `uncensored`（非 `1214` Fast）；**TEE 档用 Intel TDX/NVIDIA + RFC 9458 EHBP**（ZDR）；日免 `1M`（免绑卡，代表型号 `glm-5.3-flash-unc`）；卡 / Base USDC / Tron USDT / x402 **永不过期** |
 | **UncensuredAI** | `1214` | `$0.20` / `$0.03` / `$0.76` | **`$82.65`** | 亦为 NanoGPT 上游；ZDR 待核 |
 | **Lyber** | `1017+1214` | `$0.30` / `$0.02` / `$1.20` *(1214)* | **`$105.60`** | `$10` 起充，套餐 15–50% off |
 | **Nodecode (Dagon)** | `1214` | `$0.34485` / `$0.009405` / `$1.3794` | **`$109.77`** | Compute Cheap 对比表；待核 |
@@ -478,13 +478,13 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-29 13:45** | ➕ `BazaarLink` / `Malibu` 专题补全与勘误 | ① **`Malibu` (`malibu.tech`) 重大勘误**：原记录 `$67.90` 实为旧版 `deepseek-v4.1-flash-uncensored`（非 `1214` Fast）；补全 **`1214-uncensored`**（**`$57.82/1B`** / 会员 88 折 **`$51.06/1B`**，KBF Verified）、**TEE 飞地**（**`$214.71/1B`**，Intel TDX / NVIDIA + RFC 9458 EHBP）、**Fast**（`$224.85/1B`）、Unlimited `$29/30d`（仅标准 `1214`）、日免 `1M`（免绑卡）及 Stripe/Base USDC/Tron USDT/x402 **永不过期**；② **`BazaarLink` 核实纠偏**：台湾运营（USD/TWD 电子发票）、支持 **x402 (OKX)**（收费）；**余额纠偏为 18 个月有效**（非永久）；`1017-abliterated` 已于 **`12-20 10:00` 退休**自动转 `1214-abl`（`$58.61/1B` 起）；`deepseek-flash-free` 实为**付费聚合层**；补全 `ZDR Key Mode` 限制（禁多模态/fallback）；③ **`GLM 5.4`**：新增 **Malibu 去审查版 `$517.55/1B`**（KBF Verified，1M ctx）与标准版 `$1.35/待核/$4.25`。 |
 | **2026-12-28 13:37** | 🔄 切版日巡检：OG Santa 结束 + Jalapeno 确认 + GLM 5.4 补全 | ① **活动到期与确认**：**OpenGateway Santa `-99%`** 已于 `12-27 23:00` 结束（恢复 `$93.63/1B`），**UltraFast** `14:00`（`15:00 KST`）切 `-40%`（`$112.36/1B`），`Eco` 维持 `$9.36`；**Jalapeno Cloud** 确认截止 **`2027-01-08`**（消除 `1/8` vs `1/9` 冲突，`$46.82/1B`，叠赠 11% 约 `$42.18`）；② **切版与路由**：**Cloudflare Workers AI** **今日 `2026-12-28`** 按计划自动切 `1214`（无延期）；**OpenKodo** 官方 Docs 已列 `1214`；OR `1214:batch` 份额 `Morph 82.3%` / `Sail 17.7%`；③ **GLM 5.4**（见 [GLM_5_4.md](./GLM_5_4.md)）：`OR Thinking Machines` 输出 `$1→$2` 升至 **`$328.00/1B`**、`OR inference.net` 降至 **`$367.95/1B`**、`MixRoute` 补全 **`$575.30/1B`**，新命中 **TryMorse**（TEE/E2EE）与 **IteraCompute**。 |
 | **2026-12-27 10:00** | 🔄 周日巡检：GLM 5.4 MartLLM `$43.53` + Openference 纠偏 + OR `:batch` 反转 | ① **活动到期与纠偏**：**Openference** `XMAS2026` 与 **`1017-Free`（实为 `12-22` 止）**均已结束，仅 **`1214-Free` 维持至 `2027-01-31`**（须 `stream: true`、余额 `≥$1`）；**RouterHub** `$5,000` 转为 **New Year's Raffle**（`2027-01-01` 开奖）；**xPrivo** `-57%` 已达截止日（待复核）；② **价格与路由**：OR `1214:batch` **`Sail` 重回最低 `$12.25/1B`**（`Morph` 升至 `$12.51`）；OR 标准新增 `Pareto $17.13` / `Doubleword $21.46` / `PrimaLabs $22.29`，`Friendli` 降至 `$70.22`；**MartLLM `1214`** 降至 **`$4.39/1B`**（236 卖家）；**UnoRouter `1214`** Tiers 1–2 `$3.72/1B`；③ **迁移与 GLM 5.4**：**Cloudflare Workers AI** **明日 `12-28` 切版**；**UplinkSwitch** 新上线 `1214`（`$132.62`）与 `1214-abl`；**GLM 5.4**（见 [GLM_5_4.md](./GLM_5_4.md)）`MartLLM` 暴降至 **`$43.53/1B`**、`OR Thinking Machines` 降至 **`$278.00/1B`**、`NanoGPT` 上线限时免费去审查 `:free`（US ZDR）。 |
 | **2026-12-26 19:58** | 🔄 费率与额度定向复核 | **OpenScale** [Fast 与 Standard 均滚动 1214](./MIGRATION_1214.md#三分平台追踪明细)，Fast 按量 **`$105.54/1B`**，不含于 Unlimited；**OpenKodo** [新版 Economy 1214 与旧 Eco 分列](./MIGRATION_1214.md#dec26-openkodo)，并发价目页与 FAQ 不一致；**Vercel** [GLM 5.4 Token Pass](./GLM_5_4.md#vercel-pass-glm54) 的 `$75 / $150` 为单用标价额度，不是按量单价。仅定向核对公开目录，不代表账户实测或全榜刷新。 |
 | **2026-12-26 01:19** | 🎄 节后凌晨巡检：Oathbreaker 转永久 + Modelflare 补全 + GLM 5.4 新低 `$86.30` | ① **圣诞到期与政策变更**：**Oathbreaker AI** 未结束，圣诞日免转为**会员永久每日 `~$1` 免费额**（主别名切 `1214`，`-fast` 仍 `1017`）；**Openference** `XMAS2026` 剩最后 ~6.7h（至 `12-26 08:00 UTC+8`，Reddit OP 称 ZDR）；**RouterHub** `$5,000` 抽奖 `12-25` 暂未公布名单；**xPrivo** `-57%` 最后一天；**Freebuff** 新隐私政策（非 ZDR/生物验证）今日 `12-26` 生效；② **补全与新发现**：**Modelflare** 补全缓存读（`award` **`$32.90/1B`** / `stable` **`$56.40/1B`**，非 ZDR，卡/支付宝/微信/加密）；新发现 **FlyRouter**（圣诞限免已止，常规 `1214` 4 折闲时 **`$18.73`** / 高峰 **`$37.45/1B`**）、**Silk Compute via AnonRouter**、**Abliteration.ai**（`large-flash-v2` 切 `1214`）；③ **迁移与 GLM 5.4**：**Cloudflare Workers AI** `1017→1214` **倒计时 2 天（`12-28`）**；**Fortytwo** `1017` 已退役并重定向至 `1214`；**LLMTR** 上线 `TensorX 1214`（`$153.78/1B`）；**GLM 5.4**（见 [GLM_5_4.md](./GLM_5_4.md)）新增全网最低 **MartLLM `$86.30/1B`** 与 **CoralBricks value `$121.39/1B`（ZDR）**、**RouterHub 去审查 `$328.38/1B`**。 |
-| **2026-12-25 10:05** | 🎄 圣诞早间：Openference 限免 + Jalapeno 半价 + OR 洗牌 + GLM 5.4 大降 | ① **圣诞新活动/新站**：**Openference** 码 `XMAS2026` 限免 `1214`（`$0/$0/$0`，`$0` 免充，至 **`12-26 08:00 UTC+8`**，非 ZDR）；**Jalapeno Cloud** `1214` 5 折（`$0.15/待核/$0.60`，至 `2027-01-08`）；**Oathbreaker** 限免进入最后 3~6h（博客 `13:00` vs agents 页 `16:00 UTC+8`）；**RouterHub** `$5,000` 抽奖维持 `12-25` 开奖；② **OpenRouter `1214` 调价与新上游**：`:batch` **`Morph` 反弹至 `$10.83/1B`**（`+27.1%`，`Sail $12.25` 不变）；`:tee` **`Confidential AI`** 份额升至 `53.6%`（`$76.75/1B`）；标准新增 `Alchemy`（`$28.09/1B`）、`StreamLake`（`$37.45`）、`Friendli`（`$78.03`，`316 tps`）及 **`Ornn` 缓存陷阱（`$0.09/M` = `$83.90/1B`）**；`Cloudflare` 缓存免费（`$22.13`）、`Morph` `$21.46`、`Krea` 腰斩至 `$28.41`、`Wafer` `$29.47`、`Makora` `$32.07`；③ **政策补全**：**Modelflare** 确认为 **非 ZDR**（留存日志 7~365d + 72h 失败 JSON）；**GLM 5.4** 同步大更（详见 [GLM_5_4.md](./GLM_5_4.md)）：新增 `CoralBricks` 去审查 **`$173.30/1B`（ZDR）**、`OR Thinking Machines` **`$321.00/1B`**、`NanoGPT` 去审查 **`$328.38/1B`（含图像）**。 |
 
-> 📦 **仅展示最近 5 条**；全部 82 条历史变更记录（含 `2026-11-30 ~ 2026-12-28`）已完整归档至 **[CHANGELOG.md](./CHANGELOG.md)**。
+> 📦 **仅展示最近 5 条**；全部 83 条历史变更记录（含 `2026-11-30 ~ 2026-12-29`）已完整归档至 **[CHANGELOG.md](./CHANGELOG.md)**。
 
 ---
 

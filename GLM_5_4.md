@@ -7,7 +7,7 @@
 [![Model](https://img.shields.io/badge/Target%20Model-Z.ai%20GLM--5.4-7c3aed?style=flat-square)](https://docs.z.ai/guides/overview/pricing)
 [![Context](https://img.shields.io/badge/Context%20Window-1M%20Tokens-0ea5e9?style=flat-square)](https://openrouter.ai/z-ai/glm-5.4)
 [![OpenWeights](https://img.shields.io/badge/Weights-MXFP8%20%E5%BC%80%E6%BA%90%20(12--23)-10b981?style=flat-square)](https://modelscope.cn/collections/ZhipuAI/GLM-54)
-[![Verified](https://img.shields.io/badge/Verified-2026--12--28-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜)
+[![Verified](https://img.shields.io/badge/Verified-2026--12--29-16a34a?style=flat-square)](#-核心价格总表usd-节点分级榜)
 [![Uncensored](https://img.shields.io/badge/%F0%9F%94%93%20%E5%8E%BB%E5%AE%A1%E6%9F%A5%E4%B8%93%E7%89%88-7%E5%AE%B6%20Abliterated-d97706?style=flat-square)](#-去审查版uncensored--abliteratedglm-54-节点对照)
 [![License](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](https://github.com/jundestiny-bit/ChainLLM)
 
@@ -18,7 +18,7 @@
 ---
 
 > [!IMPORTANT]
-> **核查口径与重要背景（全页核实日期：`2026-12-28 13:37 UTC+8`；含 `12-26 晚` Vercel Token Pass 复核）**：
+> **核查口径与重要背景（全页核实日期：`2026-12-29 13:45 UTC+8`；含 `BazaarLink` / `Malibu` 专题补全）**：
 >
 > 1. **模型时间线**：智谱 AI（Z.ai）于 `2026-11-23` 发布首款 Loop Transformer 架构旗舰多模态模型 **GLM-5.4**（754B 总参数 / 40B 激活，78 层中循环执行中间 28 层，1M 上下文，原生支持文本 / 图像 / 视频）；`2026-12-02` 开放官方按量 API；**`2026-12-23` 在 Hugging Face 与 ModelScope 正式开源权重（780GB MXFP8）**。因此，**去审查版（Abliterated / Uncensored）集中于 `2026-12-23 ~ 12-24` 首发上线**。
 > 2. **统一算账公式**：与 [README.md](./README.md) 完全一致，重度 Coding Agent 负载按 **95% 输入 / 5% 输出、输入中 90% 命中缓存**测算，即每 **1B（10 亿）tokens** = `95M 未命中输入 + 855M 缓存读取 + 50M 输出`。缺缓存读公开价的节点标注 `待核`，不强行估算。
@@ -117,7 +117,7 @@
 | **Z.ai 官方国际站** *(基准)* | `$1.40` / `$0.26` / `$4.40` | **`$575.30`** *(基准线)* | `glm-5.4` · 1M ctx / 128K 输出；缓存存储限免；强制思考（默认 `max`）；另售 Coding Plan `$18/月` 起（[docs.z.ai](https://docs.z.ai/guides/overview/pricing)） | ⚠️ 无端到端 ZDR 承诺 | 💳 国际卡 / 待核 |
 | **`OpenRouter · Modal`** *(极速主力)* | `$1.40` / `$0.26` / `$4.40` | **`$575.30`** *(未计 OR 费)* | `z-ai/glm-5.4` · 占 **37.0%** 请求（24h token **54.0%**），**`0.30s / 214 tok/s / 100%`** | 直连有 ZDR，OR 另核 | 同 OpenRouter 账户 |
 | **`OpenRouter · Friendli / Nebius / Crusoe / Bedrock(2) / Z.ai / Inworld / Parasail / PrimaLabs`** | `$1.40` / `$0.26` / `$4.40` | **`$575.30`** *(未计 OR 费)* | Friendli `19.1%` (`0.46s/125 tps`) · Nebius `1.3%` (`1.04s/82 tps`) · Crusoe `1.2%` (`1.44s/86 tps`) · Inworld (`0.56s/107 tps`) | 依各上游条款（Requesty 端 Nebius/Z.ai/Bedrock 标 ZDR） | 同 OpenRouter 账户 |
-| **`BazaarLink`** *(标准版)* | `$1.40` / `$0.26` / `$4.40` | **`$575.30`** | `z-ai/glm-5.4` · 1M ctx，文本+图像（[blog](https://bazaarlink.ai/en/blog/glm-5-4-api-en)） | 支持 Key 级 ZDR Mode | 💳 卡/台币发票 · 指定方式 `0%` 费至 `12/31` |
+| **`BazaarLink`** *(标准版)* | `$1.40` / `$0.26` / `$4.40` | **`$575.30`** | `z-ai/glm-5.4` · 1M ctx，文本+图像（[blog](https://bazaarlink.ai/en/blog/glm-5-4-api-en)） | 支持 Key 级 ZDR Mode（禁多模态） | 💳 台币发票 · 🪙 x402 OKX · **18 个月有效** |
 | **`NanoGPT`** *(Auto)* | `$1.40` / `$0.26` / `$4.40` | **`$575.30`** | `z-ai/glm-5.4` · 默认 `low` reasoning tier，文本+图像+视频（[nano-gpt.com](https://nano-gpt.com/models/text/z-ai/glm-5.4)） | Auto 路由标 ZDR / 不训（随上游核实） | 🪙 加密 `$0.10`起 · 💳 卡 `$1`起 |
 | 🆕 **`Venice AI`** *(FP8)* | `$1.40` / `$0.26` / `$4.40` | **`$575.30`** | `glm-5-4` · 1M 上下文 FP8 隐私推理（[venice.ai](https://docs.venice.ai/models/glm-5-4)） | ✅ 隐私推理 | 预付 / 加密 |
 | 🆕 **`RouterPlex`** *(0% 加价)* | `$1.40` / `$0.26` / `$4.40` | **`$575.30`** | `glm-5.4` · `12-24` 上线，预付 `0%` 手续费（[routerplex](https://routerplex.com/blog/glm-5-4-api-pricing-setup)） | ⚠️ ZDR 待核 | 🪙 200+加密 / 💳 卡 |
@@ -161,7 +161,8 @@
 | **`Silk Compute`**<br>`glm-5.4-abliterated` | `$1.20` / `$0.16` / `$2.20` | **`$360.80`** *(-37.3%)* | `12-26` 确认缓存读 `$0.16/M` 与 **ZDR**；支持图像输入 / 无附加过滤（[博客](https://silkcompute.com/blog/glm-5-4-uncensored)） | ✅ **确认 ZDR** | 待核 |
 | **`RouterHub`** *(ZDR)*<br>`glm-5.4-abliterated` | **`$1.00`** / **`$0.156`** / **`$2.00`** | **`$328.38`** *(-42.9%)* | `12-26` 确认（与 `NanoGPT` 去审查同价，注意区分；[routerhub.si](https://routerhub.si/models/glm-5.4-abliterated)） | ✅ **ZDR** | 预付 |
 | **`RedPill AI`** *(Phala TEE)*<br>`glm-5.4` | `$1.40` / `$0.26` / `$4.40` | **`$575.30`** | `12-26` 新上架，提供 `Z.ai` 与 `Phala Uncensored` TEE 机密虚拟机双线（[redpill.ai](https://redpill.ai/models)） | ✅ **TEE 机密计算** | 预付 |
-| **`BazaarLink`**<br>`z-ai/glm-5.4-abliterated` | **`$1.40`** / `$0.26` / **`$2.90`** | **`$500.30`** *(-13.0%)* | `api.bazaarlink.ai/v1` · **仅文本输入**（不含图像），已测流式/工具/缓存/长输出；输出较标准版 `$4.40` 更低（[blog](https://bazaarlink.ai/en/blog/glm-5-4-abliterated-api-en)） | 支持 Key 级 ZDR Mode（去审查路由待实测） | 💳 卡/台币发票 · 指定方式 **`0%` 费至 `12/31`** |
+| **`BazaarLink`**<br>`z-ai/glm-5.4-abliterated` | **`$1.40`** / `$0.26` / **`$2.90`** | **`$500.30`** *(-13.0%)* | `api.bazaarlink.ai/v1` · **仅文本输入**（不含图像），已测流式/工具/缓存/长输出；输出较标准版 `$4.40` 更低（[blog](https://bazaarlink.ai/en/blog/glm-5-4-abliterated-api-en)） | 支持 Key 级 ZDR Mode（禁多模态） | 💳 台币发票 · 🪙 x402 OKX · **18 个月有效** |
+| 🆕 **`Malibu`** *(KBF Verified)*<br>`glm-5.4-uncensored` | **`$1.72`** / **`$0.23`** / **`$3.15`** | **`$517.55`** *(-10.0%)* | `api.malibu.tech/v1` · 1M ctx（标准版 `$1.35/待核/$4.25`；[malibu.tech](https://malibu.tech/uncensored-glm/)） | ⚠️ 非 TEE（勿传机密内容） | 💳 卡 · 🪙 Base USDC/Tron USDT/x402 · **永久有效** |
 | **`Oathbreaker AI`**<br>`oathbreaker-glm-5.4` | 会员 `$2.25` / `$0.225` / `$3.00`<br>标准 `$3.00` / `$0.30` / `$4.00` | `$556.13` *(会员)*<br>`$741.50` *(标准)* | `oathbreaker.ai/v1` · 1M ctx / **32K 输出**，**支持图像输入**（PNG/JPEG/WebP/GIF），实测 1,021,083 tokens 召回、`0.8s / 96 tok/s`，三协议（[HF Blog](https://huggingface.co/blog/Oathbreaker-AI/uncensored-glm-5-4-api)） | ❌ 非 ZDR（参考主仓既有记录） | 💳 国际卡 / 预付（会员享 75 折） |
 | **`OpenUncensored`**<br>`glm-5.4-uncensored` | `$1.40` / **`$0.26`** / `$4.40` | **`$575.30`** *(基准同价)* | `12-26` 补全缓存读 `$0.26/M`；`128K` 纯文本，免账号预付（[官网](https://openuncensored.com/models/glm-5.4-uncensored)） | 可加 `X-OU-Compliance: zdr` | 💳 卡 / 加密（待核） |
 
@@ -216,6 +217,7 @@
 
 | 时间节点 (UTC+8) | 变更类型 | 变更明细与影响 |
 | :--- | :---: | :--- |
+| **2026-12-29 13:45** | ➕ `Malibu` / `BazaarLink` 补全 | ① 新增 **`Malibu`** 去审查版 **`glm-5.4-uncensored`**（**`$517.55/1B`**，KBF Verified，1M ctx，Stripe/Base USDC/Tron USDT/x402 **永久有效**），标准版 `$1.35/待核/$4.25`；② **`BazaarLink`** 补全台湾运营（USD/TWD 电子发票）、x402 OKX、**余额 18 个月有效**及 `ZDR Key Mode` 限制（禁多模态/fallback）。 |
 | **2026-12-28 13:37** | 🔄 路由与字段补全 | ① **价格与路由变动**：**`OR · Thinking Machines`** 输出 `$1→$2` 升至 **`$328.00/1B`**（`+18.0%`）；**`OR · inference.net`** 降至 **`$367.95/1B`**；**`OR · Friendli`** 15% off 降至 **`$489.01/1B`**（`Nex AGI` 在线率仅 `4.23%` 警示）；**`OR · Modal`** 达 **`332 tok/s`**（`25.8%` 份额）；② **补全与新发现**：**`MixRoute`** 补全缓存读 `$0.26/M`（**`$575.30/1B`**）；新命中 **`TryMorse`**（`$1.40/待核/$4.40`，TEE/E2EE）、**`IteraCompute`**（输入 `$1.26`）与 **`GMI Cloud`** 降价（输入 `$0.980`）；`NanoGPT :free` 待核是否已自动停用。 |
 | **2026-12-27 10:00** | 🔥 破新低 + 字段补全 | ① **价格破新低**：**`MartLLM`**（286 卖家）腰斩 `-49.6%` 至 **`$43.53/1B`**（未计充值费）；**`OR · Thinking Machines`** 输出 `$3→$1` 降至 **`$278.00/1B`**（份额 `25.1%`）；② **新限免与归属查清**：**`NanoGPT`** 上线限时免费去审查 **`z-ai/glm-5.4-uncensored:free`**（US **ZDR**，约 1 天）；查清 `NanoGPT` 与 `RouterHub` **`$328.38`** 为**上下游关系**（Auto 混跑 RouterHub +5% `$344.97` 与 CoralBricks `$172.33`）；③ **待核补全与国内**：补全 **`HiAPI`**（`$540.40/1B`）、**`AnonRouter · Baseten`**（`$586.25/1B` ZDR）、**`RouterPlus`**（Mistral `$472.70` / Nebius `$575.30`）与 **`Koi Compute`** 隐私条款（不存正文，Cantilus Ltd UK）；国内新增 **`七牛云`**（`¥3,870/1B`）与 **`硅基流动`**（`12-25` 上线，单价待核）。 |
 | **2026-12-26 19:58** | 📋 Vercel Token Pass | [GLM 5.4 订阅对照](#vercel-pass-glm54)：`$75 / $150` 为单用月标价等值；不改变按量排名。 |

@@ -2,7 +2,7 @@
   "modelKey": "deepseek",
   "title": "DeepSeek V4.1 Flash 1214/1017",
   "subtitle": "95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省",
-  "updatedAt": "2026-12-28 13:37 UTC+8",
+  "updatedAt": "2026-12-29 13:45 UTC+8",
   "baselineId": "ds-official-usd-peak",
   "unlimitedId": "openscale-unlimited",
   "supportsVersionFilter": true,
@@ -104,6 +104,11 @@
   ],
   "recentChanges": [
     {
+      "date": "2026-12-29 13:45",
+      "tag": "➕ BazaarLink / Malibu 专题补全",
+      "summary": "纠偏 Malibu 原 $67.90 为旧版 uncensored（非 1214 Fast），补全 1214-unc（$57.82 / 会员 $51.06）、TEE 飞地（$214.71，Intel TDX/NVIDIA+EHBP）、Fast（$224.85）、日免 1M、USDC/USDT/x402 永不过期及 Unlimited $29/30d；BazaarLink 纠偏余额有效期 18 个月（非永久）、1017-abl 已于 12-20 退休切至 1214-abl（$58.61 起）、deepseek-flash-free 实为付费层，补齐 x402 OKX 与 ZDR 边界；GLM 5.4 新增 Malibu 去审查版（$517.55/1B，KBF Verified）。"
+    },
+    {
       "date": "2026-12-28 13:37",
       "tag": "🔄 切版日巡检",
       "summary": "OpenGateway Santa -99% 已于 12-27 23:00 结束（恢复 $93.63/1B），UltraFast 14:00 切 -40%（$112.36/1B），Eco 维持 $9.36；Jalapeno 截止日确认 2027-01-08（$46.82/1B，叠赠 11% 约 $42.18）；Cloudflare 今日 12-28 按计划切版；GLM 5.4 OR Thinking Machines 升至 $328.00、OR inference.net 降至 $367.95、MixRoute 补全 $575.30，新发现 TryMorse 与 IteraCompute。"
@@ -122,11 +127,6 @@
       "date": "2026-12-26 01:19",
       "tag": "🎄 节后凌晨巡检",
       "summary": "Oathbreaker 圣诞日免转为会员永久每日 ~$1 免费额（主别名切 1214）；Modelflare 补全缓存读（award $32.90 / stable $56.40/1B，非 ZDR）；新发现 FlyRouter（闲时 $18.73 / 高峰 $37.45/1B）；Cloudflare 1017→1214 倒计时 2 天（12-28）；Fortytwo 1017 已重定向至 1214；Freebuff 新隐私政策今日生效；GLM 5.4 新增 MartLLM $86.30 与 CoralBricks value $121.39/1B。"
-    },
-    {
-      "date": "2026-12-25 10:05",
-      "tag": "🎄 圣诞早间",
-      "summary": "Openference 码 XMAS2026 限免 1214（$0/$0/$0 至 12-26 08:00）；Jalapeno Cloud 1214 半价至 2027-01-08；OR 1214:batch Morph 反弹至 $10.83/1B、:tee Confidential AI 升至 53.6%；Modelflare 确认非 ZDR；GLM 5.4 新增 CoralBricks 去审查 $173.30/1B。"
     }
   ],
   "providers": [
@@ -1968,7 +1968,7 @@
       "zdr": "yes",
       "zdrLabel": "✅ 支持 ZDR Key Mode",
       "url": "https://bazaarlink.ai/",
-      "notes": "12-21更新：上线1214 Abliterated Fast($0.24/$0.90)；1017付费Flash $0.20/$0.03/$0.40；另有0731free(10 RPM)"
+      "notes": "12-29 核实：台湾运营（USD/TWD 电子发票）、x402 OKX；余额 18 个月有效（非永久）；ZDR Key Mode 无加价但禁多模态/fallback；1214 市场起价 $13.53/1B，1017-abl 已于 12-20 退休；deepseek-flash-free 实为付费。"
     },
     {
       "id": "vercel-pareto",
@@ -3640,6 +3640,54 @@
       "faction": "海外聚合网关",
       "entity": "Jalapeno Cloud",
       "supply": "预付中转"
+    },
+    {
+      "id": "malibu-1214-uncensored",
+      "name": "Malibu (1214-uncensored)",
+      "url": "https://malibu.tech/models/deepseek-v4.1-flash-1214-uncensored/",
+      "category": "uncensored",
+      "currency": "USD",
+      "input": 0.14,
+      "cache": 0.024,
+      "output": 0.48,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 非 TEE（另供 TEE 档）",
+      "notes": "12-29 勘误补全：KBF Verified，会员最高 88 折（$51.06/1B）；原 $67.90 为旧版 uncensored；支持卡/Base USDC/Tron USDT/x402 永不过期，日免 1M（免绑卡）。",
+      "faction": "海外隐私/去审查",
+      "entity": "Malibu (malibu.tech)",
+      "supply": "多上游 + EHBP TEE"
+    },
+    {
+      "id": "malibu-1214-uncensored-tee",
+      "name": "Malibu (1214-uncensored-tee)",
+      "url": "https://malibu.tech/models/deepseek-v4.1-flash-1214-uncensored-tee/",
+      "category": "uncensored",
+      "currency": "USD",
+      "input": 0.58,
+      "cache": 0.082,
+      "output": 1.79,
+      "zdr": "yes",
+      "zdrLabel": "✅ 硬件 TEE / ZDR",
+      "notes": "Intel TDX / NVIDIA Confidential Compute，须用 @malibu-ai/sdk proxy（RFC 9458 EHBP）；不参与会员折扣。",
+      "faction": "海外隐私/去审查",
+      "entity": "Malibu (malibu.tech)",
+      "supply": "硬件 TEE 飞地"
+    },
+    {
+      "id": "malibu-1214-uncensored-fast",
+      "name": "Malibu (1214-uncensored-fast)",
+      "url": "https://malibu.tech/uncensored-deepseek/",
+      "category": "uncensored",
+      "currency": "USD",
+      "input": 0.59,
+      "cache": 0.06,
+      "output": 2.35,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 非 TEE",
+      "notes": "Fast 高吞吐去审查路由（$224.85/1B）；不参与会员折扣。",
+      "faction": "海外隐私/去审查",
+      "entity": "Malibu (malibu.tech)",
+      "supply": "Fast 路由"
     }
   ]
 }
