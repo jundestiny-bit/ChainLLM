@@ -2,7 +2,7 @@
   "modelKey": "deepseek",
   "title": "DeepSeek V4.1 Flash 1214/1017",
   "subtitle": "95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省",
-  "updatedAt": "2026-12-29 13:45 UTC+8",
+  "updatedAt": "2026-12-29 13:55 UTC+8",
   "baselineId": "ds-official-usd-peak",
   "unlimitedId": "openscale-unlimited",
   "supportsVersionFilter": true,
@@ -104,6 +104,11 @@
   ],
   "recentChanges": [
     {
+      "date": "2026-12-29 13:55",
+      "tag": "➕ 新增 PAN Network",
+      "summary": "新增 PAN Network（PAN Network Limited, BVI）：上线 deepseek-v4.1-flash-1214 破甲版（错峰 22:00–08:00 $53.59/1B，忙时 $107.19/1B）与 1017-特价（忙时约 $11.26*/1B，缓存读待核）；未上线 GLM 5.4；ZDR/TEE 与实际充值方式待登录核实。"
+    },
+    {
       "date": "2026-12-29 13:45",
       "tag": "➕ BazaarLink / Malibu 专题补全",
       "summary": "纠偏 Malibu 原 $67.90 为旧版 uncensored（非 1214 Fast），补全 1214-unc（$57.82 / 会员 $51.06）、TEE 飞地（$214.71，Intel TDX/NVIDIA+EHBP）、Fast（$224.85）、日免 1M、USDC/USDT/x402 永不过期及 Unlimited $29/30d；BazaarLink 纠偏余额有效期 18 个月（非永久）、1017-abl 已于 12-20 退休切至 1214-abl（$58.61 起）、deepseek-flash-free 实为付费层，补齐 x402 OKX 与 ZDR 边界；GLM 5.4 新增 Malibu 去审查版（$517.55/1B，KBF Verified）。"
@@ -122,11 +127,6 @@
       "date": "2026-12-26 19:58",
       "tag": "🔄 费率与额度定向复核",
       "summary": "OpenScale Fast 已滚动至 1214（$105.54/1B，不含于 Unlimited）；OpenKodo 新 Economy 1214 与旧 Eco 分列、并发公开页口径冲突；Vercel GLM 5.4 Pass 为共享订阅，不计入按量榜。"
-    },
-    {
-      "date": "2026-12-26 01:19",
-      "tag": "🎄 节后凌晨巡检",
-      "summary": "Oathbreaker 圣诞日免转为会员永久每日 ~$1 免费额（主别名切 1214）；Modelflare 补全缓存读（award $32.90 / stable $56.40/1B，非 ZDR）；新发现 FlyRouter（闲时 $18.73 / 高峰 $37.45/1B）；Cloudflare 1017→1214 倒计时 2 天（12-28）；Fortytwo 1017 已重定向至 1214；Freebuff 新隐私政策今日生效；GLM 5.4 新增 MartLLM $86.30 与 CoralBricks value $121.39/1B。"
     }
   ],
   "providers": [
@@ -3688,6 +3688,39 @@
       "faction": "海外隐私/去审查",
       "entity": "Malibu (malibu.tech)",
       "supply": "Fast 路由"
+    },
+    {
+      "id": "pan-network-1214-abl",
+      "name": "PAN Network (1214 · 破甲版 · 错峰/忙时)",
+      "url": "https://pan.network/pricing/deepseek-v4.1-flash-1214",
+      "category": "uncensored",
+      "currency": "USD",
+      "input": 0.11501,
+      "cache": 0.023002,
+      "output": 0.460037,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ ZDR 待核",
+      "notes": "错峰（22:00–08:00 BJT）5 折 $53.59/1B，忙时 $107.19/1B；1M ctx 多模态；BVI 主体，榜单周量极小（DeepSeek 29K），支付/ZDR 需登录控制台核实。",
+      "faction": "海外 Web3/聚合网关",
+      "entity": "PAN Network Limited (BVI)",
+      "supply": "算力路由（无性能指标）"
+    },
+    {
+      "id": "pan-network-1017-special",
+      "name": "PAN Network (1017-特价 · 忙时*)",
+      "url": "https://pan.network/pricing",
+      "category": "tier1",
+      "currency": "USD",
+      "input": 0.03653,
+      "cache": 0.0007,
+      "output": 0.143882,
+      "unverified": true,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ ZDR 待核",
+      "notes": "缓存读 $0.0007 来自搜索摘要（小数位与错峰价待登录核实）；忙时约 $11.26*/1B；未上线 GLM 5.4。",
+      "faction": "海外 Web3/聚合网关",
+      "entity": "PAN Network Limited (BVI)",
+      "supply": "动态定价池"
     }
   ]
 }

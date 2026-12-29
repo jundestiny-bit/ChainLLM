@@ -58,6 +58,7 @@
 | **Inference.net** | 海外原生 Serverless / ZDR | **Inference.net** *(美国)* | 自建开源算力，原生端点默认 ZDR + 美国本土锁定（`us.api.inference.net`），另供 Cyber 去审查变体 |
 | **APIMaster / SlashModel / BazaarLink** | 新锐多模型聚合网关 | **APIMaster** / **SlashModel** / **BazaarLink** *(台湾运营)* | `APIMaster`（$1 起充+USDT）；`SlashModel`（双协议故障切换）；`BazaarLink`（USD/TWD 电子发票 + x402 OKX + 余额 18 个月有效 + `ZDR Key Mode` 禁多模态/fallback） |
 | **Malibu** *(`malibu.tech`)* | 海外隐私/去审查网关 | **Malibu** *(联系 `team@malibu.tech`，`pre-1.0`)* | 双协议（OpenAI/Anthropic，`mp_` Key）；Intel TDX / NVIDIA 硬件 TEE（RFC 9458 EHBP 代理客户端）；日免 `1M`（免绑卡）；Stripe/Base USDC/Tron USDT/x402，**余额永不过期** |
+| **PAN Network** *(`pan.network`)* | 海外 Web3/聚合网关 | **`PAN Network Limited`** *(英属维尔京群岛 BVI)* | 关联 `x402`/`ERC-8004` 支付协议；OpenAI `pan.network/v1` + Anthropic 双协议；榜单周量极小（`57.2M`，DS `29K`）；ZDR/TEE 与实际支付通道需登录控制台核实 |
 | **Venice AI / NEAR AI / Refuseless / OpenUncensored** | 去审查 / TEE 推理节点 | **Venice AI / NEAR AI / Refuseless / OpenUncensored** | 专注 `uncensored / abliterated` 解除拒绝权重节点（含 NEAR AI 密码学 TEE 证明与 Venice ZDR） |
 | **TokenMoo / HiAPI / Kado / TokenRouter** | 新锐聚合 / 赞助 / 团队路由 | **`AI CHAMPION LIMITED`** *(TokenMoo)* / **HiAPI** / **Kado** / **TokenRouter** | `TokenMoo`（Model Square 聚合）；`HiAPI`（多模态）；`Kado`（品牌赞助免费层）；`TokenRouter`（订阅制 0% 加价） |
 | **Entrim** | 欧洲自有算力推理云 | **Entrim** *(欧盟斯洛文尼亚)* | 斯洛文尼亚自建硬件直营（非转售），GDPR / DPA 合规且默认内存 ZDR |

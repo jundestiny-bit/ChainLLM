@@ -144,7 +144,7 @@
 
 </details>
 
-> **未命中说明**：截至 `2026-12-28`，未在 `Together`、`Chutes`、`OpenGateway`、`UnoRouter`、`NagaAI`、`FenrirOne`、`Entrim`、`Straitly`、`Conifer`、`Groq`、`Cerebras`、`SambaNova`、`Featherless`、`Compute Cheap`、`百度千帆`、`华为云 MaaS`、`模力方舟 MoArk` 检索到独立公开的 `glm-5.4` API 报价页（`TryMorse` / `IteraCompute` 已于 `12-28` 命中，`MixRoute` 已补全缓存读价）。
+> **未命中说明**：截至 `2026-12-29`，未在 `Together`、`Chutes`、`OpenGateway`、`UnoRouter`、`NagaAI`、`FenrirOne`、`Entrim`、`Straitly`、`Conifer`、`Groq`、`Cerebras`、`SambaNova`、`Featherless`、`Compute Cheap`、`PAN Network`、`百度千帆`、`华为云 MaaS`、`模力方舟 MoArk` 检索到独立公开的 `glm-5.4` API 报价页（`TryMorse` / `IteraCompute` 已于 `12-28` 命中，`MixRoute` 已补全缓存读价）。
 
 ---
 
