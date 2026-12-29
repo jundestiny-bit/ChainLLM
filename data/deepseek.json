@@ -2,7 +2,7 @@
   "modelKey": "deepseek",
   "title": "DeepSeek V4.1 Flash 1214/1017",
   "subtitle": "95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省",
-  "updatedAt": "2026-12-29 13:55 UTC+8",
+  "updatedAt": "2026-12-29 20:06 UTC+8",
   "baselineId": "ds-official-usd-peak",
   "unlimitedId": "openscale-unlimited",
   "supportsVersionFilter": true,
@@ -103,6 +103,11 @@
     }
   ],
   "recentChanges": [
+    {
+      "date": "2026-12-29 20:06",
+      "tag": "🔄 晚间全量巡检",
+      "summary": "① OR 1214 新增极低价节点 Baidu Qianfan（90% off $4.68/1B，非 ZDR）、Pareto（$17.13）、Doubleword（$21.46）、Hyperbolic（$21.81）；OR 1214:batch Morph 再降至 $9.79/1B；OR 1214:tee 上线 Chutes（$234.81/1B）；② 年末活动均有效（FenrirOne $8.00 / HyperAI $46.81 / OpenCode Go ZDR / SCNet 261214 至 12-31，Jalapeno 至 01-08），OpenGateway UltraFast 存在 -60% vs -40% 页面冲突；③ Cloudflare 1017→1214 无延期公告（按 12-28 计划生效待实测），NEAR AI 双价冲突未消；④ GLM 5.4 MartLLM 反弹至 $59.59/1B（+36.9%），NanoGPT 新增 OBLITERATUS 去审查 FP8（$360.80/1B）。"
+    },
     {
       "date": "2026-12-29 13:55",
       "tag": "➕ 新增 PAN Network",
@@ -834,7 +839,7 @@
       "zdr": "yes",
       "zdrLabel": "✅ ZDR（不存不训）",
       "url": "https://www.fenrirone.ai/gift",
-      "notes": "12-23核实：deepseek-v4.1-flash-eoy-holiday 统一$0.008/1M($8.00/1B)，无订阅，$1起充解锁永久有效，截止2026-12-31 23:59 UTC+7(北京2027-01-01 00:59)"
+      "notes": "12-29 晚复核仍有效：统一 $0.008/$0.008/$0.008 = $8.00/1B，$1 起充解锁、ZDR，活动截止 2026-12-31（结束后按错峰 $46.81/1B）。"
     },
     {
       "id": "saygm-1214",
@@ -3721,6 +3726,101 @@
       "faction": "海外 Web3/聚合网关",
       "entity": "PAN Network Limited (BVI)",
       "supply": "动态定价池"
+    },
+    {
+      "id": "or-baidu-qianfan-1214",
+      "faction": "海外主流聚合商",
+      "entity": "OpenRouter, Inc.",
+      "supply": "Baidu Qianfan (1214 · 90% off)",
+      "name": "OpenRouter · Baidu Qianfan (1214 · 90% off)",
+      "category": "tier1",
+      "currency": "USD",
+      "input": 0.015,
+      "cache": 0.0003,
+      "output": 0.06,
+      "monthlyFee": 0,
+      "isOpenRouter": true,
+      "unverified": false,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 非 ZDR (上游留存)",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "notes": "12-29 晚间快照：90% off 折算 $4.68/1B（未计 OR 5.5% 充值费）；份额 3.0%，1.13s / 128 tok/s / 100.00% 在线率。非 ZDR，涉密源码慎用。"
+    },
+    {
+      "id": "or-pareto-1214",
+      "faction": "海外主流聚合商",
+      "entity": "OpenRouter, Inc.",
+      "supply": "Pareto Inference (1214)",
+      "name": "OpenRouter · Pareto Inference (1214)",
+      "category": "tier1",
+      "currency": "USD",
+      "input": 0.0549,
+      "cache": 0.001098,
+      "output": 0.2196,
+      "monthlyFee": 0,
+      "isOpenRouter": true,
+      "unverified": false,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 节点 ZDR 待核",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "notes": "12-29 晚间快照：折算 $17.13/1B（未计 OR 5.5% 充值费）；份额 1.1%，0.67s / 126 tok/s / 100.00% 在线率。"
+    },
+    {
+      "id": "or-doubleword-1214",
+      "faction": "海外主流聚合商",
+      "entity": "OpenRouter, Inc.",
+      "supply": "Doubleword (1214 低价档)",
+      "name": "OpenRouter · Doubleword (1214 低价档)",
+      "category": "tier2",
+      "currency": "USD",
+      "input": 0.05,
+      "cache": 0.002,
+      "output": 0.3,
+      "monthlyFee": 0,
+      "isOpenRouter": true,
+      "unverified": false,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 节点 ZDR 待核",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "notes": "12-29 晚间快照：折算 $21.46/1B（未计 OR 5.5% 充值费）；份额 5.3%，0.55s / 192 tok/s / 99.94% 在线率。"
+    },
+    {
+      "id": "or-hyperbolic-1214",
+      "faction": "海外主流聚合商",
+      "entity": "OpenRouter, Inc.",
+      "supply": "Hyperbolic (1214)",
+      "name": "OpenRouter · Hyperbolic (1214)",
+      "category": "tier2",
+      "currency": "USD",
+      "input": 0.069878,
+      "cache": 0.001398,
+      "output": 0.27951,
+      "monthlyFee": 0,
+      "isOpenRouter": true,
+      "unverified": false,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 节点 ZDR 待核",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "notes": "12-29 晚间快照：折算 $21.81/1B（未计 OR 5.5% 充值费）；份额 2.5%，0.91s / 146 tok/s / 99.88% 在线率。"
+    },
+    {
+      "id": "or-chutes-1214-tee",
+      "faction": "海外主流聚合商",
+      "entity": "OpenRouter, Inc.",
+      "supply": "Chutes (1214:tee)",
+      "name": "OpenRouter · Chutes (1214:tee)",
+      "category": "tier3",
+      "currency": "USD",
+      "input": 0.65,
+      "cache": 0.0065,
+      "output": 3.35,
+      "monthlyFee": 0,
+      "isOpenRouter": true,
+      "unverified": false,
+      "zdr": "yes",
+      "zdrLabel": "✅ TEE 机密计算",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee",
+      "notes": "12-29 晚间核实：OR :tee 端点已上线 Chutes，折算 $234.81/1B（份额 0.3%，1.21s / 102 tok/s / 98.59%），远高于 Confidential AI ($76.75) 与 Tinfoil ($138.05)。"
     }
   ]
 }

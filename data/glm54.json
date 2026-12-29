@@ -2,7 +2,7 @@
   "modelKey": "glm54",
   "title": "Z.ai GLM 5.4 (754B / 40B 激活)",
   "subtitle": "95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省",
-  "updatedAt": "2026-12-29 13:45 UTC+8",
+  "updatedAt": "2026-12-29 20:06 UTC+8",
   "baselineId": "glm-zai-official",
   "unlimitedId": null,
   "supportsVersionFilter": false,
@@ -37,7 +37,7 @@
   "chartItems": [
     {
       "id": "glm-martllm",
-      "label": "MartLLM (286卖家最低)",
+      "label": "MartLLM (240卖家最低)",
       "barStyle": "emerald",
       "badge": null
     },
@@ -103,6 +103,11 @@
     }
   ],
   "recentChanges": [
+    {
+      "date": "2026-12-29 20:06",
+      "tag": "🔄 晚间增量：MartLLM 反弹 + OBLITERATUS",
+      "summary": "MartLLM 最低价由 $43.53 反弹 +36.9% 至 $59.59/1B（286→240 卖家）；新增 NanoGPT OBLITERATUS/GLM-5.4-OBLITERATED 去审查 FP8（$360.80/1B）与 OR PrimaLabs（$398.30/1B）；NanoGPT :free 仍挂 Free（临期随时结束）；Thinking Machines $328 / inference.net $367.95 / MixRoute $575.30 均无变动。"
+    },
     {
       "date": "2026-12-29 13:45",
       "tag": "➕ Malibu / BazaarLink 补全",
@@ -576,19 +581,19 @@
     },
     {
       "id": "glm-martllm",
-      "name": "MartLLM (286 卖家最低)",
+      "name": "MartLLM (240 卖家最低)",
       "url": "https://martllm.com/models/z-ai/glm-5.4",
       "category": "tier1",
       "currency": "USD",
-      "input": 0.0996,
-      "cache": 0.0185,
-      "output": 0.3651,
+      "input": 0.1418,
+      "cache": 0.0263,
+      "output": 0.4727,
       "zdr": "caution",
       "zdrLabel": "⚠️ 待核",
-      "notes": "12-27 腰斩至 $43.53/1B（-49.6%，127→286 卖家；7日均付 $0.1794/待核/$0.6577）；未计充值费 5.5%+$0.50（最低 1.9%+$0.50）。",
+      "notes": "12-29 晚反弹 +36.9%：$43.53→$59.59/1B（286→240 卖家；7 日均付 $0.1931/待核/$0.6436）；未计充值费 5.5%+$0.50（最低 1.9%+$0.50）。",
       "faction": "纯海外（美国）",
       "entity": "MartLLM, Inc.",
-      "supply": "286 卖家实时竞价"
+      "supply": "240 卖家实时竞价"
     },
     {
       "id": "glm-coralbricks-value",
@@ -745,7 +750,7 @@
       "output": 0.0,
       "zdr": "yes",
       "zdrLabel": "✅ US ZDR",
-      "notes": "12-26 起约限免 1 天（到期自动停用）；12-28 无法直抓实时页，当前状态待核。",
+      "notes": "12-29 晚复核仍挂 Free（MXFP4），仅限 US ZDR；官方 Updates 标注自 12-26 起约限免 1 天，随时可能结束。",
       "faction": "海外商业实体",
       "entity": "NanoGPT LLC",
       "supply": "US ZDR 限免"
@@ -862,6 +867,39 @@
       "faction": "海外隐私/去审查",
       "entity": "Malibu (malibu.tech)",
       "supply": "多上游去审查"
+    },
+    {
+      "id": "glm-nanogpt-obliteratus",
+      "name": "NanoGPT · OBLITERATUS (去审查·FP8)",
+      "url": "https://llmpricing.dev/m/zhipuai/glm-5.4-obliterated/",
+      "category": "uncensored",
+      "currency": "USD",
+      "input": 1.2,
+      "cache": 0.16,
+      "output": 2.2,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 待核",
+      "notes": "12-29 晚新增去审查变体：FP8、262K ctx / 131K 输出，支持文本+图像（非 z-ai/glm-5.4-abliterated）。",
+      "faction": "海外商业实体",
+      "entity": "NanoGPT LLC",
+      "supply": "OBLITERATUS FP8"
+    },
+    {
+      "id": "glm-or-primalabs",
+      "name": "OpenRouter · PrimaLabs",
+      "url": "https://openrouter.ai/z-ai/glm-5.4",
+      "category": "tier1",
+      "currency": "USD",
+      "input": 0.8,
+      "cache": 0.26,
+      "output": 2.0,
+      "isOpenRouter": true,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 节点 ZDR 待核",
+      "notes": "12-29 晚新增核实：份额 0.2%，0.91s / 113 tok/s / 100.00% 在线率（未计 OR 5.5% 充值费）。",
+      "faction": "海外主流聚合商",
+      "entity": "OpenRouter, Inc.",
+      "supply": "PrimaLabs"
     }
   ]
 }
