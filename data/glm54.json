@@ -2,7 +2,7 @@
   "modelKey": "glm54",
   "title": "Z.ai GLM 5.4 (754B / 40B 激活)",
   "subtitle": "95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省",
-  "updatedAt": "2026-12-29 20:06 UTC+8",
+  "updatedAt": "2026-12-31 10:35 UTC+8",
   "baselineId": "glm-zai-official",
   "unlimitedId": null,
   "supportsVersionFilter": false,
@@ -103,6 +103,11 @@
     }
   ],
   "recentChanges": [
+    {
+      "date": "2026-12-31 10:35",
+      "tag": "🎊 跨年日：Morph 暴降 + NanoGPT 转付费",
+      "summary": "NanoGPT z-ai/glm-5.4-uncensored 正式转付费 $197.85/1B（ZDR+视觉）；OR Morph 输出 $4.40→$0.90 暴降至 $339.50/1B（Fast 降至 $607.20/1B）；OR 新增 Pearl Research（$426.50/1B）与 River（$460.24/1B）；MartLLM 微降至 $59.05/1B；Thinking Machines 维持 $328.00/1B。"
+    },
     {
       "date": "2026-12-29 20:06",
       "tag": "🔄 晚间增量：MartLLM 反弹 + OBLITERATUS",
@@ -272,12 +277,12 @@
       "category": "tier1",
       "currency": "USD",
       "input": 1.12,
-      "cache": 0.18,
-      "output": 4.4,
+      "cache": 0.22,
+      "output": 0.9,
       "isOpenRouter": true,
       "zdr": "no",
       "zdrLabel": "⚠️ 节点待核",
-      "notes": "0.90s / 137 tok/s / 96.87%；另有 Fast 档 $2.80/$0.36/$8.80（$1,013.80/1B）。",
+      "notes": "12-31 输出暴降 $4.40→$0.90（$480.30→$339.50/1B，份额 13.0%，149 tok/s，99.73%）；Morph Fast 亦降至 $1.60/$0.24/$5.00 = $607.20/1B。",
       "faction": "海外主流聚合商",
       "entity": "OpenRouter, Inc.",
       "supply": "Morph"
@@ -585,12 +590,12 @@
       "url": "https://martllm.com/models/z-ai/glm-5.4",
       "category": "tier1",
       "currency": "USD",
-      "input": 0.1418,
-      "cache": 0.0263,
-      "output": 0.4727,
+      "input": 0.1404,
+      "cache": 0.0261,
+      "output": 0.468,
       "zdr": "caution",
       "zdrLabel": "⚠️ 待核",
-      "notes": "12-29 晚反弹 +36.9%：$43.53→$59.59/1B（286→240 卖家；7 日均付 $0.1931/待核/$0.6436）；未计充值费 5.5%+$0.50（最低 1.9%+$0.50）。",
+      "notes": "12-31 微降至 $59.05/1B（原 $59.59；7 日均付 $0.1825/$0.6084，39,267 req，99.4% 成功率）；未计充值费 5.5%+$0.50。",
       "faction": "纯海外（美国）",
       "entity": "MartLLM, Inc.",
       "supply": "240 卖家实时竞价"
@@ -750,7 +755,7 @@
       "output": 0.0,
       "zdr": "yes",
       "zdrLabel": "✅ US ZDR",
-      "notes": "12-29 晚复核仍挂 Free（MXFP4），仅限 US ZDR；官方 Updates 标注自 12-26 起约限免 1 天，随时可能结束。",
+      "notes": "12-31 复核：NanoGPT 已于 12-28 新增付费版 z-ai/glm-5.4-uncensored（$197.85/1B，ZDR），限免 :free 随时可能结束/已转付费。",
       "faction": "海外商业实体",
       "entity": "NanoGPT LLC",
       "supply": "US ZDR 限免"
@@ -900,6 +905,56 @@
       "faction": "海外主流聚合商",
       "entity": "OpenRouter, Inc.",
       "supply": "PrimaLabs"
+    },
+    {
+      "id": "glm-nanogpt-uncensored-paid",
+      "name": "NanoGPT (去审查·付费 ZDR)",
+      "url": "https://nano-gpt.com/models/text/z-ai/glm-5.4-uncensored",
+      "category": "uncensored",
+      "currency": "USD",
+      "input": 0.4,
+      "cache": 0.07,
+      "output": 2.0,
+      "zdr": "yes",
+      "zdrLabel": "✅ ZDR (不存不训)",
+      "notes": "12-28 新增付费版（由 :free 限免转正）：$0.40/$0.07/$2.00 = $197.85/1B，支持视觉+常开推理，ZDR 不留存不训练。",
+      "faction": "海外商业实体",
+      "entity": "NanoGPT LLC",
+      "supply": "glm-5.4-uncensored"
+    },
+    {
+      "id": "glm-or-pearl-research",
+      "name": "OpenRouter · Pearl Research",
+      "url": "https://openrouter.ai/z-ai/glm-5.4",
+      "category": "tier1",
+      "currency": "USD",
+      "input": 1.08,
+      "cache": 0.18,
+      "output": 3.4,
+      "isOpenRouter": true,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 节点 ZDR 待核",
+      "notes": "12-31 新上榜低价上游：82 tok/s，100% uptime（未计 OR 5.5% 充值费）。",
+      "faction": "海外主流聚合商",
+      "entity": "OpenRouter, Inc.",
+      "supply": "Pearl Research"
+    },
+    {
+      "id": "glm-or-river",
+      "name": "OpenRouter · River",
+      "url": "https://openrouter.ai/z-ai/glm-5.4",
+      "category": "tier1",
+      "currency": "USD",
+      "input": 1.12,
+      "cache": 0.208,
+      "output": 3.52,
+      "isOpenRouter": true,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 节点 ZDR 待核",
+      "notes": "12-31 确认稳定低价上游：124 tok/s，99.40% uptime（未计 OR 5.5% 充值费）。",
+      "faction": "海外主流聚合商",
+      "entity": "OpenRouter, Inc.",
+      "supply": "River"
     }
   ]
 }

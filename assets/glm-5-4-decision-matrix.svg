@@ -42,9 +42,9 @@
     <path d="M31 20 L25 30 H30 L29 39 L36 28 H31 Z" fill="#34d399" />
     <text x="54" y="34" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">极致低价 · 个人测试</text>
     <rect x="292" y="18" width="116" height="22" rx="11" fill="#064e3b" stroke="#10b981" stroke-width="0.9" />
-    <text x="350" y="33" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$59.59–$402.71</text>
+    <text x="350" y="33" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$59.05–$402.71</text>
     <text x="16" y="68" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：MartLLM / Koi Compute</text>
-    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• MartLLM 240 卖家最低 $59.59 (-89.6%，未计充值费)</text>
+    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• MartLLM 240 卖家最低 $59.05 (-89.7%，未计充值费)</text>
     <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Koi Compute $129.80 (113 tok/s · 不存正文)</text>
   </g>
 
@@ -57,8 +57,8 @@
     <text x="54" y="34" fill="#fef3c7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">去审查版 · Abliterated</text>
     <rect x="292" y="18" width="116" height="22" rx="11" fill="#451a03" stroke="#fbbf24" stroke-width="0.9" />
     <text x="350" y="33" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$173.30–$360.80</text>
-    <text x="16" y="68" fill="#fbbf24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：CoralBricks / RouterHub / Refuseless</text>
-    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• CoralBricks $173.30 (ZDR)；RouterHub $328.38 (ZDR)</text>
+    <text x="16" y="68" fill="#fbbf24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：CoralBricks / NanoGPT / RouterHub</text>
+    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• CoralBricks $173.30 (ZDR)；NanoGPT $197.85 (ZDR+视觉)</text>
     <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Refuseless / Silk Compute 均 $360.80 且确认 ZDR</text>
   </g>
 
@@ -87,7 +87,7 @@
     <rect x="292" y="18" width="116" height="22" rx="11" fill="#2e1065" stroke="#a78bfa" stroke-width="0.9" />
     <text x="350" y="33" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$328.00–$575.30</text>
     <text x="16" y="68" fill="#c4b5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：OR Thinking Machines / Modal</text>
-    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Thinking Machines $328.00 (Provisional)；inference.net $368</text>
+    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Thinking Machines $328.00；OR Morph $339.50 (大降)</text>
     <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Modal 占 25.8% (332 tok/s)；避开 Inferact ($885)</text>
   </g>
 

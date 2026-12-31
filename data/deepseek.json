@@ -2,7 +2,7 @@
   "modelKey": "deepseek",
   "title": "DeepSeek V4.1 Flash 1214/1017",
   "subtitle": "95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省",
-  "updatedAt": "2026-12-29 20:06 UTC+8",
+  "updatedAt": "2026-12-31 10:35 UTC+8",
   "baselineId": "ds-official-usd-peak",
   "unlimitedId": "openscale-unlimited",
   "supportsVersionFilter": true,
@@ -103,6 +103,11 @@
     }
   ],
   "recentChanges": [
+    {
+      "date": "2026-12-31 10:35",
+      "tag": "🎊 跨年日巡检",
+      "summary": "① 12-31 到期复核：OpenGateway UltraFast 定于 12-31 09:00 BJT 由 -70% ($56.18) 切至 -40% ($112.36/1B)，Eco 维持 $9.36；OpenCode Go 1214 ZDR 仍标注 valid through Dec 31, 2026（未见 2027-01 续签公告）；BazaarLink 0% 费率横幅仍挂 12/31；FenrirOne / HyperAI (15:00 BJT) / SCNet 261214 均未见延期公告；② OR 1214:batch Morph 涨至 $15.02/1B（Sail 维持 $12.25，份额 54.9%）；AIHubMix 70% off 确认至 2027-01-07 05:00 UTC；③ GLM 5.4（见 GLM_5_4.md）大变动：NanoGPT glm-5.4-uncensored 转付费 $197.85/1B（ZDR），OR Morph 暴降至 $339.50/1B（输出 $4.40→$0.90），OR Pearl Research 新上榜 $426.50/1B，MartLLM 微降至 $59.05/1B。"
+    },
     {
       "date": "2026-12-29 20:06",
       "tag": "🔄 晚间全量巡检",
@@ -839,7 +844,7 @@
       "zdr": "yes",
       "zdrLabel": "✅ ZDR（不存不训）",
       "url": "https://www.fenrirone.ai/gift",
-      "notes": "12-29 晚复核仍有效：统一 $0.008/$0.008/$0.008 = $8.00/1B，$1 起充解锁、ZDR，活动截止 2026-12-31（结束后按错峰 $46.81/1B）。"
+      "notes": "12-31 到期日复核：原定 2026-12-31 23:59 UTC+7（北京 2027-01-01 00:59）截止，未见延期公告；结束后恢复全天错峰 $46.81/1B。"
     },
     {
       "id": "saygm-1214",
@@ -1973,7 +1978,7 @@
       "zdr": "yes",
       "zdrLabel": "✅ 支持 ZDR Key Mode",
       "url": "https://bazaarlink.ai/",
-      "notes": "12-29 核实：台湾运营（USD/TWD 电子发票）、x402 OKX；余额 18 个月有效（非永久）；ZDR Key Mode 无加价但禁多模态/fallback；1214 市场起价 $13.53/1B，1017-abl 已于 12-20 退休；deepseek-flash-free 实为付费。"
+      "notes": "12-29 核实：台湾运营（USD/TWD 电子发票）、x402 OKX；余额 18 个月有效（非永久）；ZDR Key Mode 无加价但禁多模态/fallback；1214 市场起价 $13.53/1B，1017-abl 已于 12-20 退休；deepseek-flash-free 实为付费。 | 12-31 复核：首页仍挂 0% 手续费 through 12/31，未见延期公告。"
     },
     {
       "id": "vercel-pareto",
