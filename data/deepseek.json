@@ -2,7 +2,7 @@
   "modelKey": "deepseek",
   "title": "DeepSeek V4.1 Flash 1214/1017",
   "subtitle": "95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省",
-  "updatedAt": "2026-12-31 10:35 UTC+8",
+  "updatedAt": "2027-01-01 18:15 UTC+8",
   "baselineId": "ds-official-usd-peak",
   "unlimitedId": "openscale-unlimited",
   "supportsVersionFilter": true,
@@ -33,7 +33,7 @@
       "text": "#fecaca"
     }
   ],
-  "chartFooter": "注：FenrirOne 至 2026-12-31；NagaAI 分项低价未必同路由；MartLLM 取挂价；OR 未计 5.5% 充值费；MOAT 含 $10/月费。",
+  "chartFooter": "注：FenrirOne $8 年末礼已过 12-31 截止点（常态 $46.81）；NagaAI 分项低价未必同路由；MartLLM 取挂价；OR 未计 5.5% 充值费；MOAT 含 $10/月费。",
   "chartItems": [
     {
       "id": "fenrirone-holiday",
@@ -103,6 +103,11 @@
     }
   ],
   "recentChanges": [
+    {
+      "date": "2027-01-01 18:15",
+      "tag": "🎆 元旦巡检：到期复核 + 新站补录",
+      "summary": "① 12-31 到期复核：OpenCode Go 1214 ZDR 正式续签至 2027-01-31；OpenGateway UltraFast 切换分时 -40% ($112.36/1B) / 19:00 KST 后 -70% ($56.18/1B)，Eco 维持 $9.36；FenrirOne $8/1B、TokenRouter 充8送2、BazaarLink 0% 费横幅均已过 12-31 截止点（未见延期）；AIHubMix (01-07) / Jalapeno (01-08) / Openference 1214-Free (01-31) 在续，新增腾讯 WorkBuddy 新年礼（1214 日免至 01-14）；② 价格与新站：Refuseless 1214 去审查降至 $39.62/1B（$0.10/$0.013/$0.38）；OR 1214:batch Morph 调至 $13.88/1B（Sail 维持 $12.25）；新增 Cloudflare Subconscious ($68.80 ZDR)、PoYo API ($74.90) 与 Heabsy ($85.70)；③ 迁移进展：Fortytwo 升级 1214（1017 重定向至 01-22 后 404）；OpenKodo Go 关闭新购；火山引擎方舟确认 economy-261214 上线；④ GLM 5.4（见 GLM_5_4.md）：Refuseless 降至 $323.25/1B，OR Morph 缓存降 $0.18 ($305.30/1B)，MartLLM 升至 $72.41/1B（386 卖家），补全 TryMorse ($575.30) 与 IteraCompute ($517.77)，新增 CoralBricks 直连 ($115.06)、Kenari ($229.01)、Engy ($287.65) 与 Fireworks Spot ($287.65)。"
+    },
     {
       "date": "2026-12-31 10:35",
       "tag": "🎊 跨年日巡检",
@@ -602,19 +607,19 @@
       "faction": "韩国企业自托管",
       "entity": "Sionic AI, Inc. (韩国)",
       "supply": "Sionic 低延迟高吞吐调度节点",
-      "name": "OpenGateway · UltraFast (-50% 夜间 / -30% 常规)",
+      "name": "OpenGateway · UltraFast (-70% 夜间 / -40% 日间)",
       "category": "tier2",
       "currency": "USD",
-      "input": 0.15,
-      "cache": 0.003,
-      "output": 0.6,
+      "input": 0.18,
+      "cache": 0.0036,
+      "output": 0.72,
       "monthlyFee": 0,
       "isOpenRouter": false,
       "unverified": false,
       "zdr": "yes",
       "zdrLabel": "🇰🇷 自托管不存正文(称)",
       "url": "https://opengateway.ai/models/deepseek/deepseek-v4.1-flash-ultrafast",
-      "notes": "12-28 14:00 UTC+8 (15:00 KST) 由 -60% ($74.90) 切至 -40% ($112.36/1B)；Santa -99% 已于 12-27 23:00 到期恢复 $93.63。"
+      "notes": "2027-01-01 复核：分时 -40%（$0.36/$0.0072/$1.44 = $112.36/1B）与 19:00 KST（10:00 UTC）后 -70%（$0.18/$0.0036/$0.72 = $56.18/1B）；Eco 维持 $9.36/1B。"
     },
     {
       "id": "moat-offpeak",
@@ -844,7 +849,7 @@
       "zdr": "yes",
       "zdrLabel": "✅ ZDR（不存不训）",
       "url": "https://www.fenrirone.ai/gift",
-      "notes": "12-31 到期日复核：原定 2026-12-31 23:59 UTC+7（北京 2027-01-01 00:59）截止，未见延期公告；结束后恢复全天错峰 $46.81/1B。"
+      "notes": "2027-01-01 复核：原定 2026-12-31 23:59 UTC+7（北京 2027-01-01 00:59）截止，未见 2027 延期公告（预计已恢复全天错峰 $46.81/1B，实扣以控制台为准）。"
     },
     {
       "id": "saygm-1214",
@@ -1795,19 +1800,19 @@
       "faction": "去审查推理节点",
       "entity": "Refuseless",
       "supply": "高吞吐去审查路由，1M+ 上下文",
-      "name": "Refuseless (abliterated)",
+      "name": "Refuseless (1214 abliterated)",
       "category": "uncensored",
       "currency": "USD",
-      "input": 0.11,
-      "cache": 0.019,
+      "input": 0.1,
+      "cache": 0.013,
       "output": 0.38,
       "monthlyFee": 0,
       "isOpenRouter": false,
       "unverified": false,
       "zdr": "yes",
       "zdrLabel": "✅ 强制 ZDR（无 TEE）",
-      "url": "https://refuseless.com/pricing",
-      "notes": "12-23晚官网直查确认维持$0.11/$0.019/$0.38($45.70/1B，LiteLLM $0.14/$0.50为旧快照)；另列标准1214 Fast $12.37/1B / 1017 $7.54/1B；支持卡/多加密含XMR"
+      "url": "https://refuseless.com/models/deepseek-v4.1-flash-abliterated",
+      "notes": "2027-01-01 官网直查降价至 $0.10/$0.013/$0.38（$39.62/1B，FP8，原 $45.70）；LiteLLM $0.14/$0.50 为旧快照；支持卡/多加密含 XMR。"
     },
     {
       "id": "experiential-uncensored",
@@ -1978,7 +1983,7 @@
       "zdr": "yes",
       "zdrLabel": "✅ 支持 ZDR Key Mode",
       "url": "https://bazaarlink.ai/",
-      "notes": "12-29 核实：台湾运营（USD/TWD 电子发票）、x402 OKX；余额 18 个月有效（非永久）；ZDR Key Mode 无加价但禁多模态/fallback；1214 市场起价 $13.53/1B，1017-abl 已于 12-20 退休；deepseek-flash-free 实为付费。 | 12-31 复核：首页仍挂 0% 手续费 through 12/31，未见延期公告。"
+      "notes": "12-29 核实：台湾运营（USD/TWD 电子发票）、x402 OKX；余额 18 个月有效（非永久）；ZDR Key Mode 无加价但禁多模态/fallback；1214 市场起价 $13.53/1B，1017-abl 已于 12-20 退休；deepseek-flash-free 实为付费。 | 2027-01-01 复核：0% 手续费横幅已过 12/31 截止点，未见延期公告。"
     },
     {
       "id": "vercel-pareto",
@@ -3484,7 +3489,7 @@
       "zdr": "caution",
       "zdrLabel": "⚠️ ZDR 须启用，上游另核",
       "url": "https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017/",
-      "notes": "12-21：1017 缓存读未列价；<a href=\"https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1214/\">1214 付费</a>$0.15/$0.003/$0.60=$46.81/1B；⚠️ Top up 8 get 2 free(至12-31 PT)赠券明确排除全部 DS Flash。<a href=\"https://www.tokenrouter.com/docs/global-dpa/\">DPA §7</a>。"
+      "notes": "2027-01-01 复核：Top up 8 get 2 free 已于 2026-12-31 23:59 PT 结束；1017 缓存读未列价；<a href=\"https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1214/\">1214 付费</a>$0.15/$0.003/$0.60=$46.81/1B。<a href=\"https://www.tokenrouter.com/docs/global-dpa/\">DPA §7</a>。"
     },
     {
       "id": "apinex-free",
@@ -3826,6 +3831,63 @@
       "zdrLabel": "✅ TEE 机密计算",
       "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee",
       "notes": "12-29 晚间核实：OR :tee 端点已上线 Chutes，折算 $234.81/1B（份额 0.3%，1.21s / 102 tok/s / 98.59%），远高于 Confidential AI ($76.75) 与 Tinfoil ($138.05)。"
+    },
+    {
+      "id": "cf-subconscious-1214",
+      "faction": "海外云与网关聚合",
+      "entity": "Cloudflare / Subconscious",
+      "supply": "Cloudflare Unified API 第三方 ZDR 上游 (1214)",
+      "name": "Cloudflare · Subconscious (1214 · ZDR)",
+      "category": "tier2",
+      "currency": "USD",
+      "input": 0.21,
+      "cache": 0.0045,
+      "output": 0.9,
+      "monthlyFee": 0,
+      "isOpenRouter": false,
+      "unverified": false,
+      "zdr": "yes",
+      "zdrLabel": "✅ ZDR: Yes",
+      "url": "https://developers.cloudflare.com/ai/models/deepseek/deepseek-v4.1-flash-1214/",
+      "notes": "2027-01-01 新增：Cloudflare 12-31 刷新文档列为第三方 ZDR 上游，$0.21/$0.0045/$0.90（$68.80/1B），低于 Workers AI 原生 $93.63/1B。"
+    },
+    {
+      "id": "poyo-1214",
+      "faction": "海外聚合网关",
+      "entity": "PoYo API (poyo.ai)",
+      "supply": "24/7 固定官方高峰 8 折，双协议兼容",
+      "name": "PoYo API (1214 · 24/7 八折)",
+      "category": "tier2",
+      "currency": "USD",
+      "input": 0.24,
+      "cache": 0.0048,
+      "output": 0.96,
+      "monthlyFee": 0,
+      "isOpenRouter": false,
+      "unverified": false,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ ZDR 未声明",
+      "url": "https://poyo.ai/models/deepseek-v4-1-flash-1214",
+      "notes": "2027-01-01 新增：全天恒定 $74.90/1B（$500 档 +5% / $1,250 档 +10%）；支持 OpenAI + Anthropic 双协议，失败自动退款；ZDR 未声明。"
+    },
+    {
+      "id": "heabsy-1214",
+      "faction": "欧洲推理云/网关",
+      "entity": "FEYA s.r.o. (斯洛伐克 · heabsy.com)",
+      "supply": "1214 按量（$10 起充）与 Heabsy Code $20/月",
+      "name": "Heabsy (1214 · 标准按量)",
+      "category": "tier3",
+      "currency": "USD",
+      "input": 0.3,
+      "cache": 0.009,
+      "output": 0.99,
+      "monthlyFee": 0,
+      "isOpenRouter": false,
+      "unverified": false,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 页面 ZDR 描述冲突",
+      "url": "https://heabsy.com/models/deepseek-v4.1-flash-1214",
+      "notes": "2027-01-01 新增标准 1214 条目（$85.70/1B，最大输出 65,536）；页面同时出现支持与不支持 ZDR 的冲突表述且处理可能离开 EEA，企业用前须核合同。"
     }
   ]
 }

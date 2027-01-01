@@ -69,3 +69,8 @@
 | **HIPS** | 分布式 GPU 推理市场 | [HIPS Payment Group Limited](https://hips.com/legal/terms) *(爱尔兰)* | 受邀团队可用 Certified 池按量推理 |
 | **Inworld** | 海外推理平台 | [Theai, Inc.](https://inworld.ai/credit-terms) | `1017` 固定版本与不带日期的 Flash 分列 |
 | **dl.new** | 编程 Agent 托管服务 | [Directionally Local Inc.](https://dl.new/privacy) *(美国)* | 按缓存、普通输入和输出折算额度，非固定快照按量价 |
+| **PoYo API** *(`poyo.ai`)* | 海外聚合网关 | **PoYo API** *(未披露具体公司主体)* | 24/7 恒定官方高峰 8 折，支持 OpenAI/Anthropic 双协议与失败自动退款，ZDR 未声明 |
+| **Heabsy** *(`heabsy.com`)* | 欧洲推理云/网关 | **FEYA s.r.o.** *(斯洛伐克)* | 提供 `1214` 标准与去审查版（`$10` 起充 / Code `$20/月`）；标准页 ZDR 描述存在冲突且处理可能离开 EEA |
+| **Atlas Cloud** *(`atlascloud.ai`)* | 海外合规推理云 | **Atlas Cloud** | 宣称 SOC 2 与 HIPAA 合规；`12-25` 上线 `1214`（1M 上下文，缓存读价待核） |
+| **Kenari** *(`kenari.id`)* | 区域推理网关 | **Kenari** *(印尼)* | 印尼 IDR 计价折算；GLM 5.4 输入极低但输出偏高 |
+| **IteraCompute** | 海外推理云 | **IteraCompute** *(`iteracompute.com`)* | GLM 5.4 官方 9 折（`$517.77/1B`），提供 3 次免费 Auto 测试 |
