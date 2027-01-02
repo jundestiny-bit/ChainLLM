@@ -2,7 +2,7 @@
   "modelKey": "deepseek",
   "title": "DeepSeek V4.1 Flash 1214/1017",
   "subtitle": "95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省",
-  "updatedAt": "2027-01-01 18:15 UTC+8",
+  "updatedAt": "2027-01-02 10:40 UTC+8",
   "baselineId": "ds-official-usd-peak",
   "unlimitedId": "openscale-unlimited",
   "supportsVersionFilter": true,
@@ -103,6 +103,11 @@
     }
   ],
   "recentChanges": [
+    {
+      "date": "2027-01-02 10:40",
+      "tag": "🔍 01-02 巡检：packet.ai 切 1214 + OG 延至 01-15",
+      "summary": "① 迁移与补全：packet.ai Token Factory 正式上线 deepseek-ai-deepseek-v4-1-flash-1214（24/7 恒定 $0.10/$0.006/$0.50 = $39.63/1B，低于官方错峰）；Atlas Cloud 补全缓存读 $0.006/M（$93.63/1B）；Lyceum Technology 确认 EU 托管 1214（$124.57/1B）；火山引擎方舟标准页已切 261214 首推；② 活动延期与临期：OpenGateway UltraFast -70% ($56.18/1B) 确认延至 2027-01-15 01:00 UTC（之后切 -40% $112.36）；腾讯云 1214 3 折社区追踪器标已结束；RouterHub 新年抽奖名单暂未公布；新增 xKiro 新年免费活动线索；③ GLM 5.4（见 GLM_5_4.md）：OR Morph 确认稳于 $305.30/1B（100% 在线），PrimaLabs 份额升至 9.1%，补全 EmpirioLabs ($609.50) 与腾讯云 ap-guangzhou ($537.79) 缓存读，新增 Lyceum ($609.50)、SCX.ai ($575.30) 与 Ollama Cloud ($575.30)；ZCode 100M 免费 GLM-5.4 进入最后 48h（01-04 01:00 UTC 止）。"
+    },
     {
       "date": "2027-01-01 18:15",
       "tag": "🎆 元旦巡检：到期复核 + 新站补录",
@@ -607,7 +612,7 @@
       "faction": "韩国企业自托管",
       "entity": "Sionic AI, Inc. (韩国)",
       "supply": "Sionic 低延迟高吞吐调度节点",
-      "name": "OpenGateway · UltraFast (-70% 夜间 / -40% 日间)",
+      "name": "OpenGateway · UltraFast (-70% 至 01-15)",
       "category": "tier2",
       "currency": "USD",
       "input": 0.18,
@@ -619,7 +624,7 @@
       "zdr": "yes",
       "zdrLabel": "🇰🇷 自托管不存正文(称)",
       "url": "https://opengateway.ai/models/deepseek/deepseek-v4.1-flash-ultrafast",
-      "notes": "2027-01-01 复核：分时 -40%（$0.36/$0.0072/$1.44 = $112.36/1B）与 19:00 KST（10:00 UTC）后 -70%（$0.18/$0.0036/$0.72 = $56.18/1B）；Eco 维持 $9.36/1B。"
+      "notes": "2027-01-02 复核：官网确认 -70% NOW（$0.18/$0.0036/$0.72 = $56.18/1B）延续至 2027-01-15 01:00 UTC（10:00 KST / 北京 09:00），之后切至 -40%（$112.36/1B）；Eco 维持 $9.36/1B。"
     },
     {
       "id": "moat-offpeak",
@@ -3888,6 +3893,63 @@
       "zdrLabel": "⚠️ 页面 ZDR 描述冲突",
       "url": "https://heabsy.com/models/deepseek-v4.1-flash-1214",
       "notes": "2027-01-01 新增标准 1214 条目（$85.70/1B，最大输出 65,536）；页面同时出现支持与不支持 ZDR 的冲突表述且处理可能离开 EEA，企业用前须核合同。"
+    },
+    {
+      "id": "packet-ai-1214",
+      "faction": "海外 Serverless GPU 云",
+      "entity": "packet.ai (hosted.ai 架构)",
+      "supply": "Token Factory 24/7 恒定单价（无峰谷）",
+      "name": "packet.ai Token Factory (1214 · 恒定低价)",
+      "category": "tier2",
+      "currency": "USD",
+      "input": 0.1,
+      "cache": 0.006,
+      "output": 0.5,
+      "monthlyFee": 0,
+      "isOpenRouter": false,
+      "unverified": false,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ ZDR 待核",
+      "url": "https://packet.ai/deepseek-v4-1-flash-api",
+      "notes": "2027-01-02 确认上线 deepseek-ai-deepseek-v4-1-flash-1214（1M/384K，纯文本，api.packet.ai/v1）：24/7 恒定 $0.10/$0.006/$0.50 = $39.63/1B，低于 DeepSeek 官方错峰 $46.82。"
+    },
+    {
+      "id": "atlas-cloud-1214",
+      "faction": "海外合规推理云",
+      "entity": "Atlas Cloud (atlascloud.ai)",
+      "supply": "无月费无最低消费按量推理（SOC 2 / HIPAA）",
+      "name": "Atlas Cloud (1214 · SOC 2/HIPAA)",
+      "category": "tier3",
+      "currency": "USD",
+      "input": 0.3,
+      "cache": 0.006,
+      "output": 1.2,
+      "monthlyFee": 0,
+      "isOpenRouter": false,
+      "unverified": false,
+      "zdr": "yes",
+      "zdrLabel": "✅ SOC 2 & HIPAA 合规",
+      "url": "https://www.atlascloud.ai/pricing/models",
+      "notes": "2027-01-02 补全缓存读 $0.006/M（$93.63/1B，deepseek-ai/deepseek-v4.1-flash-1214，1M ctx）；纯按量无订阅无最低消费。"
+    },
+    {
+      "id": "lyceum-1214",
+      "faction": "欧洲推理云",
+      "entity": "Lyceum Technology (EU)",
+      "supply": "EU-hosted 直连 1214（api.lyceum.technology/openai/v1）",
+      "name": "Lyceum Technology (1214 · EU 托管)",
+      "category": "tier3",
+      "currency": "USD",
+      "input": 0.33,
+      "cache": 0.033,
+      "output": 1.3,
+      "monthlyFee": 0,
+      "isOpenRouter": false,
+      "unverified": false,
+      "zdr": "caution",
+      "zdrLabel": "🇪🇺 EU 托管（ZDR 待核）",
+      "url": "https://lyceum.technology/models/deepseek/deepseek-v4.1-flash-1214/",
+      "notes": "2027-01-02 确认直连 deepseek/deepseek-v4.1-flash-1214（$124.57/1B，与 1017 同价，1M/131K，文本+图像，01-01 实测 281ms / 86 tok/s）。"
     }
   ]
 }

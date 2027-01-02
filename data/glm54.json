@@ -2,7 +2,7 @@
   "modelKey": "glm54",
   "title": "Z.ai GLM 5.4 (754B / 40B 激活)",
   "subtitle": "95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省",
-  "updatedAt": "2027-01-01 18:15 UTC+8",
+  "updatedAt": "2027-01-02 10:40 UTC+8",
   "baselineId": "glm-zai-official",
   "unlimitedId": null,
   "supportsVersionFilter": false,
@@ -103,6 +103,11 @@
     }
   ],
   "recentChanges": [
+    {
+      "date": "2027-01-02 10:40",
+      "tag": "🔍 01-02 巡检：OR Morph 稳于 $305 + 5 家 LiteLLM 补齐",
+      "summary": "OpenRouter 实测确认 Morph 维持 $1.12/$0.18/$0.90（$305.30/1B，100% 在线），PrimaLabs 份额升至 9.1%（$325.62/1B），Alibaba Cloud Int. 在线率恢复 100%，~z-ai/glm-latest:free 命中 5.4 占 22.2%（01-07 退休）；补全 EmpirioLabs AI ($609.50) 与腾讯云 ap-guangzhou ($537.79) 缓存读；新增 Lyceum ($609.50)、SCX.ai ($575.30) 与 Ollama Cloud ($575.30)；ZCode 100M 免费 GLM-5.4 进入临期（01-04 01:00 UTC 止）。"
+    },
     {
       "date": "2027-01-01 18:15",
       "tag": "🎆 元旦巡检：Refuseless/Morph 降价 + 新站补全",
@@ -287,7 +292,7 @@
       "isOpenRouter": true,
       "zdr": "no",
       "zdrLabel": "⚠️ 节点待核",
-      "notes": "2027-01-01 复核：缓存读降至 $0.18/M（$305.30/1B，0.46s / 149 tok/s / 99.87%）；注 DeepInfra 12-30 快照曾列输出 $3.50，实付以结账为准；Morph Fast $607.20/1B。",
+      "notes": "2027-01-02 复核确认维持 $1.12/$0.18/$0.90（$305.30/1B，0.44s / 166 tok/s / 100.00% 在线，份额 2.3%）；Morph Fast $607.20/1B（203 tok/s）。",
       "faction": "海外主流聚合商",
       "entity": "OpenRouter, Inc.",
       "supply": "Morph"
@@ -584,7 +589,7 @@
       "isOpenRouter": true,
       "zdr": "no",
       "zdrLabel": "⚠️ 共享限流池",
-      "notes": "自动路由至 Z.ai 最新模型：2027-01-01 约 22.1% 命中 GLM 5.4、77.9% 为 GLM 5.3；计划于 2027-01-07 退休。",
+      "notes": "自动路由至 Z.ai 最新模型：2027-01-02 约 22.2% 命中 GLM 5.4、77.8% 为 GLM 5.3；计划于 2027-01-07 退休。",
       "faction": "海外主流聚合商",
       "entity": "OpenRouter, Inc.",
       "supply": "免费共享池"
@@ -906,7 +911,7 @@
       "isOpenRouter": true,
       "zdr": "caution",
       "zdrLabel": "⚠️ 节点 ZDR 待核",
-      "notes": "2027-01-01 降至 $325.62/1B（原 $398.30；份额 1.0%，0.74s / 111 tok/s / 100.00% 在线率，未计 OR 5.5% 充值费）。",
+      "notes": "2027-01-02 复核维持 $325.62/1B，份额由 1.0% 大升至 9.1%（0.75s / 73 tok/s / 100.00% 在线，未计 OR 5.5% 充值费）。",
       "faction": "海外主流聚合商",
       "entity": "OpenRouter, Inc.",
       "supply": "PrimaLabs"
@@ -1136,6 +1141,86 @@
       "faction": "海外多模型统一路由",
       "entity": "OrcaRouter",
       "supply": "安全研究去审查"
+    },
+    {
+      "id": "glm-tencent-tokenhub",
+      "name": "腾讯云 TokenHub (ap-guangzhou · 折算 USD)",
+      "url": "https://models.litellm.ai/models/glm-5.4",
+      "category": "tier1",
+      "currency": "USD",
+      "input": 1.112,
+      "cache": 0.2779,
+      "output": 3.891,
+      "zdr": "caution",
+      "zdrLabel": "🇨🇳 腾讯云规则",
+      "notes": "2027-01-02 经 LiteLLM 补全缓存读 $0.2779/M（$537.79/1B，tencent/ap-guangzhou/glm-5.4，1M ctx）；国际通用 ID 为 $575.30/1B。",
+      "faction": "国内云大厂",
+      "entity": "腾讯云计算（北京）有限责任公司",
+      "supply": "广州节点直连"
+    },
+    {
+      "id": "glm-scx-ai",
+      "name": "SCX.ai (LiteLLM 目录)",
+      "url": "https://models.litellm.ai/models/glm-5.4",
+      "category": "tier2",
+      "currency": "USD",
+      "input": 1.4,
+      "cache": 0.26,
+      "output": 4.4,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 待核",
+      "notes": "2027-01-02 新增：LiteLLM 01-01 核验目录收录 scx-ai/GLM-5.4（$575.30/1B，1M ctx）。",
+      "faction": "海外推理云",
+      "entity": "SCX.ai",
+      "supply": "按量推理"
+    },
+    {
+      "id": "glm-ollama-cloud",
+      "name": "Ollama Cloud (glm-5.4:cloud)",
+      "url": "https://models.litellm.ai/models/glm-5.4",
+      "category": "tier2",
+      "currency": "USD",
+      "input": 1.4,
+      "cache": 0.26,
+      "output": 4.4,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 待核",
+      "notes": "2027-01-02 新增：LiteLLM 01-01 核验目录收录 ollama/glm-5.4:cloud（$575.30/1B，1M ctx）。",
+      "faction": "海外推理云",
+      "entity": "Ollama",
+      "supply": "Ollama Cloud"
+    },
+    {
+      "id": "glm-empiriolabs",
+      "name": "EmpirioLabs AI (缓存读补全)",
+      "url": "https://models.litellm.ai/models/glm-5.4",
+      "category": "tier3",
+      "currency": "USD",
+      "input": 1.4,
+      "cache": 0.3,
+      "output": 4.4,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ 待核",
+      "notes": "2027-01-02 补全缓存读 $0.30/M（$609.50/1B，empiriolabs/glm-5-4，1M ctx）。",
+      "faction": "海外推理云",
+      "entity": "EmpirioLabs AI",
+      "supply": "按量推理"
+    },
+    {
+      "id": "glm-lyceum",
+      "name": "Lyceum Technology (EU 托管)",
+      "url": "https://models.litellm.ai/models/glm-5.4",
+      "category": "tier3",
+      "currency": "USD",
+      "input": 1.4,
+      "cache": 0.3,
+      "output": 4.4,
+      "zdr": "caution",
+      "zdrLabel": "🇪🇺 EU 托管（ZDR 待核）",
+      "notes": "2027-01-02 新增：LiteLLM 01-01 核验目录收录 lyceum/z-ai/glm-5.4（$609.50/1B，缓存读 $0.30/M 略高于官方）。",
+      "faction": "欧洲推理云",
+      "entity": "Lyceum Technology (EU)",
+      "supply": "EU 托管按量"
     }
   ]
 }

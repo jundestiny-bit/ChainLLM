@@ -74,3 +74,5 @@
 | **Atlas Cloud** *(`atlascloud.ai`)* | 海外合规推理云 | **Atlas Cloud** | 宣称 SOC 2 与 HIPAA 合规；`12-25` 上线 `1214`（1M 上下文，缓存读价待核） |
 | **Kenari** *(`kenari.id`)* | 区域推理网关 | **Kenari** *(印尼)* | 印尼 IDR 计价折算；GLM 5.4 输入极低但输出偏高 |
 | **IteraCompute** | 海外推理云 | **IteraCompute** *(`iteracompute.com`)* | GLM 5.4 官方 9 折（`$517.77/1B`），提供 3 次免费 Auto 测试 |
+| **Lyceum Technology** | 欧洲推理云 | **Lyceum Technology** *(EU-hosted)* | EU 托管按量推理，支持 DeepSeek `1214`（`$124.57/1B`）与 GLM 5.4（`$609.50/1B`） |
+| **xKiro** *(`xkiro.com`)* | 海外聚合/IDE 平台 | **xKiro** | 提供 `DeepSeek V4.1 Flash 1214` 与 2027 新年 GLM/MiniMax/Qwen/Kimi 免费活动（待核完整按量价目） |
