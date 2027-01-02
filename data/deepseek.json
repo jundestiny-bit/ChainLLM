@@ -2,7 +2,7 @@
   "modelKey": "deepseek",
   "title": "DeepSeek V4.1 Flash 1214/1017",
   "subtitle": "95% 输入 / 5% 输出 · 90% 缓存命中 · 越低越省",
-  "updatedAt": "2027-01-02 10:40 UTC+8",
+  "updatedAt": "2027-01-02 19:00 UTC+8",
   "baselineId": "ds-official-usd-peak",
   "unlimitedId": "openscale-unlimited",
   "supportsVersionFilter": true,
@@ -36,10 +36,9 @@
   "chartFooter": "注：FenrirOne $8 年末礼已过 12-31 截止点（常态 $46.81）；NagaAI 分项低价未必同路由；MartLLM 取挂价；OR 未计 5.5% 充值费；MOAT 含 $10/月费。",
   "chartItems": [
     {
-      "id": "fenrirone-holiday",
-      "label": "FenrirOne (年末礼·ZDR)",
-      "barStyle": "emerald",
-      "badge": null
+      "id": "refuseless-1214-fast",
+      "label": "Refuseless (1214 Fast·ZDR)",
+      "barStyle": "emerald"
     },
     {
       "id": "og-eco-le256",
@@ -167,7 +166,7 @@
       "zdr": "caution",
       "zdrLabel": "⚠️ 端到端 ZDR 未保证",
       "url": "https://martllm.com/models/deepseek/deepseek-v4.1-flash-1017",
-      "notes": "12-16 复核：1017 型号页注明 12-15 的最低挂价；12-18 标题输入下探至 $0.00614/M（实时波动）。市场页和卖家报价可不同，未计充值费；不保证成交或 ZDR。"
+      "notes": "2027-01-02 19:00 汇总补全：1017 地板 $0.0266/$0.000532/$0.1063（$8.30/1B，526 卖家，01-01 快照）；1214 地板升至 $0.0329/$0.000658/$0.1315（$10.26/1B，602 卖家，周涨 +29%）。本行保留 12-15 型号页快照基准（$11.24/1B），未计 5.5%+$0.50 充值费，不保证 ZDR。"
     },
     {
       "id": "og-eco-le256",
@@ -262,7 +261,7 @@
       "zdr": "caution",
       "zdrLabel": "⚠️ 端到端 ZDR 未核实",
       "url": "https://naga.ac/models/deepseek/deepseek-v4.1-flash-1017",
-      "notes": "12-16 复核：分项最低价相加，三项不一定同路由；输入 / 缓存 / 输出各自高至 $0.104 / $0.104 / $0.348。12-18 复核 1214 分项最低价升至 $0.0375/$0.0008/$0.15（约 $11.75/1B，输出区间至 $0.54）。"
+      "notes": "2027-01-02 19:00 复核：1214 分项最低价大降至 $0.0181/$0.0007/$0.11（$7.82/1B，较前 $11.75 降 33.4%，99.58% 3d 在线，127 tok/s）；1017 最低 $0.01/$0.0005/$0.10（$6.38/1B）。本行保留 12-16 1017 基准估算（$9.50/1B）。"
     },
     {
       "id": "og-eco-gt256",
@@ -841,20 +840,20 @@
       "id": "fenrirone-holiday",
       "faction": "海外低价促销网关",
       "entity": "FenrirOne (app.fenrirone.ai)",
-      "supply": "年末特惠统一价（延长至 2026-12-31，常态 $46.82/1B）",
-      "name": "FenrirOne · Year-End Holiday (1214 至 12-31)",
-      "category": "tier1",
+      "supply": "年末礼已到期，恢复 24/7 错峰标价（$46.82/1B）",
+      "name": "FenrirOne (1214 · 24/7 错峰恢复价)",
+      "category": "tier2",
       "currency": "USD",
-      "input": 0.008,
-      "cache": 0.008,
-      "output": 0.008,
+      "input": 0.15,
+      "cache": 0.003,
+      "output": 0.6,
       "monthlyFee": 0,
       "isOpenRouter": false,
       "unverified": false,
       "zdr": "yes",
       "zdrLabel": "✅ ZDR（不存不训）",
       "url": "https://www.fenrirone.ai/gift",
-      "notes": "2027-01-01 复核：原定 2026-12-31 23:59 UTC+7（北京 2027-01-01 00:59）截止，未见 2027 延期公告（预计已恢复全天错峰 $46.81/1B，实扣以控制台为准）。"
+      "notes": "2027-01-02 19:00 复核：$8/1B 年末礼已于 2026-12-31 到期，/gift FAQ 明确余额保留并回落至 24/7 错峰标价 $0.15/$0.003/$0.60（$46.82/1B）；/gift 页仍残留过期 4 days left 倒计时。"
     },
     {
       "id": "saygm-1214",
@@ -3656,7 +3655,7 @@
       "output": 0.6,
       "zdr": "caution",
       "zdrLabel": "⚠️ 待核",
-      "notes": "12-28 确认截止 2027-01-08（消除 1/8 vs 1/9 冲突）；叠充值赠 11% 等效约 $42.18/1B。",
+      "notes": "2027-01-02 19:00 复核：1214 5折（$46.82/1B，叠 +11% 约 $42.18/1B）至 2027-01-08（首页模型卡标 until 1/9）；首页新增 From Jan 1: Extra 10% bonus on top-up, up to 30% total! 新年横幅。",
       "faction": "海外聚合网关",
       "entity": "Jalapeno Cloud",
       "supply": "预付中转"
@@ -3746,20 +3745,20 @@
       "id": "or-baidu-qianfan-1214",
       "faction": "海外主流聚合商",
       "entity": "OpenRouter, Inc.",
-      "supply": "Baidu Qianfan (1214 · 90% off)",
-      "name": "OpenRouter · Baidu Qianfan (1214 · 90% off)",
-      "category": "tier1",
+      "supply": "Baidu Qianfan (1214 · 50% off)",
+      "name": "OpenRouter · Baidu Qianfan (1214 · 50% off)",
+      "category": "tier2",
       "currency": "USD",
-      "input": 0.015,
-      "cache": 0.0003,
-      "output": 0.06,
+      "input": 0.075,
+      "cache": 0.0015,
+      "output": 0.3,
       "monthlyFee": 0,
       "isOpenRouter": true,
       "unverified": false,
       "zdr": "caution",
       "zdrLabel": "⚠️ 非 ZDR (上游留存)",
       "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "notes": "12-29 晚间快照：90% off 折算 $4.68/1B（未计 OR 5.5% 充值费）；份额 3.0%，1.13s / 128 tok/s / 100.00% 在线率。非 ZDR，涉密源码慎用。"
+      "notes": "2027-01-02 19:00 复核：由 90% off（$4.68/1B）回调至 50% off（$0.075/$0.0015/$0.30 = $23.41/1B，未计 OR 5.5% 充值费）；份额 1.4%，1.72s / 145 tok/s / 97.50% 在线。非 ZDR。"
     },
     {
       "id": "or-pareto-1214",
@@ -3788,16 +3787,16 @@
       "name": "OpenRouter · Doubleword (1214 低价档)",
       "category": "tier2",
       "currency": "USD",
-      "input": 0.05,
-      "cache": 0.002,
-      "output": 0.3,
+      "input": 0.07,
+      "cache": 0.0091,
+      "output": 0.12,
       "monthlyFee": 0,
       "isOpenRouter": true,
       "unverified": false,
       "zdr": "caution",
       "zdrLabel": "⚠️ 节点 ZDR 待核",
       "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "notes": "12-29 晚间快照：折算 $21.46/1B（未计 OR 5.5% 充值费）；份额 5.3%，0.55s / 192 tok/s / 99.94% 在线率。"
+      "notes": "2027-01-02 19:00 复核：#1 档调至 $0.070/$0.0091/$0.120（$20.43/1B，原 $21.46，未计 OR 5.5% 充值费）；份额 1.4%，166 tok/s；另有 #2 $28.65 / #3 $56.18。"
     },
     {
       "id": "or-hyperbolic-1214",
@@ -3950,6 +3949,82 @@
       "zdrLabel": "🇪🇺 EU 托管（ZDR 待核）",
       "url": "https://lyceum.technology/models/deepseek/deepseek-v4.1-flash-1214/",
       "notes": "2027-01-02 确认直连 deepseek/deepseek-v4.1-flash-1214（$124.57/1B，与 1017 同价，1M/131K，文本+图像，01-01 实测 281ms / 86 tok/s）。"
+    },
+    {
+      "id": "refuseless-1214-fast",
+      "faction": "低价直连/去审查节点",
+      "entity": "Refuseless",
+      "supply": "标准 1214 Fast 通道（FP8 · 200 tps）",
+      "name": "Refuseless (1214 Fast 标准版)",
+      "category": "tier1",
+      "currency": "USD",
+      "input": 0.02,
+      "cache": 0.0026,
+      "output": 0.09,
+      "monthlyFee": 0,
+      "isOpenRouter": false,
+      "unverified": false,
+      "zdr": "yes",
+      "zdrLabel": "✅ 强制 ZDR（无 TEE）",
+      "url": "https://refuseless.com/pricing",
+      "notes": "2027-01-02 19:00 官网直查：标准 deepseek-v4.1-flash-1214 Fast 降至 $0.02/$0.0026/$0.09（$8.62/1B，原 $12.37，FP8 / 200 tps）；另 1017 Fast 为 $7.54/1B，支持卡与多加密（含 XMR）。"
+    },
+    {
+      "id": "xkiro-1214",
+      "faction": "海外多模型网关",
+      "entity": "xKiro (xkiro.com)",
+      "supply": "错峰/忙时按量网关 + 订阅套餐",
+      "name": "xKiro (1214 · 错峰/忙时)",
+      "category": "tier2",
+      "currency": "USD",
+      "input": 0.15,
+      "cache": 0.003,
+      "output": 0.6,
+      "monthlyFee": 0,
+      "isOpenRouter": false,
+      "unverified": false,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ ZDR 待核",
+      "url": "https://xkiro.com/models/deepseek/deepseek-v4.1-flash-1214",
+      "notes": "2027-01-02 19:00 补全按量价：错峰 $0.15/$0.003/$0.60（$46.82/1B），忙时 $0.30/待核/$1.20（约 $93.63/1B）；需付费账户或充值（卡/Apple Pay/Google Pay/VN QR/USDT/BTC）。注意：2027 新年日免（至 01-03 23:59 UTC+7）仅限 GLM/MiniMax/Qwen/Kimi，不含 DeepSeek。"
+    },
+    {
+      "id": "abliterated-relay-1214",
+      "faction": "去审查推理节点",
+      "entity": "Abliterated Relay (abliteratedrelay.com)",
+      "supply": "独立去审查 1214 推理网关（1M ctx）",
+      "name": "Abliterated Relay (1214-uncensored)",
+      "category": "uncensored",
+      "currency": "USD",
+      "input": 0.195,
+      "cache": 0.013,
+      "output": 0.78,
+      "monthlyFee": 0,
+      "isOpenRouter": false,
+      "unverified": false,
+      "zdr": "caution",
+      "zdrLabel": "⚠️ ZDR 待核",
+      "url": "https://weeklylaunches.com/launch/abliterated-relay-deepseek-v4-1-flash-1214-uncensored-api-f",
+      "notes": "2026-12-28 新上线（2027-01-02 晚间收录）：deepseek-v4.1-flash-1214-uncensored $0.195/$0.013/$0.780（$68.64/1B），OpenAI 兼容（https://abliteratedrelay.com/v1），1M 上下文，预付 $30 起充。"
+    },
+    {
+      "id": "bazaarlink-1214-ultrafast",
+      "faction": "台湾多模型聚合网关",
+      "entity": "BazaarLink (bazaarlink.ai)",
+      "supply": "Fireworks 极速上游（1,067 tps）",
+      "name": "BazaarLink (1214-ultrafast · Fireworks)",
+      "category": "tier3",
+      "currency": "USD",
+      "input": 0.375,
+      "cache": 0.0075,
+      "output": 1.5,
+      "monthlyFee": 0,
+      "isOpenRouter": false,
+      "unverified": false,
+      "zdr": "yes",
+      "zdrLabel": "✅ 支持 ZDR Key Mode",
+      "url": "https://bazaarlink.ai/en/models/deepseek-deepseek-v4.1-flash-1214-ultrafast",
+      "notes": "2026-12-30 上线（2027-01-02 晚间收录）：deepseek/deepseek-v4.1-flash-1214-ultrafast $0.375/$0.0075/$1.50（$117.04/1B），1,067 tps / 1.24s TTFT / 100% 24h 可用率；文档标准充值费 10%（12/31 0% 横幅无延期公告）。"
     }
   ]
 }

@@ -85,9 +85,9 @@
     <circle cx="30" cy="30" r="2.2" fill="#c4b5fd" />
     <text x="54" y="34" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">高吞吐主力 · Coding Agent</text>
     <rect x="292" y="18" width="116" height="22" rx="11" fill="#2e1065" stroke="#a78bfa" stroke-width="0.9" />
-    <text x="350" y="33" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$305.30–$575.30</text>
+    <text x="350" y="33" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">$318.10–$575.30</text>
     <text x="16" y="68" fill="#c4b5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="14" font-weight="700">首选：OR Thinking Machines / Modal</text>
-    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• OR Morph $305.30；Thinking Machines $328.00</text>
+    <text x="16" y="90" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• OR Morph $318.10；Thinking Machines $328.00</text>
     <text x="16" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="11.5">• Modal 占 25.8% (332 tok/s)；避开 Inferact ($885)</text>
   </g>
 
